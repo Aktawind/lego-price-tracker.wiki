@@ -9,9 +9,9 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **56.99€** | 0.108€ | ✅ |
-| Carrefour | **62.99€** | 0.120€ | ❌ |
-| Leclerc | **56.99€** | 0.108€ | ✅ |
+| [Amazon](https://www.amazon.fr/Technic-Building-Imaginative-Independent-Birthday/dp/B0DLZDDL1F) | **56.99€** | 0.108€ | ✅ |
+| [Carrefour](https://www.carrefour.fr/p/lego-technic-la-planete-et-la-lune-en-orbite-42179-lego-5702017584133) | **62.99€** | 0.120€ | ❌ |
+| [Leclerc](https://www.e.leclerc/fp/la-planete-terre-et-la-lune-en-orbite-5702017584133?srsltid=AfmBOop8NM1B7783jZYpdYv0gv5VSAZBW-RUnZOD-Y5-SxNFC-i5PgnG) | **56.99€** | 0.108€ | ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42179.png' alt='Graphique des prix' width='900'>

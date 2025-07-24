@@ -9,11 +9,11 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **72.99€** | 0.064€ | ✅✅ |
-| Auchan | **72.99€** | 0.064€ | ✅✅ |
-| Carrefour | **74.99€** | 0.066€ | ✅✅ |
-| Leclerc | **72.99€** | 0.064€ | ✅✅ |
-| Lego | **94.99€** | 0.084€ | ✅✅ |
+| [Amazon](https://www.amazon.fr/Mars-Rover-Perserverance-Weltraum-Spielzeug-Wissenschafts-Spielzeug/dp/B0BPC8W2GD?th=1) | **72.99€** | 0.064€ | ✅✅ |
+| [Auchan](https://www.auchan.fr/lego-technic-42158-nasa-mars-rover-perseverance-avec-ar-app-experience-decouverte-de-la-science-et-de-l-espace-jouet-de-construction-d-ingenierie-de-vehicule/pr-C1718308) | **72.99€** | 0.064€ | ✅✅ |
+| [Carrefour](https://www.carrefour.fr/p/lego-technic-nasa-mars-rover-perseverance-42158-lego-5702017425184) | **74.99€** | 0.066€ | ✅✅ |
+| [Leclerc](https://www.e.leclerc/fp/perseverance-l-astromobile-de-la-nasa-sur-mars-5702017425184) | **72.99€** | 0.064€ | ✅✅ |
+| [Lego](https://www.lego.com/fr-fr/product/42158) | **94.99€** | 0.084€ | ✅✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42158.png' alt='Graphique des prix' width='900'>

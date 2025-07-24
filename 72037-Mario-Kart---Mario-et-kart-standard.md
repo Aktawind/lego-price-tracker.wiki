@@ -10,8 +10,8 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **149.99€** | 0.076€ | <strong><font color='green'>Excellent !</font></strong> |
-| Lego | **169.99€** | 0.086€ | <strong><font color='green'>Excellent !</font></strong> |
+| Amazon | **149.99€** | 0.076€ | <strong><span style='color:green;'>Excellent !</span></strong> |
+| Lego | **169.99€** | 0.086€ | <strong><span style='color:green;'>Excellent !</span></strong> |
 
 ## Évolution des prix
 <img src='./images/graph_72037.png' alt='Graphique des prix' width='700'>

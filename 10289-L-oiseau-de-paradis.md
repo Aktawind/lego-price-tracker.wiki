@@ -10,7 +10,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **295.00€** | 0.251€ | <strong><font color='red'>Élevé</font></strong> |
+| Amazon | **295.00€** | 0.251€ | <strong><span style='color:red;'>Élevé</span></strong> |
 
 ## Évolution des prix
 <img src='./images/graph_10289.png' alt='Graphique des prix' width='700'>

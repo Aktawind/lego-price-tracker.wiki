@@ -1,7 +1,20 @@
 # McLaren P1 (42172)
-
 <img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de McLaren P1' width='400'>
 
-## Évolution des prix
+## Analyse du Prix
+- **Collection :** Technic (0.117€/pièce)
+- **Prix 'juste' estimé :** 455.48€
+- **Seuil 'Bonne Affaire' :** Un prix inférieur à **387.16€** est considéré comme un bon deal.
+- **Prix le plus bas enregistré :** 339.99€
 
-<img src='./images/graph_42172.png' alt='Graphique d'évolution des prix' width='700'>
+## Prix Actuels par Site
+| Site | Prix Actuel | Prix par Pièce | Analyse |
+|:---|:---:|:---:|:---:|
+| Amazon | **339.99€** | 0.087€ | <strong><font color='green'>Excellent !</font></strong> |
+| Auchan | **399.99€** | 0.103€ | <strong><font color='green'>Excellent !</font></strong> |
+| Carrefour | **349.99€** | 0.090€ | <strong><font color='green'>Excellent !</font></strong> |
+| Leclerc | **339.99€** | 0.087€ | <strong><font color='green'>Excellent !</font></strong> |
+| Lego | **449.99€** | 0.116€ | <strong><font color='green'>Excellent !</font></strong> |
+
+## Évolution des prix
+<img src='./images/graph_42172.png' alt='Graphique des prix' width='700'>

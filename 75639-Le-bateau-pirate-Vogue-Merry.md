@@ -10,7 +10,9 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Lego | **129.99€** | 0.094€ | <strong><span style='color:green;'>Excellent !</span></strong> |
+| Lego | **129.99€** | 0.094€ | Bon Prix ✅ |
 
-## Évolution des prix
-<img src='./images/graph_75639.png' alt='Graphique des prix' width='700'>
+## Prix Actuels par Site
+| Site | Prix Actuel |
+|:---|:---:|
+| Lego | **129.99€** |

@@ -10,6 +10,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Amazon](https://www.amazon.fr/LEGO-Mario-Kart-Personnage-Construire/dp/B0DWM6NM4Y) | **149.99€** | 0.076€ | ✅✅ |
+| [Lego](https://www.lego.com/fr-fr/product/72037) | **169.99€** | 0.086€ | ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_72037.png' alt='Graphique des prix' width='900'>

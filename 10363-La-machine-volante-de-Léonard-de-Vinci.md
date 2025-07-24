@@ -10,8 +10,10 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Amazon](https://www.amazon.fr/LEGO-10363-Icons/dp/B01NAELBNS) | **47.99€** | 0.097€ | ❌ |
+| [Auchan](https://www.auchan.fr/lego-icons-10363-machine-a-voler-leonardo-de-vinci/pr-C1825565) | **49.99€** | 0.101€ | ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-icons-la-machine-volante-de-leonard-de-vinci-10363-lego-5702017815893) | **59.99€** | 0.122€ | ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-icons-la-machine-volante-de-leonard-de-vinci-10363-5702017815893) | **47.99€** | 0.097€ | ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/10363) | **59.99€** | 0.122€ | ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10363.png' alt='Graphique des prix' width='900'>

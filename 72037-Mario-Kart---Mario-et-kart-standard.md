@@ -12,7 +12,5 @@
 |:---|:---:|:---:|:---:|
 | Amazon | **149.99€** | 0.076€ | Très Bonne Affaire ✅✅ |
 
-## Prix Actuels par Site
-| Site | Prix Actuel |
-|:---|:---:|
-| Amazon | **149.99€** |
+## Évolution des prix
+<img src='./images/graph_72037.png' alt='Graphique des prix' width='700'>

@@ -14,9 +14,5 @@
 | Carrefour | **59.99€** | 0.122€ | Élevé ❌ |
 | Leclerc | **47.99€** | 0.097€ | Élevé ❌ |
 
-## Prix Actuels par Site
-| Site | Prix Actuel |
-|:---|:---:|
-| Amazon | **47.99€** |
-| Carrefour | **59.99€** |
-| Leclerc | **47.99€** |
+## Évolution des prix
+<img src='./images/graph_10363.png' alt='Graphique des prix' width='700'>

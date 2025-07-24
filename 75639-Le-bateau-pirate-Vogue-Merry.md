@@ -12,7 +12,5 @@
 |:---|:---:|:---:|:---:|
 | Lego | **129.99€** | 0.094€ | Bon Prix ✅ |
 
-## Prix Actuels par Site
-| Site | Prix Actuel |
-|:---|:---:|
-| Lego | **129.99€** |
+## Évolution des prix
+<img src='./images/graph_75639.png' alt='Graphique des prix' width='700'>

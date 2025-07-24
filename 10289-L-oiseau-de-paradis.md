@@ -12,7 +12,5 @@
 |:---|:---:|:---:|:---:|
 | Amazon | **295.00€** | 0.251€ | Élevé ❌ |
 
-## Prix Actuels par Site
-| Site | Prix Actuel |
-|:---|:---:|
-| Amazon | **295.00€** |
+## Évolution des prix
+<img src='./images/graph_10289.png' alt='Graphique des prix' width='700'>

@@ -16,11 +16,5 @@
 | Leclerc | **339.99€** | 0.087€ | Très Bonne Affaire ✅✅ |
 | Lego | **449.99€** | 0.116€ | Bon Prix ✅ |
 
-## Prix Actuels par Site
-| Site | Prix Actuel |
-|:---|:---:|
-| Amazon | **339.99€** |
-| Auchan | **399.99€** |
-| Carrefour | **349.99€** |
-| Leclerc | **339.99€** |
-| Lego | **449.99€** |
+## Évolution des prix
+<img src='./images/graph_42172.png' alt='Graphique des prix' width='700'>

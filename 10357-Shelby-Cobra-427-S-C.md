@@ -3,8 +3,8 @@
 
 ## Analyse du Prix
 - **Collection :** Icons (0.092€/pièce)
-- **Prix 'juste' estimé :** 114.17€
-- **Seuil 'Bonne Affaire' :** Un prix inférieur à **97.05€** est considéré comme un bon deal.
+- **Prix juste estimé :** 114€
+- **Seuil Bonne Affaire :** Un prix inférieur à **97€** est considéré comme un bon deal.
 - **Prix le plus bas enregistré :** 149.99€
 
 ## Prix Actuels par Site
@@ -12,7 +12,5 @@
 |:---|:---:|:---:|:---:|
 | Lego | **149.99€** | 0.121€ | Élevé ❌ |
 
-## Prix Actuels par Site
-| Site | Prix Actuel |
-|:---|:---:|
-| Lego | **149.99€** |
+## Évolution des prix
+<img src='./images/graph_10357.png' alt='Graphique des prix' width='700'>

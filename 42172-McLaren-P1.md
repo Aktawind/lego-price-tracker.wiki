@@ -16,4 +16,4 @@
 | Lego | **449.99€** | 0.116€ | ✅ |
 
 ## Évolution des prix
-<img src='./images/graph_42172.png' alt='Graphique des prix' width='700'>
+<img src='./images/graph_42172.png' alt='Graphique des prix' width='900'>

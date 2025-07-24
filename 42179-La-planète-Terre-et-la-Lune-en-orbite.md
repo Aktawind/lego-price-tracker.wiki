@@ -14,4 +14,4 @@
 | Leclerc | **56.99€** | 0.108€ | ✅ |
 
 ## Évolution des prix
-<img src='./images/graph_42179.png' alt='Graphique des prix' width='700'>
+<img src='./images/graph_42179.png' alt='Graphique des prix' width='900'>

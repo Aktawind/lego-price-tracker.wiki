@@ -12,4 +12,4 @@
 | Amazon | **149.99€** | 0.076€ | ✅✅ |
 
 ## Évolution des prix
-<img src='./images/graph_72037.png' alt='Graphique des prix' width='700'>
+<img src='./images/graph_72037.png' alt='Graphique des prix' width='900'>

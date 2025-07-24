@@ -10,11 +10,11 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **339.99€** | 0.087€ | Très Bonne Affaire ✅✅ |
-| Auchan | **399.99€** | 0.103€ | Bon Prix ✅ |
-| Carrefour | **349.99€** | 0.090€ | Très Bonne Affaire ✅✅ |
-| Leclerc | **339.99€** | 0.087€ | Très Bonne Affaire ✅✅ |
-| Lego | **449.99€** | 0.116€ | Bon Prix ✅ |
+| Amazon | **339.99€** | 0.087€ | ✅✅ |
+| Auchan | **399.99€** | 0.103€ | ✅ |
+| Carrefour | **349.99€** | 0.090€ | ✅✅ |
+| Leclerc | **339.99€** | 0.087€ | ✅✅ |
+| Lego | **449.99€** | 0.116€ | ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42172.png' alt='Graphique des prix' width='700'>

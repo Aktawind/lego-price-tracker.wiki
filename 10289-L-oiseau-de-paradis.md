@@ -3,8 +3,8 @@
 
 ## Analyse du Prix
 - **Collection :** Botanicals (0.085€/pièce)
-- **Prix 'juste' estimé :** 99.71€
-- **Seuil 'Bonne Affaire' :** Un prix inférieur à **84.75€** est considéré comme un bon deal.
+- **Prix juste estimé :** 100€
+- **Seuil Bonne Affaire :** Un prix inférieur à **85€** est considéré comme un bon deal.
 - **Prix le plus bas enregistré :** 295.00€
 
 ## Prix Actuels par Site

@@ -3,8 +3,8 @@
 
 ## Analyse du Prix
 - **Collection :** One Piece (0.100€/pièce)
-- **Prix 'juste' estimé :** 137.60€
-- **Seuil 'Bonne Affaire' :** Un prix inférieur à **116.96€** est considéré comme un bon deal.
+- **Prix juste estimé :** 138€
+- **Seuil Bonne Affaire :** Un prix inférieur à **117€** est considéré comme un bon deal.
 - **Prix le plus bas enregistré :** 129.99€
 
 ## Prix Actuels par Site

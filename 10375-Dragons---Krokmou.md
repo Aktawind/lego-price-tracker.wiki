@@ -3,8 +3,8 @@
 
 ## Analyse du Prix
 - **Collection :** Icons (0.092€/pièce)
-- **Prix 'juste' estimé :** 72.13€
-- **Seuil 'Bonne Affaire' :** Un prix inférieur à **61.31€** est considéré comme un bon deal.
+- **Prix juste estimé :** 72€
+- **Seuil Bonne Affaire :** Un prix inférieur à **61€** est considéré comme un bon deal.
 - **Prix le plus bas enregistré :** 69.99€
 
 ## Prix Actuels par Site

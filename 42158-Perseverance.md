@@ -3,8 +3,8 @@
 
 ## Analyse du Prix
 - **Collection :** Technic (0.117€/pièce)
-- **Prix 'juste' estimé :** 132.44€
-- **Seuil 'Bonne Affaire' :** Un prix inférieur à **112.58€** est considéré comme un bon deal.
+- **Prix juste estimé :** 132€
+- **Seuil Bonne Affaire :** Un prix inférieur à **113€** est considéré comme un bon deal.
 - **Prix le plus bas enregistré :** 72.99€
 
 ## Prix Actuels par Site

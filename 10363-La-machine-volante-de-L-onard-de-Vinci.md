@@ -3,24 +3,20 @@
 
 ## Analyse du Prix
 - **Collection :** Icons (0.092€/pièce)
-- **Prix 'juste' estimé :** 45.36€
-- **Seuil 'Bonne Affaire' :** Un prix inférieur à **38.55€** est considéré comme un bon deal.
-- **Prix le plus bas enregistré :** 24.99€
+- **Prix juste estimé :** 45€
+- **Seuil Bonne Affaire :** Un prix inférieur à **39€** est considéré comme un bon deal.
+- **Prix le plus bas enregistré :** 47.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **47.99€** | 0.097€ | Élevé ❌ |
-| Auchan | **49.99€** | 0.101€ | Élevé ❌ |
 | Carrefour | **59.99€** | 0.122€ | Élevé ❌ |
 | Leclerc | **47.99€** | 0.097€ | Élevé ❌ |
-| Lego | **59.99€** | 0.122€ | Élevé ❌ |
 
 ## Prix Actuels par Site
 | Site | Prix Actuel |
 |:---|:---:|
 | Amazon | **47.99€** |
-| Auchan | **49.99€** |
 | Carrefour | **59.99€** |
 | Leclerc | **47.99€** |
-| Lego | **59.99€** |

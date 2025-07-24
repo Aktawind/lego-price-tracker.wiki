@@ -3,24 +3,20 @@
 
 ## Analyse du Prix
 - **Collection :** Botanicals (0.085€/pièce)
-- **Prix 'juste' estimé :** 40.29€
-- **Seuil 'Bonne Affaire' :** Un prix inférieur à **34.25€** est considéré comme un bon deal.
-- **Prix le plus bas enregistré :** 31.66€
+- **Prix juste estimé :** 40€
+- **Seuil Bonne Affaire :** Un prix inférieur à **34€** est considéré comme un bon deal.
+- **Prix le plus bas enregistré :** 47.64€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **47.64€** | 0.101€ | Élevé ❌ |
-| Auchan | **49.99€** | 0.105€ | Élevé ❌ |
 | Carrefour | **49.99€** | 0.105€ | Élevé ❌ |
 | Leclerc | **47.64€** | 0.101€ | Élevé ❌ |
-| Lego | **59.99€** | 0.127€ | Élevé ❌ |
 
 ## Prix Actuels par Site
 | Site | Prix Actuel |
 |:---|:---:|
 | Amazon | **47.64€** |
-| Auchan | **49.99€** |
 | Carrefour | **49.99€** |
 | Leclerc | **47.64€** |
-| Lego | **59.99€** |

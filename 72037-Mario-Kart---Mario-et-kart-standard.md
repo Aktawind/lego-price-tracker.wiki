@@ -3,18 +3,16 @@
 
 ## Analyse du Prix
 - **Collection :** Super Mario (0.101€/pièce)
-- **Prix 'juste' estimé :** 199.17€
-- **Seuil 'Bonne Affaire' :** Un prix inférieur à **169.30€** est considéré comme un bon deal.
-- **Prix le plus bas enregistré :** 12.90€
+- **Prix juste estimé :** 199€
+- **Seuil Bonne Affaire :** Un prix inférieur à **169€** est considéré comme un bon deal.
+- **Prix le plus bas enregistré :** 149.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **149.99€** | 0.076€ | Très Bonne Affaire ✅✅ |
-| Lego | **169.99€** | 0.086€ | Bon Prix ✅ |
 
 ## Prix Actuels par Site
 | Site | Prix Actuel |
 |:---|:---:|
 | Amazon | **149.99€** |
-| Lego | **169.99€** |

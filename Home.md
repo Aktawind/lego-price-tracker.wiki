@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 02/08/2025 à 05:24
+Mis à jour le : 03/08/2025 à 05:28
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -7,7 +7,7 @@ Mis à jour le : 02/08/2025 à 05:24
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltfb6b9d757d63ea76/10363_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10363-La-machine-volante-de-Léonard-de-Vinci) | **[La machine volante de Léonard de Vinci](10363-La-machine-volante-de-Léonard-de-Vinci)**<br>*10363* | **47.99€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8a933e3230c8710d/10357_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10357-Shelby-Cobra-427-SC) | **[Shelby Cobra 427 SC](10357-Shelby-Cobra-427-SC)**<br>*10357* | **149.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt09511e795b685260/42179.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42179-La-planète-Terre-et-la-Lune-en-orbite) | **[La planète Terre et la Lune en orbite](42179-La-planète-Terre-et-la-Lune-en-orbite)**<br>*42179* | **56.99€** ✅<br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b9bd9113f7f11d9/72037_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](72037-Mario-Kart-Mario-et-kart-standard) | **[Mario Kart Mario et kart standard](72037-Mario-Kart-Mario-et-kart-standard)**<br>*72037* | **149.97€** ✅✅<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b9bd9113f7f11d9/72037_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](72037-Mario-Kart-Mario-et-kart-standard) | **[Mario Kart Mario et kart standard](72037-Mario-Kart-Mario-et-kart-standard)**<br>*72037* | **149.95€** ✅✅<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt1a663eb568ea1092/10298.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10298-Vespa-125) | **[Vespa 125](10298-Vespa-125)**<br>*10298* | **79.99€** ✅✅<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta86927fe22ad5dd9/42158.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42158-Perseverance) | **[Perseverance](42158-Perseverance)**<br>*42158* | **72.99€** ✅✅<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42172-McLaren-P1) | **[McLaren P1](42172-McLaren-P1)**<br>*42172* | **339.99€** ✅✅<br>*sur Amazon* |

@@ -9,7 +9,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Amazon](https://www.amazon.fr/LEGO-10289-Creator-construction-Artificielles/dp/B0928GQRF5) | **269.99€** | 0.230€ | ❌ |
+| [Amazon](https://www.amazon.fr/LEGO-10289-Creator-construction-Artificielles/dp/B0928GQRF5) | **299.99€** | 0.256€ | ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10289.png' alt='Graphique des prix' width='900'>

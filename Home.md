@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 26/08/2025 à 05:19
+Mis à jour le : 26/08/2025 à 15:26
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -15,3 +15,4 @@ Mis à jour le : 26/08/2025 à 05:19
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt27ee0bb344dc3271/10375_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10375-Dragons-Krokmou) | **[Dragons Krokmou](10375-Dragons-Krokmou)**<br>*10375* | **69.99€** ✅<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc2edb6b35f8051ba/10289_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10289-Oiseau-de-paradis) | **[Oiseau de paradis](10289-Oiseau-de-paradis)**<br>*10289* | **299.99€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **69.99€** <br>*sur Lego* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt3ab840676c1a00b4/31173_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31173-Animaux-sauvages-:-le-toucan-tropical) | **[Animaux sauvages : le toucan tropical](31173-Animaux-sauvages-:-le-toucan-tropical)**<br>*31173* | **14.37€** ✅✅<br>*sur Amazon* |

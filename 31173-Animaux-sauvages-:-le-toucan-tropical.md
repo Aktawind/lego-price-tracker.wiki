@@ -9,7 +9,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Amazon](https://amzn.eu/d/76Pp2v5) | **14.37€** | 0.064€ | ✅✅ |
+| [Amazon](https://amzn.eu/d/76Pp2v5) | **18.82€** | 0.084€ | ✅✅ |
 | [Auchan](https://www.auchan.fr/lego-lego-creator-3-en-1-31173-animaux-sauvages-le-toucan-tropical/pr-68464d3a-f455-4039-949c-84a746ce74fb) | **21.49€** | 0.096€ | ✅ |
 | [Carrefour](https://www.carrefour.fr/p/lego-animaux-sauvages-le-toucan-tropical-31173-lego-5702017879956) | **14.99€** | 0.067€ | ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31173) | **14.99€** | 0.067€ | ✅✅ |

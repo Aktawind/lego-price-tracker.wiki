@@ -1,10 +1,10 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltd4a3e6e4bf1b680c/10348_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de Bonsaï d’érable rouge du Japon' width='400'>
 
 ## Analyse du Prix
-- **Collection :** The Botanical Collection (0.067€/pièce)
-- **Prix juste estimé :** 32€
-- **Seuil 'Bonne Affaire' :** < 25.41€
-- **Seuil 'TRÈS Bonne Affaire' :** < 22.23€
+- **Collection :** The Botanical Collection (0.082€/pièce)
+- **Prix juste estimé :** 39€
+- **Seuil 'Bonne Affaire' :** < 30.98€
+- **Seuil 'TRÈS Bonne Affaire' :** < 27.11€
 - **Prix le plus bas enregistré :** 31.66€
 
 ## Prix Actuels par Site

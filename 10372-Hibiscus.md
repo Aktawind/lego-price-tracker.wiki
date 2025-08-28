@@ -1,10 +1,10 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de Hibiscus' width='400'>
 
 ## Analyse du Prix
-- **Collection :** The Botanical Collection (0.067€/pièce)
-- **Prix juste estimé :** 44€
-- **Seuil 'Bonne Affaire' :** < 35.38€
-- **Seuil 'TRÈS Bonne Affaire' :** < 30.95€
+- **Collection :** The Botanical Collection (0.082€/pièce)
+- **Prix juste estimé :** 54€
+- **Seuil 'Bonne Affaire' :** < 43.14€
+- **Seuil 'TRÈS Bonne Affaire' :** < 37.75€
 - **Prix le plus bas enregistré :** 69.99€
 
 ## Prix Actuels par Site

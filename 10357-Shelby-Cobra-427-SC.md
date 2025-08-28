@@ -2,9 +2,9 @@
 
 ## Analyse du Prix
 - **Collection :** LEGO® Icons (0.088€/pièce)
-- **Prix juste estimé :** 109€
-- **Seuil 'Bonne Affaire' :** < 87.37€
-- **Seuil 'TRÈS Bonne Affaire' :** < 76.45€
+- **Prix juste estimé :** 110€
+- **Seuil 'Bonne Affaire' :** < 87.66€
+- **Seuil 'TRÈS Bonne Affaire' :** < 76.71€
 - **Prix le plus bas enregistré :** 149.99€
 
 ## Prix Actuels par Site

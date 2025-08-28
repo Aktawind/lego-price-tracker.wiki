@@ -1,10 +1,10 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blta86927fe22ad5dd9/42158.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de Perseverance' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Technic (0.126€/pièce)
-- **Prix juste estimé :** 143€
-- **Seuil 'Bonne Affaire' :** < 114.11€
-- **Seuil 'TRÈS Bonne Affaire' :** < 99.84€
+- **Collection :** Technic (0.121€/pièce)
+- **Prix juste estimé :** 137€
+- **Seuil 'Bonne Affaire' :** < 109.67€
+- **Seuil 'TRÈS Bonne Affaire' :** < 95.96€
 - **Prix le plus bas enregistré :** 72.99€
 
 ## Prix Actuels par Site

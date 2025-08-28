@@ -1,10 +1,10 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt09511e795b685260/42179.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de La planète Terre et la Lune en orbite' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Technic (0.126€/pièce)
-- **Prix juste estimé :** 66€
-- **Seuil 'Bonne Affaire' :** < 53.02€
-- **Seuil 'TRÈS Bonne Affaire' :** < 46.39€
+- **Collection :** Technic (0.121€/pièce)
+- **Prix juste estimé :** 64€
+- **Seuil 'Bonne Affaire' :** < 50.96€
+- **Seuil 'TRÈS Bonne Affaire' :** < 44.59€
 - **Prix le plus bas enregistré :** 30.82€
 
 ## Prix Actuels par Site

@@ -12,7 +12,6 @@
 |:---|:---:|:---:|:---:|
 | [Amazon](https://amzn.eu/d/hoKJjfA) | **18.22€** | 0.066€ | Prix Juste ✅ |
 | [Auchan](https://www.auchan.fr/lego-icons-10368-chrysantheme-collection-botanique/pr-C1802539) | **24.99€** | 0.090€ | Élevé ❌ |
-| [Brickmo](https://www.brickmo.com/en/new-at-brickmo/lego/65737/lego-icons-10368-chrysanthemum-10368) | **22.46€** | 0.081€ | Prix Juste ✅ |
 | [Carrefour](https://www.carrefour.fr/p/lego-icons-le-chrysantheme-10368-lego-5702017719689) | **29.99€** | 0.108€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-icons-10368-le-chrysantheme-set-de-construction-5702017719689) | **19.52€** | 0.070€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/10368) | **29.99€** | 0.108€ | Élevé ❌ |

@@ -1,0 +1,16 @@
+<img src='https://www.lego.com/cdn/cs/set/assets/blt98568413538e8f35/75417_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le marcheur AT-ST™' width='400'>
+
+## Analyse du Prix
+- **Collection :** Star Wars™ (0.102€/pièce)
+- **Prix juste estimé :** 155€
+- **Seuil 'Bonne Affaire' :** < 123.94€
+- **Seuil 'TRÈS Bonne Affaire' :** < 108.45€
+- **Prix le plus bas enregistré :** 199.99€
+
+## Prix Actuels par Site
+| Site | Prix Actuel | Prix par Pièce | Analyse |
+|:---|:---:|:---:|:---:|
+| [Lego](https://www.lego.com/fr-fr/product/75417) | **199.99€** | 0.132€ | Élevé ❌ |
+
+## Évolution des prix
+<img src='./images/graph_75417.png' alt='Graphique des prix' width='900'>

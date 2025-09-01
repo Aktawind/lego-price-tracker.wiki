@@ -13,6 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/10372) | **69.99€** | 0.106€ | Élevé ❌ |
+| Cdiscount | **95.99€** | 0.145€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10372.png' alt='Graphique des prix' width='900'>

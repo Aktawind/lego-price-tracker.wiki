@@ -7,15 +7,20 @@
 - **Prix juste estimé :** 218.50€ (0.111€/pièce)
 - **Seuil Bonne Affaire :** < 174.80€
 - **Seuil TRÈS Bonne Affaire :** < 152.95€
-- **Prix le plus bas enregistré :** 149.97€
+- **Prix le plus bas enregistré :** 149.95€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Leclerc](nan) | **149.97€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥🔥 |
-| [Auchan](nan) | **149.99€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥🔥 |
-| [Carrefour](nan) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
+| Amazon | **149.97€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥 |
+| Cdiscount | **149.97€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥 |
+| Leclerc | **149.97€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥 |
+| Auchan | **149.99€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥 |
+| Carrefour | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
+| Fnac | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
+| LaGrandeRecre | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72037) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
+| Ltoys | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix
 <img src='./images/graph_72037.png' alt='Graphique des prix' width='900'>

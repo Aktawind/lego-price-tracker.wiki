@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt1bcb187351a12753/10342_WEB_PRI_NOBG.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le joli bouquet de fleurs roses' width='400'>
 
 ## Analyse du Prix
-- **Collection :** The Botanical Collection (0.082€/pièce)
+- **Collection :** The Botanical Collection
+- **Nombre de pièces :** 749
 - **Prix juste estimé :** 61€
-- **Seuil 'Bonne Affaire' :** < 48.95€
-- **Seuil 'TRÈS Bonne Affaire' :** < 42.84€
+- **Seuil Bonne Affaire :** < 48.95€
+- **Seuil TRÈS Bonne Affaire :** < 42.84€
 - **Prix le plus bas enregistré :** 33.32€
 
 ## Prix Actuels par Site

@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le manoir hanté' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Creator 3-en-1 (0.084€/pièce)
+- **Collection :** Creator 3-en-1
+- **Nombre de pièces :** 736
 - **Prix juste estimé :** 61€
-- **Seuil 'Bonne Affaire' :** < 49.16€
-- **Seuil 'TRÈS Bonne Affaire' :** < 43.02€
+- **Seuil Bonne Affaire :** < 49.16€
+- **Seuil TRÈS Bonne Affaire :** < 43.02€
 - **Prix le plus bas enregistré :** 64.99€
 
 ## Prix Actuels par Site

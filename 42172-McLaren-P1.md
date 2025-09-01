@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de McLaren P1' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Technic (0.121€/pièce)
+- **Collection :** Technic
+- **Nombre de pièces :** 3893
 - **Prix juste estimé :** 471€
-- **Seuil 'Bonne Affaire' :** < 377.15€
-- **Seuil 'TRÈS Bonne Affaire' :** < 330.01€
+- **Seuil Bonne Affaire :** < 377.15€
+- **Seuil TRÈS Bonne Affaire :** < 330.01€
 - **Prix le plus bas enregistré :** 339.99€
 
 ## Prix Actuels par Site

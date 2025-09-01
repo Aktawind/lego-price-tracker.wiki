@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt8a933e3230c8710d/10357_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de Shelby Cobra 427 SC' width='400'>
 
 ## Analyse du Prix
-- **Collection :** LEGO® Icons (0.088€/pièce)
+- **Collection :** LEGO® Icons
+- **Nombre de pièces :** 1241
 - **Prix juste estimé :** 110€
-- **Seuil 'Bonne Affaire' :** < 87.66€
-- **Seuil 'TRÈS Bonne Affaire' :** < 76.71€
+- **Seuil Bonne Affaire :** < 87.66€
+- **Seuil TRÈS Bonne Affaire :** < 76.71€
 - **Prix le plus bas enregistré :** 149.99€
 
 ## Prix Actuels par Site

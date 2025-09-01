@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt9b9bd9113f7f11d9/72037_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de Mario Kart Mario et kart standard' width='400'>
 
 ## Analyse du Prix
-- **Collection :** LEGO® Super Mario™ (0.111€/pièce)
+- **Collection :** LEGO® Super Mario™
+- **Nombre de pièces :** 1972
 - **Prix juste estimé :** 218€
-- **Seuil 'Bonne Affaire' :** < 174.80€
-- **Seuil 'TRÈS Bonne Affaire' :** < 152.95€
+- **Seuil Bonne Affaire :** < 174.80€
+- **Seuil TRÈS Bonne Affaire :** < 152.95€
 - **Prix le plus bas enregistré :** 149.95€
 
 ## Prix Actuels par Site

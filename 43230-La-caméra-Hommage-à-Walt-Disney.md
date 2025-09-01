@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blta0d2ef903df1c30c/43230.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de La caméra Hommage à Walt Disney' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Disney™ (0.102€/pièce)
+- **Collection :** Disney™
+- **Nombre de pièces :** 811
 - **Prix juste estimé :** 83€
-- **Seuil 'Bonne Affaire' :** < 66.18€
-- **Seuil 'TRÈS Bonne Affaire' :** < 57.91€
+- **Seuil Bonne Affaire :** < 66.18€
+- **Seuil TRÈS Bonne Affaire :** < 57.91€
 - **Prix le plus bas enregistré :** 86.99€
 
 ## Prix Actuels par Site

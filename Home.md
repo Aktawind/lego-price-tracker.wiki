@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 01/09/2025 à 05:25
+Mis à jour le : 01/09/2025 à 08:19
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -14,7 +14,6 @@ Mis à jour le : 01/09/2025 à 05:25
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt27ee0bb344dc3271/10375_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10375-Dragons-Krokmou) | **[Dragons Krokmou](10375-Dragons-Krokmou)**<br>*10375* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc2edb6b35f8051ba/10289_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10289-Oiseau-de-paradis) | **[Oiseau de paradis](10289-Oiseau-de-paradis)**<br>*10289* | **298.49€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **69.99€** <br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt3ab840676c1a00b4/31173_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31173-Animaux-sauvages-:-le-toucan-tropical) | **[Animaux sauvages : le toucan tropical](31173-Animaux-sauvages-:-le-toucan-tropical)**<br>*31173* | **14.99€** ✅✅<br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta0d2ef903df1c30c/43230.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43230-La-caméra-Hommage-à-Walt-Disney) | **[La caméra Hommage à Walt Disney](43230-La-caméra-Hommage-à-Walt-Disney)**<br>*43230* | **86.99€** <br>*sur Auchan* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltdbc3129b50f61480/10368_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10368-Le-chrysanthème) | **[Le chrysanthème](10368-Le-chrysanthème)**<br>*10368* | **18.22€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt56c61562d64dc2e4/43257_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43257-Angel) | **[Angel](43257-Angel)**<br>*43257* | **47.39€** 🔥🔥🔥<br>*sur Amazon* |
@@ -22,4 +21,4 @@ Mis à jour le : 01/09/2025 à 05:25
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc5e58398c856ec9b/43267_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43267-Le-château-des-princesses-et-les-animaux-royaux) | **[Le château des princesses et les animaux royaux](43267-Le-château-des-princesses-et-les-animaux-royaux)**<br>*43267* | **94.89€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt1bcb187351a12753/10342_WEB_PRI_NOBG.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10342-Le-joli-bouquet-de-fleurs-roses) | **[Le joli bouquet de fleurs roses](10342-Le-joli-bouquet-de-fleurs-roses)**<br>*10342* | **33.32€** 🔥🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31167-Le-manoir-hanté) | **[Le manoir hanté](31167-Le-manoir-hanté)**<br>*31167* | **64.99€** <br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](60367-L’avion-de-ligne) | **[L’avion de ligne](60367-L’avion-de-ligne)**<br>*60367* | **69.90€** ✅✅<br>*sur Carrefour* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](60367-L’avion-de-ligne) | **[L’avion de ligne](60367-L’avion-de-ligne)**<br>*60367* | **74.78€** <br>*sur Carrefour* |

@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' alt='Image de Le bateau pirate Vogue Merry' width='400'>
 
 ## Analyse du Prix
-- **Collection :** One Piece (0.089€/pièce)
+- **Collection :** One Piece
+- **Nombre de pièces :** 1376
 - **Prix juste estimé :** 122€
-- **Seuil 'Bonne Affaire' :** < 97.53€
-- **Seuil 'TRÈS Bonne Affaire' :** < 85.34€
+- **Seuil Bonne Affaire :** < 97.53€
+- **Seuil TRÈS Bonne Affaire :** < 85.34€
 - **Prix le plus bas enregistré :** 129.99€
 
 ## Prix Actuels par Site

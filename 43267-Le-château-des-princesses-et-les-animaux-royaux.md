@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltc5e58398c856ec9b/43267_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le château des princesses et les animaux royaux' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Disney™ (0.102€/pièce)
+- **Collection :** Disney™
+- **Nombre de pièces :** 787
 - **Prix juste estimé :** 80€
-- **Seuil 'Bonne Affaire' :** < 64.22€
-- **Seuil 'TRÈS Bonne Affaire' :** < 56.19€
+- **Seuil Bonne Affaire :** < 64.22€
+- **Seuil TRÈS Bonne Affaire :** < 56.19€
 - **Prix le plus bas enregistré :** 94.89€
 
 ## Prix Actuels par Site

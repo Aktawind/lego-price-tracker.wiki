@@ -1,10 +1,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltdbc3129b50f61480/10368_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le chrysanthème' width='400'>
 
 ## Analyse du Prix
-- **Collection :** The Botanical Collection (0.082€/pièce)
+- **Collection :** The Botanical Collection
+- **Nombre de pièces :** 278
 - **Prix juste estimé :** 23€
-- **Seuil 'Bonne Affaire' :** < 18.17€
-- **Seuil 'TRÈS Bonne Affaire' :** < 15.90€
+- **Seuil Bonne Affaire :** < 18.17€
+- **Seuil TRÈS Bonne Affaire :** < 15.90€
 - **Prix le plus bas enregistré :** 18.22€
 
 ## Prix Actuels par Site

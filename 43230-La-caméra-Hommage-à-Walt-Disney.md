@@ -6,7 +6,7 @@
 - **Prix juste estimé :** 83€
 - **Seuil Bonne Affaire :** < 66.18€
 - **Seuil TRÈS Bonne Affaire :** < 57.91€
-- **Prix le plus bas enregistré :** 73.90€
+- **Prix le plus bas enregistré :** 86.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |

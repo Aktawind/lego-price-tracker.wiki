@@ -6,16 +6,16 @@
 - **Prix juste estimé :** 61€
 - **Seuil Bonne Affaire :** < 48.95€
 - **Seuil TRÈS Bonne Affaire :** < 42.84€
-- **Prix le plus bas enregistré :** 33.32€
+- **Prix le plus bas enregistré :** 39.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Amazon](#) | **33.32€** | 0.044€ | TRÈS Bonne Affaire 🔥🔥🔥 |
+| [Amazon](#) | **39.99€** | 0.053€ | TRÈS Bonne Affaire 🔥🔥🔥 |
 | [Auchan](https://www.auchan.fr/lego-botanicals-10342-le-joli-bouquet-de-fleurs-roses/pr-C1821871) | **48.99€** | 0.065€ | Prix Juste ✅ |
 | [Carrefour](https://www.carrefour.fr/p/lego-le-joli-bouquet-de-fleurs-roses-10342-lego-5702017812540) | **59.99€** | 0.080€ | Prix Juste ✅ |
 | [Cdiscount](#) | **39.99€** | 0.053€ | TRÈS Bonne Affaire 🔥🔥🔥 |
-| [Fnac](#) | **48.99€** | 0.065€ | Prix Juste ✅ |
+| [Fnac](#) | **51.98€** | 0.069€ | Prix Juste ✅ |
 | [LaGrandeRecre](#) | **59.99€** | 0.080€ | Prix Juste ✅ |
 | [Leclerc](https://www.e.leclerc/fp/lego-botanique-10342-le-joli-bouquet-de-fleurs-roses-set-pour-adultes-5702017812540) | **40.35€** | 0.054€ | TRÈS Bonne Affaire 🔥🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/10342) | **59.99€** | 0.080€ | Prix Juste ✅ |

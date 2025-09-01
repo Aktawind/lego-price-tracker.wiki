@@ -18,7 +18,7 @@
 | [Fnac](#) | **118.40€** | 0.150€ | Élevé ❌ |
 | [LaGrandeRecre](#) | **119.99€** | 0.152€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-disney-princess-le-chateau-des-princesses-et-les-animaux-royaux-43267-5702017814568) | **94.89€** | 0.121€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/43267) | **129.99€** | 0.165€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/43267) | **119.99€** | 0.152€ | Élevé ❌ |
 | [Ltoys](#) | **119.99€** | 0.152€ | Élevé ❌ |
 
 ## Évolution des prix

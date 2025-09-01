@@ -18,7 +18,7 @@
 | [Fnac](#) | **360.99€** | 0.093€ | Bonne Affaire ✅✅ |
 | [LaGrandeRecre](#) | **449.99€** | 0.116€ | Prix Juste ✅ |
 | [Leclerc](https://www.e.leclerc/fp/mclaren-p1-5702017595672) | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
-| [Lego](https://www.lego.com/fr-fr/product/42172) | **458.49€** | 0.118€ | Prix Juste ✅ |
+| [Lego](https://www.lego.com/fr-fr/product/42172) | **449.99€** | 0.116€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42172.png' alt='Graphique des prix' width='900'>

@@ -18,7 +18,7 @@
 | [Fnac](#) | **79.99€** | 0.071€ | TRÈS Bonne Affaire 🔥🔥🔥 |
 | [LaGrandeRecre](#) | **94.99€** | 0.084€ | TRÈS Bonne Affaire 🔥🔥🔥 |
 | [Leclerc](https://www.e.leclerc/fp/perseverance-l-astromobile-de-la-nasa-sur-mars-5702017425184) | **72.99€** | 0.064€ | TRÈS Bonne Affaire 🔥🔥🔥 |
-| [Lego](https://www.lego.com/fr-fr/product/42158) | **99.99€** | 0.088€ | Bonne Affaire ✅✅ |
+| [Lego](https://www.lego.com/fr-fr/product/42158) | **94.99€** | 0.084€ | TRÈS Bonne Affaire 🔥🔥🔥 |
 | [Ltoys](#) | **94.99€** | 0.084€ | TRÈS Bonne Affaire 🔥🔥🔥 |
 
 ## Évolution des prix

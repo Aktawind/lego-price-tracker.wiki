@@ -18,7 +18,7 @@
 | [Fnac](#) | **78.99€** | 0.150€ | Élevé ❌ |
 | [LaGrandeRecre](#) | **79.99€** | 0.152€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/la-planete-terre-et-la-lune-en-orbite-5702017584133?srsltid=AfmBOop8NM1B7783jZYpdYv0gv5VSAZBW-RUnZOD-Y5-SxNFC-i5PgnG) | **56.99€** | 0.108€ | Prix Juste ✅ |
-| [Lego](https://www.lego.com/fr-fr/product/42179) | **82.49€** | 0.157€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/42179) | **79.99€** | 0.152€ | Élevé ❌ |
 | [Ltoys](#) | **79.99€** | 0.152€ | Élevé ❌ |
 
 ## Évolution des prix

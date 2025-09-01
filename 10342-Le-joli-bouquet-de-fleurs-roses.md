@@ -18,7 +18,7 @@
 | [Fnac](#) | **48.99€** | 0.065€ | Prix Juste ✅ |
 | [LaGrandeRecre](#) | **59.99€** | 0.080€ | Prix Juste ✅ |
 | [Leclerc](https://www.e.leclerc/fp/lego-botanique-10342-le-joli-bouquet-de-fleurs-roses-set-pour-adultes-5702017812540) | **40.35€** | 0.054€ | TRÈS Bonne Affaire 🔥🔥🔥 |
-| [Lego](https://www.lego.com/fr-fr/product/10342) | **49.45€** | 0.066€ | Prix Juste ✅ |
+| [Lego](https://www.lego.com/fr-fr/product/10342) | **59.99€** | 0.080€ | Prix Juste ✅ |
 | [Ltoys](#) | **59.99€** | 0.080€ | Prix Juste ✅ |
 
 ## Évolution des prix

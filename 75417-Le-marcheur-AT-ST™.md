@@ -17,7 +17,7 @@
 | [Cdiscount](#) | **184.03€** | 0.122€ | Élevé ❌ |
 | [Fnac](#) | **199.99€** | 0.132€ | Élevé ❌ |
 | [LaGrandeRecre](#) | **199.99€** | 0.132€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/75417) | **207.59€** | 0.137€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/75417) | **152.90€** | 0.101€ | Prix Juste ✅ |
 | [Ltoys](#) | **199.99€** | 0.132€ | Élevé ❌ |
 
 ## Évolution des prix

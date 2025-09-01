@@ -19,7 +19,7 @@
 | LaGrandeRecre | **199.99€** | 0.132€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/75417) | **199.99€** | 0.132€ | Élevé ❌ |
 | Ltoys | **199.99€** | 0.132€ | Élevé ❌ |
-| Fnac | **201.69€** | 0.133€ | Élevé ❌ |
+| Fnac | **202.09€** | 0.134€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_75417.png' alt='Graphique des prix' width='900'>

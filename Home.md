@@ -1,9 +1,9 @@
 # Suivi des Prix LEGO
-Mis à jour le : 01/09/2025 à 15:55
+Mis à jour le : 01/09/2025 à 19:58
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
-| [<img src='https://www.lego.com/cdn/cs/set/assets/bltd4a3e6e4bf1b680c/10348_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10348-Bonsaï-d’érable-rouge-du-Japon) | **[Bonsaï d’érable rouge du Japon](10348-Bonsaï-d’érable-rouge-du-Japon)**<br>*10348* | **47.64€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/bltd4a3e6e4bf1b680c/10348_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10348-Bonsaï-d’érable-rouge-du-Japon) | **[Bonsaï d’érable rouge du Japon](10348-Bonsaï-d’érable-rouge-du-Japon)**<br>*10348* | **46.00€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8a933e3230c8710d/10357_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10357-Shelby-Cobra-427-SC) | **[Shelby Cobra 427 SC](10357-Shelby-Cobra-427-SC)**<br>*10357* | **149.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b9bd9113f7f11d9/72037_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](72037-Mario-Kart-Mario-et-kart-standard) | **[Mario Kart Mario et kart standard](72037-Mario-Kart-Mario-et-kart-standard)**<br>*72037* | **149.97€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt1a663eb568ea1092/10298.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10298-Vespa-125) | **[Vespa 125](10298-Vespa-125)**<br>*10298* | **75.21€** ✅✅<br>*sur Amazon* |

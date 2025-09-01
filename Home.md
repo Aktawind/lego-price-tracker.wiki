@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 01/09/2025 à 09:29
+Mis à jour le : 01/09/2025 à 09:51
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -21,4 +21,4 @@ Mis à jour le : 01/09/2025 à 09:29
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc5e58398c856ec9b/43267_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43267-Le-château-des-princesses-et-les-animaux-royaux) | **[Le château des princesses et les animaux royaux](43267-Le-château-des-princesses-et-les-animaux-royaux)**<br>*43267* | **94.89€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt1bcb187351a12753/10342_WEB_PRI_NOBG.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10342-Le-joli-bouquet-de-fleurs-roses) | **[Le joli bouquet de fleurs roses](10342-Le-joli-bouquet-de-fleurs-roses)**<br>*10342* | **33.32€** 🔥🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31167-Le-manoir-hanté) | **[Le manoir hanté](31167-Le-manoir-hanté)**<br>*31167* | **64.99€** <br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](60367-L’avion-de-ligne) | **[L’avion de ligne](60367-L’avion-de-ligne)**<br>*60367* | **74.78€** <br>*sur Carrefour* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](60367-L’avion-de-ligne) | **[L’avion de ligne](60367-L’avion-de-ligne)**<br>*60367* | **69.90€** ✅✅<br>*sur Carrefour* |

@@ -13,7 +13,7 @@
 |:---|:---:|:---:|:---:|
 | [Amazon](https://amzn.eu/d/1x42GYW) | **76.99€** | 0.084€ | Prix Juste ✅ |
 | [Auchan](https://www.auchan.fr/lego-lego-city-60367-l-avion-de-ligne-jouet-avec-bus-de-l-aeroport-remorqueur-camion-a-bagages-et-9-minifigurines/pr-C1718310) | **76.99€** | 0.084€ | Prix Juste ✅ |
-| [Carrefour](https://www.carrefour.fr/p/lego-city-l-avion-de-ligne-60367-lego-5702017416274) | **74.78€** | 0.082€ | Prix Juste ✅ |
+| [Carrefour](https://www.carrefour.fr/p/lego-city-l-avion-de-ligne-60367-lego-5702017416274) | **69.90€** | 0.077€ | Bonne Affaire ✅✅ |
 | [Leclerc](https://www.e.leclerc/fp/l-avion-de-ligne-5702017416274?srsltid=AfmBOorK1WUD-ZnAbLCczVAVBtBljFx-AHHh7iXqiXiScD6CX2JFzn2B) | **76.99€** | 0.084€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/60367) | **99.99€** | 0.110€ | Élevé ❌ |
 

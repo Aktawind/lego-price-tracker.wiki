@@ -6,16 +6,20 @@
 - **Prix juste estimé :** 80€
 - **Seuil Bonne Affaire :** < 64.22€
 - **Seuil TRÈS Bonne Affaire :** < 56.19€
-- **Prix le plus bas enregistré :** 94.89€
+- **Prix le plus bas enregistré :** 91.90€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Amazon](https://amzn.eu/d/0IEMO6h) | **94.89€** | 0.121€ | Élevé ❌ |
+| [Amazon](#) | **94.89€** | 0.121€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-disney-43267-la-chateau-des-princesses-et-les-animaux-royaux/pr-C1839464) | **114.99€** | 0.146€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-le-chateau-des-princesses-et-les-animaux-royaux-43267-lego-5702017814568) | **94.99€** | 0.121€ | Élevé ❌ |
+| [Cdiscount](#) | **94.89€** | 0.121€ | Élevé ❌ |
+| [Fnac](#) | **118.40€** | 0.150€ | Élevé ❌ |
+| [LaGrandeRecre](#) | **119.99€** | 0.152€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-disney-princess-le-chateau-des-princesses-et-les-animaux-royaux-43267-5702017814568) | **94.89€** | 0.121€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/43267) | **119.99€** | 0.152€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/43267) | **129.99€** | 0.165€ | Élevé ❌ |
+| [Ltoys](#) | **119.99€** | 0.152€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43267.png' alt='Graphique des prix' width='900'>

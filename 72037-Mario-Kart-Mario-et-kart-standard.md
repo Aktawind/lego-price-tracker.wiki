@@ -6,13 +6,20 @@
 - **Prix juste estimé :** 218€
 - **Seuil Bonne Affaire :** < 174.80€
 - **Seuil TRÈS Bonne Affaire :** < 152.95€
-- **Prix le plus bas enregistré :** 149.95€
+- **Prix le plus bas enregistré :** 129.90€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Amazon](https://www.amazon.fr/LEGO-Mario-Kart-Personnage-Construire/dp/B0DWM6NM4Y) | **149.97€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥🔥 |
-| [Lego](https://www.lego.com/fr-fr/product/72037) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
+| [Amazon](#) | **149.97€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥🔥 |
+| [Auchan](nan) | **149.99€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥🔥 |
+| [Carrefour](nan) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
+| [Cdiscount](#) | **149.97€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥🔥 |
+| [Fnac](#) | **163.84€** | 0.083€ | Bonne Affaire ✅✅ |
+| [LaGrandeRecre](#) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
+| [Leclerc](nan) | **149.97€** | 0.076€ | TRÈS Bonne Affaire 🔥🔥🔥 |
+| [Lego](https://www.lego.com/fr-fr/product/72037) | **174.99€** | 0.089€ | Prix Juste ✅ |
+| [Ltoys](#) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix
 <img src='./images/graph_72037.png' alt='Graphique des prix' width='900'>

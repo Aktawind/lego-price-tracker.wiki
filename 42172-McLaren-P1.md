@@ -11,11 +11,14 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Amazon](https://www.amazon.fr/LEGO-Technic-McLaren-Passionn%C3%A9s-V%C3%A9hicules/dp/B0CWH3TBGB) | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
+| [Amazon](#) | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
 | [Auchan](https://www.auchan.fr/lego-technic-42172-mclaren-p1-supercar/pr-C1814023) | **399.99€** | 0.103€ | Prix Juste ✅ |
 | [Carrefour](https://www.carrefour.fr/p/lego-mclaren-p1-42172-lego-5702017595672) | **349.99€** | 0.090€ | Bonne Affaire ✅✅ |
+| [Cdiscount](#) | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
+| [Fnac](#) | **360.99€** | 0.093€ | Bonne Affaire ✅✅ |
+| [LaGrandeRecre](#) | **449.99€** | 0.116€ | Prix Juste ✅ |
 | [Leclerc](https://www.e.leclerc/fp/mclaren-p1-5702017595672) | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
-| [Lego](https://www.lego.com/fr-fr/product/42172) | **449.99€** | 0.116€ | Prix Juste ✅ |
+| [Lego](https://www.lego.com/fr-fr/product/42172) | **458.49€** | 0.118€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42172.png' alt='Graphique des prix' width='900'>

@@ -11,7 +11,9 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Lego](https://www.lego.com/fr-fr/product/75639) | **129.99€** | 0.094€ | Élevé ❌ |
+| [Fnac](#) | **129.99€** | 0.094€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/75639) | **141.52€** | 0.103€ | Élevé ❌ |
+| [Ltoys](#) | **129.99€** | 0.094€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_75639.png' alt='Graphique des prix' width='900'>

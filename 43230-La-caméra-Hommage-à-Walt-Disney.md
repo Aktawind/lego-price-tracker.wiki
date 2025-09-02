@@ -1,17 +1,24 @@
+# La caméra Hommage à Walt Disney (43230)
 <img src='https://www.lego.com/cdn/cs/set/assets/blta0d2ef903df1c30c/43230.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de La caméra Hommage à Walt Disney' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Disney™ (0.102€/pièce)
-- **Prix juste estimé :** 83€
-- **Seuil 'Bonne Affaire' :** < 66.18€
-- **Seuil 'TRÈS Bonne Affaire' :** < 57.91€
+- **Collection :** Disney™
+- **Nombre de pièces :** 811
+- **Prix juste estimé :** 82.72€ (0.102€/pièce)
+- **Seuil Bonne Affaire :** < 66.18€
+- **Seuil TRÈS Bonne Affaire :** < 57.91€
 - **Prix le plus bas enregistré :** 86.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **86.99€** | 0.107€ | Élevé ❌ |
+| Amazon | **94.70€** | 0.117€ | Élevé ❌ |
+| Cdiscount | **97.93€** | 0.121€ | Élevé ❌ |
+| Fnac | **99.99€** | 0.123€ | Élevé ❌ |
+| LaGrandeRecre | **99.99€** | 0.123€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43230) | **99.99€** | 0.123€ | Élevé ❌ |
+| Ltoys | **99.99€** | 0.123€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43230.png' alt='Graphique des prix' width='900'>

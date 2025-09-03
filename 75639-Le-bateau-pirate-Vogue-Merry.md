@@ -13,10 +13,15 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Cdiscount | **129.99€** | 0.094€ | Élevé ❌ |
+| Fnac | **129.99€** | 0.094€ | Élevé ❌ |
 | LaGrandeRecre | **129.99€** | 0.094€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/75639) | **129.99€** | 0.094€ | Élevé ❌ |
 | Ltoys | **129.99€** | 0.094€ | Élevé ❌ |
-| Fnac | **137.79€** | 0.100€ | Élevé ❌ |
+| Amazon | **339.99€** | 0.247€ | Élevé ❌ |
+| Leclerc | **339.99€** | 0.247€ | Élevé ❌ |
+| Carrefour | **349.99€** | 0.254€ | Élevé ❌ |
+| Auchan | **399.99€** | 0.291€ | Élevé ❌ |
+| La Grande Récré | **449.99€** | 0.327€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_75639.png' alt='Graphique des prix' width='900'>

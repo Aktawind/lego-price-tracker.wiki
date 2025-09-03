@@ -4,7 +4,15 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Amazon | **17.99€** | - | - |
+| Cdiscount | **17.99€** | - | - |
+| Leclerc | **17.99€** | - | - |
+| Auchan | **22.99€** | - | - |
+| Carrefour | **24.99€** | - | - |
+| Fnac | **26.99€** | - | - |
+| La Grande Récré | **26.99€** | - | - |
 | [Lego](https://www.lego.com/fr-fr/product/77243) | **26.99€** | - | - |
+| Ltoys | **26.99€** | - | - |
 
 ## Évolution des prix
 <img src='./images/graph_77243.png' alt='Graphique des prix' width='900'>

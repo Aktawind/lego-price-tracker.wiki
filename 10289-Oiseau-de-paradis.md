@@ -12,7 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **274.49€** | 0.234€ | Élevé ❌ |
+| Amazon | **283.00€** | 0.241€ | Élevé ❌ |
 | Fnac | **299.99€** | 0.256€ | Élevé ❌ |
 
 ## Évolution des prix

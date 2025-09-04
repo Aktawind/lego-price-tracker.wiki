@@ -9,8 +9,8 @@
 | Leclerc | **17.99€** | - | - |
 | Auchan | **22.99€** | - | - |
 | Carrefour | **24.99€** | - | - |
-| Fnac | **26.99€** | - | - |
-| La Grande Récré | **26.99€** | - | - |
+| Fnac | **24.99€** | - | - |
+| LaGrandeRecre | **26.99€** | - | - |
 | [Lego](https://www.lego.com/fr-fr/product/77243) | **26.99€** | - | - |
 | Ltoys | **26.99€** | - | - |
 

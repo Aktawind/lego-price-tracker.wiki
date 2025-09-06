@@ -13,11 +13,11 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **17.99€** | 0.072€ | Prix Juste ✅ |
+| Cdiscount | **17.99€** | 0.072€ | Prix Juste ✅ |
 | Leclerc | **17.99€** | 0.072€ | Prix Juste ✅ |
-| KidInn | **22.99€** | 0.092€ | Élevé ❌ |
 | Auchan | **22.99€** | 0.092€ | Élevé ❌ |
+| KidInn | **22.99€** | 0.092€ | Élevé ❌ |
 | Fnac | **22.99€** | 0.092€ | Élevé ❌ |
-| Cdiscount | **23.99€** | 0.096€ | Élevé ❌ |
 | Carrefour | **24.99€** | 0.100€ | Élevé ❌ |
 | JouéClub | **26.99€** | 0.108€ | Élevé ❌ |
 | La Grande Récré | **26.99€** | 0.108€ | Élevé ❌ |

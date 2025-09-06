@@ -7,7 +7,7 @@
 - **Prix juste estimé :** 82.72€ (0.102€/pièce)
 - **Seuil Bonne Affaire :** < 66.18€
 - **Seuil TRÈS Bonne Affaire :** < 57.91€
-- **Prix le plus bas enregistré :** 86.99€
+- **Prix le plus bas enregistré :** 74.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
@@ -21,7 +21,7 @@
 | Ltoys | **99.99€** | 0.123€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43230) | **99.99€** | 0.123€ | Élevé ❌ |
 | KidInn | **102.99€** | 0.127€ | Élevé ❌ |
-| [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **115.85€** | 0.143€ | Élevé ❌ |
+| [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **116.66€** | 0.144€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43230.png' alt='Graphique des prix' width='900'>

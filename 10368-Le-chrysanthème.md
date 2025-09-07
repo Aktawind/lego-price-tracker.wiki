@@ -23,6 +23,7 @@
 | La Grande Récré | **29.99€** | 0.108€ | Élevé ❌ |
 | LaGrandeRecre | **29.99€** | 0.108€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10368) | **29.99€** | 0.108€ | Élevé ❌ |
+| Ltoys | **29.99€** | 0.108€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10368.png' alt='Graphique des prix' width='900'>

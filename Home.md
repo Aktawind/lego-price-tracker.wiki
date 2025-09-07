@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 07/09/2025 à 05:14
+Mis à jour le : 07/09/2025 à 13:00
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -21,3 +21,5 @@ Mis à jour le : 07/09/2025 à 05:14
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](60367-L’avion-de-ligne) | **[L’avion de ligne](60367-L’avion-de-ligne)**<br>*60367* | **69.90€** ✅✅<br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8dac22afe99a2c70/77243_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](77243-Voiture-F1®-Oracle-Red-Bull-Racing-RB20) | **[Voiture F1® Oracle Red Bull Racing RB20](77243-Voiture-F1®-Oracle-Red-Bull-Racing-RB20)**<br>*77243* | **17.99€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt43e116a81cdae61f/40825_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40825-La-couronne-d’Halloween) | **[La couronne d’Halloween](40825-La-couronne-d’Halloween)**<br>*40825* | **39.99€** 🔥🔥<br>*sur Lego* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/bltc4a6c2103a34f22e/10313_alt2.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10313-Bouquet-de-fleurs-sauvages) | **[Bouquet de fleurs sauvages](10313-Bouquet-de-fleurs-sauvages)**<br>*10313* | **59.99€** ✅✅<br>*sur Lego* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/bltb2f845ffd52a25b0/10329.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10329-Les-plantes-miniatures) | **[Les plantes miniatures](10329-Les-plantes-miniatures)**<br>*10329* | **37.95€** 🔥🔥<br>*sur Amazon* |

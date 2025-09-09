@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 08/09/2025 à 17:48
+Mis à jour le : 09/09/2025 à 05:17
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -24,3 +24,7 @@ Mis à jour le : 08/09/2025 à 17:48
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc4a6c2103a34f22e/10313_alt2.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10313-Bouquet-de-fleurs-sauvages) | **[Bouquet de fleurs sauvages](10313-Bouquet-de-fleurs-sauvages)**<br>*10313* | **59.99€** ✅✅<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltb2f845ffd52a25b0/10329.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10329-Les-plantes-miniatures) | **[Les plantes miniatures](10329-Les-plantes-miniatures)**<br>*10329* | **37.95€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt53711dac56e01b36/10280_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10280-Bouquet-de-fleurs) | **[Bouquet de fleurs](10280-Bouquet-de-fleurs)**<br>*10280* | **38.99€** 🔥🔥<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt5b9064fcb12ba88b/10370_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10370-L’étoile-de-Noël) | **[L’étoile de Noël](10370-L’étoile-de-Noël)**<br>*10370* | **49.99€** <br>*sur Lego* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b30046d62bfedb3/43278_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43278-Château-d’Arendelle-et-palais-de-glace-d’Elsa-miniatures) | **[Château d’Arendelle et palais de glace d’Elsa miniatures](43278-Château-d’Arendelle-et-palais-de-glace-d’Elsa-miniatures)**<br>*43278* | **49.99€** <br>*sur Carrefour* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt9a53be3e8553bce6/40478_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40478-Le-château-Disney-miniature) | **[Le château Disney miniature](40478-Le-château-Disney-miniature)**<br>*40478* | **39.99€** 🔥🔥<br>*sur Lego* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blte3899e6f083ec338/43260_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43260-L'île-de-Vaiana-miniature) | **[L'île de Vaiana miniature](43260-L'île-de-Vaiana-miniature)**<br>*43260* | **15.94€** <br>*sur Fnac* |

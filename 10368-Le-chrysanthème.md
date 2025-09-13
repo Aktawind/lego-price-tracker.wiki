@@ -12,8 +12,8 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **18.22€** | 0.066€ | Prix Juste ✅ |
 | Cdiscount | **18.22€** | 0.066€ | Prix Juste ✅ |
+| Amazon | **19.52€** | 0.070€ | Prix Juste ✅ |
 | [Leclerc](https://www.e.leclerc/fp/lego-icons-10368-le-chrysantheme-set-de-construction-5702017719689) | **19.52€** | 0.070€ | Prix Juste ✅ |
 | [Auchan](https://www.auchan.fr/lego-icons-10368-chrysantheme-collection-botanique/pr-C1802539) | **24.99€** | 0.090€ | Élevé ❌ |
 | Fnac | **25.99€** | 0.093€ | Élevé ❌ |

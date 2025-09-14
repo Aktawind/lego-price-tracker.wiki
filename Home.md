@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 13/09/2025 à 05:15
+Mis à jour le : 14/09/2025 à 05:16
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -13,7 +13,7 @@ Mis à jour le : 13/09/2025 à 05:15
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc2edb6b35f8051ba/10289_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10289-Oiseau-de-paradis) | **[Oiseau de paradis](10289-Oiseau-de-paradis)**<br>*10289* | **283.00€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta0d2ef903df1c30c/43230.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43230-La-caméra-Hommage-à-Walt-Disney) | **[La caméra Hommage à Walt Disney](43230-La-caméra-Hommage-à-Walt-Disney)**<br>*43230* | **74.99€** <br>*sur Cdiscount* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/bltdbc3129b50f61480/10368_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10368-Le-chrysanthème) | **[Le chrysanthème](10368-Le-chrysanthème)**<br>*10368* | **18.22€** <br>*sur Cdiscount* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/bltdbc3129b50f61480/10368_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10368-Le-chrysanthème) | **[Le chrysanthème](10368-Le-chrysanthème)**<br>*10368* | **18.22€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt56c61562d64dc2e4/43257_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43257-Angel) | **[Angel](43257-Angel)**<br>*43257* | **47.39€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt98568413538e8f35/75417_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](75417-Le-marcheur-AT-ST™) | **[Le marcheur AT-ST™](75417-Le-marcheur-AT-ST™)**<br>*75417* | **169.99€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc5e58398c856ec9b/43267_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43267-Le-château-des-princesses-et-les-animaux-royaux) | **[Le château des princesses et les animaux royaux](43267-Le-château-des-princesses-et-les-animaux-royaux)**<br>*43267* | **94.89€** <br>*sur Amazon* |

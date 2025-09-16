@@ -14,10 +14,10 @@
 |:---|:---:|:---:|:---:|
 | Auchan | **107.99€** | 0.078€ | Prix Juste ✅ |
 | Leclerc | **107.99€** | 0.078€ | Prix Juste ✅ |
-| JouéClub | **109.99€** | 0.080€ | Prix Juste ✅ |
+| Cdiscount | **109.99€** | 0.080€ | Prix Juste ✅ |
 | Amazon | **109.99€** | 0.080€ | Prix Juste ✅ |
+| JouéClub | **109.99€** | 0.080€ | Prix Juste ✅ |
 | KidInn | **116.99€** | 0.085€ | Prix Juste ✅ |
-| Cdiscount | **126.30€** | 0.092€ | Élevé ❌ |
 | Fnac | **129.99€** | 0.094€ | Élevé ❌ |
 | Carrefour | **129.99€** | 0.094€ | Élevé ❌ |
 | La Grande Récré | **129.99€** | 0.094€ | Élevé ❌ |

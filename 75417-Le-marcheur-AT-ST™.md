@@ -12,14 +12,14 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Cdiscount | **159.99€** | 0.106€ | Élevé ❌ |
 | Amazon | **169.99€** | 0.112€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-star-wars75417-le-marcheur-at-st/pr-C1844702) | **169.99€** | 0.112€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-le-marcheur-at-st-75417-lego-5702017817668) | **169.99€** | 0.112€ | Élevé ❌ |
+| Cdiscount | **169.99€** | 0.112€ | Élevé ❌ |
 | Ltoys | **169.99€** | 0.112€ | Élevé ❌ |
 | KidInn | **188.99€** | 0.125€ | Élevé ❌ |
-| JouéClub | **189.99€** | 0.126€ | Élevé ❌ |
-| Fnac | **198.61€** | 0.131€ | Élevé ❌ |
+| Fnac | **197.20€** | 0.130€ | Élevé ❌ |
+| JouéClub | **199.99€** | 0.132€ | Élevé ❌ |
 | La Grande Récré | **199.99€** | 0.132€ | Élevé ❌ |
 | LaGrandeRecre | **199.99€** | 0.132€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/75417) | **199.99€** | 0.132€ | Élevé ❌ |

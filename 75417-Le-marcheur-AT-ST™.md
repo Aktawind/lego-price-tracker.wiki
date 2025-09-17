@@ -7,7 +7,7 @@
 - **Prix juste estimé :** 154.93€ (0.102€/pièce)
 - **Seuil Bonne Affaire :** < 123.94€
 - **Seuil TRÈS Bonne Affaire :** < 108.45€
-- **Prix le plus bas enregistré :** 159.99€
+- **Prix le plus bas enregistré :** 169.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
@@ -18,7 +18,7 @@
 | Cdiscount | **169.99€** | 0.112€ | Élevé ❌ |
 | Ltoys | **169.99€** | 0.112€ | Élevé ❌ |
 | KidInn | **188.99€** | 0.125€ | Élevé ❌ |
-| Fnac | **197.20€** | 0.130€ | Élevé ❌ |
+| Fnac | **197.70€** | 0.131€ | Élevé ❌ |
 | JouéClub | **199.99€** | 0.132€ | Élevé ❌ |
 | La Grande Récré | **199.99€** | 0.132€ | Élevé ❌ |
 | LaGrandeRecre | **199.99€** | 0.132€ | Élevé ❌ |

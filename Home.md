@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 20/09/2025 à 05:15
+Mis à jour le : 21/09/2025 à 05:16
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|

@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 23/09/2025 à 05:16
+Mis à jour le : 23/09/2025 à 18:27
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -28,3 +28,6 @@ Mis à jour le : 23/09/2025 à 05:16
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b30046d62bfedb3/43278_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43278-Château-d’Arendelle-et-palais-de-glace-d’Elsa-miniatures) | **[Château d’Arendelle et palais de glace d’Elsa miniatures](43278-Château-d’Arendelle-et-palais-de-glace-d’Elsa-miniatures)**<br>*43278* | **49.99€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9a53be3e8553bce6/40478_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40478-Le-château-Disney-miniature) | **[Le château Disney miniature](40478-Le-château-Disney-miniature)**<br>*40478* | **39.99€** 🔥🔥<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blte3899e6f083ec338/43260_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43260-L'île-de-Vaiana-miniature) | **[L'île de Vaiana miniature](43260-L'île-de-Vaiana-miniature)**<br>*43260* | **17.99€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt8ceb255a3e66c253/10796.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10796-Nom-non-trouvé) | **[Nom non trouvé](10796-Nom-non-trouvé)**<br>*10796* | **27.42€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt0a45cbfbac56a36b/77246_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](77246-Nom-non-trouvé) | **[Nom non trouvé](77246-Nom-non-trouvé)**<br>*77246* | **18.99€** ✅✅<br>*sur Cdiscount* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt5014244d8d8dc8ad/42154.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](42154-Nom-non-trouvé) | **[Nom non trouvé](42154-Nom-non-trouvé)**<br>*42154* | **79.99€** 🔥🔥<br>*sur Carrefour* |

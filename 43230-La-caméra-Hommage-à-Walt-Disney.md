@@ -7,13 +7,13 @@
 - **Prix juste estimé :** 82.72€ (0.102€/pièce)
 - **Seuil Bonne Affaire :** < 66.18€
 - **Seuil TRÈS Bonne Affaire :** < 57.91€
-- **Prix le plus bas enregistré :** 74.99€
+- **Prix le plus bas enregistré :** 63.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Carrefour | **63.99€** | 0.079€ | Bonne Affaire ✅✅ |
 | Leclerc | **74.99€** | 0.092€ | Prix Juste ✅ |
-| Carrefour | **79.99€** | 0.099€ | Prix Juste ✅ |
 | Amazon | **90.35€** | 0.111€ | Élevé ❌ |
 | JouéClub | **99.99€** | 0.123€ | Élevé ❌ |
 | La Grande Récré | **99.99€** | 0.123€ | Élevé ❌ |
@@ -23,7 +23,7 @@
 | Ltoys | **99.99€** | 0.123€ | Élevé ❌ |
 | KidInn | **102.99€** | 0.127€ | Élevé ❌ |
 | Cdiscount | **108.99€** | 0.134€ | Élevé ❌ |
-| [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **117.43€** | 0.145€ | Élevé ❌ |
+| [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **116.19€** | 0.143€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43230.png' alt='Graphique des prix' width='900'>

@@ -7,16 +7,16 @@
 - **Prix juste estimé :** 38.73€ (0.082€/pièce)
 - **Seuil Bonne Affaire :** < 30.98€
 - **Seuil TRÈS Bonne Affaire :** < 27.11€
-- **Prix le plus bas enregistré :** 42.61€
+- **Prix le plus bas enregistré :** 39.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| [Carrefour](https://www.carrefour.fr/p/lego-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-lego-5702017814674) | **39.99€** | 0.084€ | Élevé ❌ |
 | Amazon | **45.97€** | 0.097€ | Élevé ❌ |
 | Cdiscount | **45.97€** | 0.097€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-botanique-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-5702017814674) | **45.97€** | 0.097€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-botanicals-icons-10348-bonsai-d-erable-rouge-du-japon/pr-C1839443) | **49.99€** | 0.105€ | Élevé ❌ |
-| [Carrefour](https://www.carrefour.fr/p/lego-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-lego-5702017814674) | **49.99€** | 0.105€ | Élevé ❌ |
 | KidInn | **52.99€** | 0.112€ | Élevé ❌ |
 | JouéClub | **59.99€** | 0.127€ | Élevé ❌ |
 | Fnac | **59.99€** | 0.127€ | Élevé ❌ |

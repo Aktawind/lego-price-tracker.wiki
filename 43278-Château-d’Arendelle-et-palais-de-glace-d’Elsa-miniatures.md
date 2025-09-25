@@ -7,12 +7,12 @@
 - **Prix juste estimé :** 31.21€ (0.102€/pièce)
 - **Seuil Bonne Affaire :** < 24.97€
 - **Seuil TRÈS Bonne Affaire :** < 21.85€
-- **Prix le plus bas enregistré :** 49.99€
+- **Prix le plus bas enregistré :** 46.90€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **49.99€** | 0.163€ | Élevé ❌ |
+| Carrefour | **46.90€** | 0.153€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43278) | **49.99€** | 0.163€ | Élevé ❌ |
 
 ## Évolution des prix

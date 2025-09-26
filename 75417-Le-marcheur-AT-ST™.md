@@ -16,8 +16,8 @@
 | [Auchan](https://www.auchan.fr/lego-star-wars75417-le-marcheur-at-st/pr-C1844702) | **169.99€** | 0.112€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-le-marcheur-at-st-75417-lego-5702017817668) | **169.99€** | 0.112€ | Élevé ❌ |
 | Cdiscount | **169.99€** | 0.112€ | Élevé ❌ |
-| KidInn | **188.00€** | 0.124€ | Élevé ❌ |
-| Fnac | **191.21€** | 0.126€ | Élevé ❌ |
+| KidInn | **187.99€** | 0.124€ | Élevé ❌ |
+| Fnac | **194.64€** | 0.129€ | Élevé ❌ |
 | JouéClub | **199.99€** | 0.132€ | Élevé ❌ |
 | La Grande Récré | **199.99€** | 0.132€ | Élevé ❌ |
 | LaGrandeRecre | **199.99€** | 0.132€ | Élevé ❌ |

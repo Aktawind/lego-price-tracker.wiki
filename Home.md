@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 25/09/2025 à 11:13
+Mis à jour le : 26/09/2025 à 05:17
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -7,7 +7,7 @@ Mis à jour le : 25/09/2025 à 11:13
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8a933e3230c8710d/10357_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10357-Shelby-Cobra-427-SC) | **[Shelby Cobra 427 SC](10357-Shelby-Cobra-427-SC)**<br>*10357* | **149.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b9bd9113f7f11d9/72037_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](72037-Mario-Kart-Mario-et-kart-standard) | **[Mario Kart Mario et kart standard](72037-Mario-Kart-Mario-et-kart-standard)**<br>*72037* | **135.99€** 🔥🔥<br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt1a663eb568ea1092/10298.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10298-Vespa-125) | **[Vespa 125](10298-Vespa-125)**<br>*10298* | **71.99€** ✅✅<br>*sur Carrefour* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42172-McLaren-P1) | **[McLaren P1](42172-McLaren-P1)**<br>*42172* | **279.99€** 🔥🔥<br>*sur Carrefour* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42172-McLaren-P1) | **[McLaren P1](42172-McLaren-P1)**<br>*42172* | **339.99€** ✅✅<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](75639-Le-bateau-pirate-Vogue-Merry) | **[Le bateau pirate Vogue Merry](75639-Le-bateau-pirate-Vogue-Merry)**<br>*75639* | **99.99€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt27ee0bb344dc3271/10375_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10375-Dragons-Krokmou) | **[Dragons Krokmou](10375-Dragons-Krokmou)**<br>*10375* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc2edb6b35f8051ba/10289_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10289-Oiseau-de-paradis) | **[Oiseau de paradis](10289-Oiseau-de-paradis)**<br>*10289* | **283.00€** <br>*sur Amazon* |

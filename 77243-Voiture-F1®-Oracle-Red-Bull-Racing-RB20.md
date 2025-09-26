@@ -14,8 +14,8 @@
 |:---|:---:|:---:|:---:|
 | Carrefour | **15.99€** | 0.064€ | Bonne Affaire ✅✅ |
 | Amazon | **17.99€** | 0.072€ | Prix Juste ✅ |
-| Cdiscount | **17.99€** | 0.072€ | Prix Juste ✅ |
 | Leclerc | **17.99€** | 0.072€ | Prix Juste ✅ |
+| Cdiscount | **19.95€** | 0.079€ | Prix Juste ✅ |
 | Fnac | **22.99€** | 0.092€ | Élevé ❌ |
 | KidInn | **22.99€** | 0.092€ | Élevé ❌ |
 | Auchan | **22.99€** | 0.092€ | Élevé ❌ |

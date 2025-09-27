@@ -16,7 +16,7 @@
 | Cdiscount | **89.99€** | 0.061€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **94.90€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **96.99€** | 0.066€ | TRÈS Bonne Affaire 🔥🔥 |
-| Amazon | **106.33€** | 0.072€ | Bonne Affaire ✅✅ |
+| Amazon | **105.32€** | 0.072€ | Bonne Affaire ✅✅ |
 | JouéClub | **119.99€** | 0.082€ | Prix Juste ✅ |
 | La Grande Récré | **119.99€** | 0.082€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/42154) | **119.99€** | 0.082€ | Prix Juste ✅ |

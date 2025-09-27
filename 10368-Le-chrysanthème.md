@@ -16,8 +16,8 @@
 | Amazon | **19.52€** | 0.070€ | Prix Juste ✅ |
 | Cdiscount | **19.52€** | 0.070€ | Prix Juste ✅ |
 | [Leclerc](https://www.e.leclerc/fp/lego-icons-10368-le-chrysantheme-set-de-construction-5702017719689) | **19.52€** | 0.070€ | Prix Juste ✅ |
+| Fnac | **24.99€** | 0.090€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-icons-10368-chrysantheme-collection-botanique/pr-C1802539) | **24.99€** | 0.090€ | Élevé ❌ |
-| Fnac | **25.99€** | 0.093€ | Élevé ❌ |
 | KidInn | **29.99€** | 0.108€ | Élevé ❌ |
 | JouéClub | **29.99€** | 0.108€ | Élevé ❌ |
 | La Grande Récré | **29.99€** | 0.108€ | Élevé ❌ |

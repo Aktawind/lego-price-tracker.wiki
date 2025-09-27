@@ -14,11 +14,11 @@
 |:---|:---:|:---:|:---:|
 | Carrefour | **15.99€** | 0.064€ | Bonne Affaire ✅✅ |
 | Amazon | **17.99€** | 0.072€ | Prix Juste ✅ |
+| Cdiscount | **17.99€** | 0.072€ | Prix Juste ✅ |
 | Leclerc | **17.99€** | 0.072€ | Prix Juste ✅ |
-| Cdiscount | **19.95€** | 0.079€ | Prix Juste ✅ |
-| Fnac | **22.99€** | 0.092€ | Élevé ❌ |
-| KidInn | **22.99€** | 0.092€ | Élevé ❌ |
+| Fnac | **21.99€** | 0.088€ | Prix Juste ✅ |
 | Auchan | **22.99€** | 0.092€ | Élevé ❌ |
+| KidInn | **22.99€** | 0.092€ | Élevé ❌ |
 | JouéClub | **26.99€** | 0.108€ | Élevé ❌ |
 | La Grande Récré | **26.99€** | 0.108€ | Élevé ❌ |
 | LaGrandeRecre | **26.99€** | 0.108€ | Élevé ❌ |

@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 27/09/2025 à 05:17
+Mis à jour le : 28/09/2025 à 05:17
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -10,7 +10,7 @@ Mis à jour le : 27/09/2025 à 05:17
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42172-McLaren-P1) | **[McLaren P1](42172-McLaren-P1)**<br>*42172* | **339.99€** ✅✅<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](75639-Le-bateau-pirate-Vogue-Merry) | **[Le bateau pirate Vogue Merry](75639-Le-bateau-pirate-Vogue-Merry)**<br>*75639* | **99.99€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt27ee0bb344dc3271/10375_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10375-Dragons-Krokmou) | **[Dragons Krokmou](10375-Dragons-Krokmou)**<br>*10375* | **69.99€** <br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/bltc2edb6b35f8051ba/10289_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10289-Oiseau-de-paradis) | **[Oiseau de paradis](10289-Oiseau-de-paradis)**<br>*10289* | **299.99€** <br>*sur Fnac* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/bltc2edb6b35f8051ba/10289_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10289-Oiseau-de-paradis) | **[Oiseau de paradis](10289-Oiseau-de-paradis)**<br>*10289* | **283.00€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta0d2ef903df1c30c/43230.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43230-La-caméra-Hommage-à-Walt-Disney) | **[La caméra Hommage à Walt Disney](43230-La-caméra-Hommage-à-Walt-Disney)**<br>*43230* | **63.99€** ✅✅<br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltdbc3129b50f61480/10368_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10368-Le-chrysanthème) | **[Le chrysanthème](10368-Le-chrysanthème)**<br>*10368* | **19.19€** <br>*sur Carrefour* |

@@ -15,12 +15,13 @@
 | Amazon | **27.42€** | 0.166€ | Élevé ❌ |
 | Leclerc | **27.42€** | 0.166€ | Élevé ❌ |
 | Cdiscount | **27.72€** | 0.168€ | Élevé ❌ |
-| Carrefour | **31.99€** | 0.194€ | Élevé ❌ |
-| Fnac | **32.48€** | 0.197€ | Élevé ❌ |
+| Fnac | **31.33€** | 0.190€ | Élevé ❌ |
+| Rue du Commerce | **31.56€** | 0.191€ | Élevé ❌ |
 | Auchan | **34.99€** | 0.212€ | Élevé ❌ |
 | KidInn | **38.99€** | 0.236€ | Élevé ❌ |
-| JouéClub | **39.99€** | 0.242€ | Élevé ❌ |
+| Carrefour | **39.99€** | 0.242€ | Élevé ❌ |
 | La Grande Récré | **39.99€** | 0.242€ | Élevé ❌ |
+| JouéClub | **39.99€** | 0.242€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10796) | **39.99€** | 0.242€ | Élevé ❌ |
 | Ltoys | **39.99€** | 0.242€ | Élevé ❌ |
 

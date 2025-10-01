@@ -17,7 +17,7 @@
 | Amazon | **94.90€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **94.99€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **96.99€** | 0.066€ | TRÈS Bonne Affaire 🔥🔥 |
-| Rue du Commerce | **107.56€** | 0.073€ | Bonne Affaire ✅✅ |
+| Rue du Commerce | **108.57€** | 0.074€ | Bonne Affaire ✅✅ |
 | La Grande Récré | **119.99€** | 0.082€ | Prix Juste ✅ |
 | JouéClub | **119.99€** | 0.082€ | Prix Juste ✅ |
 | Ltoys | **119.99€** | 0.082€ | Prix Juste ✅ |

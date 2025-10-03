@@ -12,7 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **45.97€** | 0.097€ | Élevé ❌ |
+| Amazon | **45.94€** | 0.097€ | Élevé ❌ |
 | Cdiscount | **45.97€** | 0.097€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-botanique-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-5702017814674) | **45.97€** | 0.097€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-lego-5702017814674) | **45.99€** | 0.097€ | Élevé ❌ |

@@ -2,11 +2,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltb7a1123d80cfb95b/40809_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de La maison en pain d’épices festive' width='400'>
 
 ## Analyse du Prix
-- **Collection :** nan
+- **Collection :** LEGO® Icons
 - **Nombre de pièces :** 498
-- **Prix juste estimé :** 49.80€ (0.100€/pièce)
-- **Seuil Bonne Affaire :** < 39.84€
-- **Seuil TRÈS Bonne Affaire :** < 34.86€
+- **Prix juste estimé :** 43.97€ (0.088€/pièce)
+- **Seuil Bonne Affaire :** < 35.18€
+- **Seuil TRÈS Bonne Affaire :** < 30.78€
 - **Prix le plus bas enregistré :** 39.99€
 
 ## Prix Actuels par Site

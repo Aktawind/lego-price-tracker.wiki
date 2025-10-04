@@ -2,11 +2,11 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltd098a69c834e3ab1/10361_WEB_PRI_NOBG.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le train de Noël' width='400'>
 
 ## Analyse du Prix
-- **Collection :** nan
+- **Collection :** LEGO® Icons
 - **Nombre de pièces :** 956
-- **Prix juste estimé :** 95.60€ (0.100€/pièce)
-- **Seuil Bonne Affaire :** < 76.48€
-- **Seuil TRÈS Bonne Affaire :** < 66.92€
+- **Prix juste estimé :** 84.41€ (0.088€/pièce)
+- **Seuil Bonne Affaire :** < 67.53€
+- **Seuil TRÈS Bonne Affaire :** < 59.09€
 - **Prix le plus bas enregistré :** 119.99€
 
 ## Prix Actuels par Site

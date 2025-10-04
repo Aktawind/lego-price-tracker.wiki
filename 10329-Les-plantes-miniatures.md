@@ -22,6 +22,7 @@
 | JouéClub | **49.99€** | 0.066€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/10329) | **49.99€** | 0.066€ | Prix Juste ✅ |
 | La Grande Récré | **49.99€** | 0.066€ | Prix Juste ✅ |
+| Ltoys | **49.99€** | 0.066€ | Prix Juste ✅ |
 | KidInn | **53.49€** | 0.071€ | Prix Juste ✅ |
 
 ## Évolution des prix

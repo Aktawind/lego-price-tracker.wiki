@@ -16,10 +16,10 @@
 | Cdiscount | **94.89€** | 0.121€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-disney-princess-le-chateau-des-princesses-et-les-animaux-royaux-43267-5702017814568) | **94.89€** | 0.121€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-le-chateau-des-princesses-et-les-animaux-royaux-43267-lego-5702017814568) | **94.99€** | 0.121€ | Élevé ❌ |
-| Rue du Commerce | **112.62€** | 0.143€ | Élevé ❌ |
+| Rue du Commerce | **107.45€** | 0.137€ | Élevé ❌ |
 | KidInn | **113.49€** | 0.144€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-disney-43267-la-chateau-des-princesses-et-les-animaux-royaux/pr-C1839464) | **114.99€** | 0.146€ | Élevé ❌ |
-| Fnac | **119.59€** | 0.152€ | Élevé ❌ |
+| Fnac | **119.99€** | 0.152€ | Élevé ❌ |
 | La Grande Récré | **119.99€** | 0.152€ | Élevé ❌ |
 | JouéClub | **119.99€** | 0.152€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43267) | **119.99€** | 0.152€ | Élevé ❌ |

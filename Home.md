@@ -1,10 +1,10 @@
 # Suivi des Prix LEGO
-Mis à jour le : 07/10/2025 à 05:17
+Mis à jour le : 08/10/2025 à 05:18
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc2edb6b35f8051ba/10289_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10289-Oiseau-de-paradis) | **[Oiseau de paradis](10289-Oiseau-de-paradis)**<br>*10289* | **283.00€** <br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt1a663eb568ea1092/10298.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10298-Vespa-125) | **[Vespa 125](10298-Vespa-125)**<br>*10298* | **75.21€** ✅✅<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt1a663eb568ea1092/10298.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10298-Vespa-125) | **[Vespa 125](10298-Vespa-125)**<br>*10298* | **71.40€** ✅✅<br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2069f4aa0d3bb63a/10325.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10325-Le-chalet-alpin) | **[Le chalet alpin](10325-Le-chalet-alpin)**<br>*10325* | **99.99€** ✅✅<br>*sur JouéClub* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3c4e5efcccc53a93/10339_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10339-Le-bureau-de-poste-du-Père-Noël) | **[Le bureau de poste du Père Noël](10339-Le-bureau-de-poste-du-Père-Noël)**<br>*10339* | **99.99€** ✅✅<br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltd4a3e6e4bf1b680c/10348_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10348-Bonsaï-d’érable-rouge-du-Japon) | **[Bonsaï d’érable rouge du Japon](10348-Bonsaï-d’érable-rouge-du-Japon)**<br>*10348* | **45.94€** <br>*sur Amazon* |
@@ -13,7 +13,7 @@ Mis à jour le : 07/10/2025 à 05:17
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt5b9064fcb12ba88b/10370_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10370-L’étoile-de-Noël) | **[L’étoile de Noël](10370-L’étoile-de-Noël)**<br>*10370* | **49.99€** <br>*sur Ltoys* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt27ee0bb344dc3271/10375_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10375-Dragons-Krokmou) | **[Dragons Krokmou](10375-Dragons-Krokmou)**<br>*10375* | **69.99€** <br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31167-Le-manoir-hanté) | **[Le manoir hanté](31167-Le-manoir-hanté)**<br>*31167* | **64.99€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31167-Le-manoir-hanté) | **[Le manoir hanté](31167-Le-manoir-hanté)**<br>*31167* | **54.08€** <br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9a53be3e8553bce6/40478_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40478-Le-château-Disney-miniature) | **[Le château Disney miniature](40478-Le-château-Disney-miniature)**<br>*40478* | **39.99€** 🔥🔥<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltb7a1123d80cfb95b/40809_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40809-La-maison-en-pain-d’épices-festive) | **[La maison en pain d’épices festive](40809-La-maison-en-pain-d’épices-festive)**<br>*40809* | **39.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc307fd1f5230e03d/40820_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40820-Minifigurine-du-Père-Noël-grand-format) | **[Minifigurine du Père Noël grand format](40820-Minifigurine-du-Père-Noël-grand-format)**<br>*40820* | **54.99€** <br>*sur Lego* |

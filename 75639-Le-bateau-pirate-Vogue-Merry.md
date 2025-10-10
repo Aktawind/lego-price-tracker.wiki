@@ -18,7 +18,7 @@
 | Fnac | **107.99€** | 0.078€ | Prix Juste ✅ |
 | Leclerc | **107.99€** | 0.078€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.080€ | Prix Juste ✅ |
-| Cdiscount | **127.88€** | 0.093€ | Élevé ❌ |
+| Cdiscount | **123.97€** | 0.090€ | Élevé ❌ |
 | Rue du Commerce | **129.95€** | 0.094€ | Élevé ❌ |
 | Ltoys | **129.99€** | 0.094€ | Élevé ❌ |
 | La Grande Récré | **129.99€** | 0.094€ | Élevé ❌ |

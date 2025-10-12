@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 11/10/2025 à 06:02
+Mis à jour le : 12/10/2025 à 05:17
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -14,7 +14,7 @@ Mis à jour le : 11/10/2025 à 06:02
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt27ee0bb344dc3271/10375_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10375-Dragons-Krokmou) | **[Dragons Krokmou](10375-Dragons-Krokmou)**<br>*10375* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt73662553f9401b9b/31154.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31154-Les-animaux-de-la-forêt :-Le-renard-roux) | **[Les animaux de la forêt : Le renard roux](31154-Les-animaux-de-la-forêt :-Le-renard-roux)**<br>*31154* | **49.99€** ✅✅<br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31167-Le-manoir-hanté) | **[Le manoir hanté](31167-Le-manoir-hanté)**<br>*31167* | **64.99€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31167-Le-manoir-hanté) | **[Le manoir hanté](31167-Le-manoir-hanté)**<br>*31167* | **64.99€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9a53be3e8553bce6/40478_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40478-Le-château-Disney-miniature) | **[Le château Disney miniature](40478-Le-château-Disney-miniature)**<br>*40478* | **39.99€** 🔥🔥<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltb7a1123d80cfb95b/40809_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40809-La-maison-en-pain-d’épices-festive) | **[La maison en pain d’épices festive](40809-La-maison-en-pain-d’épices-festive)**<br>*40809* | **39.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc307fd1f5230e03d/40820_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40820-Minifigurine-du-Père-Noël-grand-format) | **[Minifigurine du Père Noël grand format](40820-Minifigurine-du-Père-Noël-grand-format)**<br>*40820* | **54.99€** <br>*sur Lego* |
@@ -29,4 +29,4 @@ Mis à jour le : 11/10/2025 à 06:02
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](60367-L’avion-de-ligne) | **[L’avion de ligne](60367-L’avion-de-ligne)**<br>*60367* | **69.90€** ✅✅<br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b9bd9113f7f11d9/72037_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](72037-Mario-Kart-Mario-et-kart-standard) | **[Mario Kart Mario et kart standard](72037-Mario-Kart-Mario-et-kart-standard)**<br>*72037* | **142.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt98568413538e8f35/75417_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](75417-Le-marcheur-AT-ST™) | **[Le marcheur AT-ST™](75417-Le-marcheur-AT-ST™)**<br>*75417* | **161.75€** <br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](75639-Le-bateau-pirate-Vogue-Merry) | **[Le bateau pirate Vogue Merry](75639-Le-bateau-pirate-Vogue-Merry)**<br>*75639* | **99.99€** <br>*sur Carrefour* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](75639-Le-bateau-pirate-Vogue-Merry) | **[Le bateau pirate Vogue Merry](75639-Le-bateau-pirate-Vogue-Merry)**<br>*75639* | **99.99€** <br>*sur Amazon* |

@@ -12,11 +12,11 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Amazon | **99.99€** | 0.073€ | Prix Juste ✅ |
 | Carrefour | **99.99€** | 0.073€ | Prix Juste ✅ |
-| Amazon | **107.99€** | 0.078€ | Prix Juste ✅ |
+| Fnac | **99.99€** | 0.073€ | Prix Juste ✅ |
+| Cdiscount | **106.75€** | 0.078€ | Prix Juste ✅ |
 | Auchan | **107.99€** | 0.078€ | Prix Juste ✅ |
-| Cdiscount | **107.99€** | 0.078€ | Prix Juste ✅ |
-| Fnac | **107.99€** | 0.078€ | Prix Juste ✅ |
 | Leclerc | **107.99€** | 0.078€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.080€ | Prix Juste ✅ |
 | Rue du Commerce | **129.95€** | 0.094€ | Élevé ❌ |

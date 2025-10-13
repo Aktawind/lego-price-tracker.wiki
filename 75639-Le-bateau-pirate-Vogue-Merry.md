@@ -15,7 +15,7 @@
 | Amazon | **99.99€** | 0.073€ | Prix Juste ✅ |
 | Carrefour | **99.99€** | 0.073€ | Prix Juste ✅ |
 | Fnac | **99.99€** | 0.073€ | Prix Juste ✅ |
-| Cdiscount | **106.75€** | 0.078€ | Prix Juste ✅ |
+| Cdiscount | **105.69€** | 0.077€ | Prix Juste ✅ |
 | Auchan | **107.99€** | 0.078€ | Prix Juste ✅ |
 | Leclerc | **107.99€** | 0.078€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.080€ | Prix Juste ✅ |

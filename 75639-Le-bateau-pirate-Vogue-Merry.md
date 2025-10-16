@@ -18,10 +18,10 @@
 | Cdiscount | **105.69€** | 0.077€ | Prix Juste ✅ |
 | Auchan | **107.99€** | 0.078€ | Prix Juste ✅ |
 | Leclerc | **107.99€** | 0.078€ | Prix Juste ✅ |
+| La Grande Récré | **109.99€** | 0.080€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.080€ | Prix Juste ✅ |
 | Rue du Commerce | **129.95€** | 0.094€ | Élevé ❌ |
 | Ltoys | **129.99€** | 0.094€ | Élevé ❌ |
-| La Grande Récré | **129.99€** | 0.094€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/75639) | **129.99€** | 0.094€ | Élevé ❌ |
 | LaGrandeRecre | **129.99€** | 0.094€ | Élevé ❌ |
 | KidInn | **168.99€** | 0.123€ | Élevé ❌ |

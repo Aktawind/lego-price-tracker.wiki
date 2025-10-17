@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 16/10/2025 à 05:19
+Mis à jour le : 17/10/2025 à 05:18
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -29,4 +29,4 @@ Mis à jour le : 16/10/2025 à 05:19
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](60367-L’avion-de-ligne) | **[L’avion de ligne](60367-L’avion-de-ligne)**<br>*60367* | **72.17€** ✅✅<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b9bd9113f7f11d9/72037_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](72037-Mario-Kart-Mario-et-kart-standard) | **[Mario Kart Mario et kart standard](72037-Mario-Kart-Mario-et-kart-standard)**<br>*72037* | **142.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt98568413538e8f35/75417_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](75417-Le-marcheur-AT-ST™) | **[Le marcheur AT-ST™](75417-Le-marcheur-AT-ST™)**<br>*75417* | **161.75€** <br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](75639-Le-bateau-pirate-Vogue-Merry) | **[Le bateau pirate Vogue Merry](75639-Le-bateau-pirate-Vogue-Merry)**<br>*75639* | **99.99€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](75639-Le-bateau-pirate-Vogue-Merry) | **[Le bateau pirate Vogue Merry](75639-Le-bateau-pirate-Vogue-Merry)**<br>*75639* | **99.99€** <br>*sur Carrefour* |

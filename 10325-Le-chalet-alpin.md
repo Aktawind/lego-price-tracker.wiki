@@ -17,7 +17,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/10325) | **99.99€** | 0.066€ | Bonne Affaire ✅✅ |
 | Amazon | **121.52€** | 0.080€ | Prix Juste ✅ |
 | Cdiscount | **132.95€** | 0.088€ | Prix Juste ✅ |
-| KidInn | **138.99€** | 0.092€ | Élevé ❌ |
+| KidInn | **132.99€** | 0.088€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_10325.png' alt='Graphique des prix' width='900'>

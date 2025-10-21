@@ -19,7 +19,7 @@
 | Rue du Commerce | **111.38€** | 0.142€ | Élevé ❌ |
 | KidInn | **113.49€** | 0.144€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-disney-43267-la-chateau-des-princesses-et-les-animaux-royaux/pr-C1839464) | **114.99€** | 0.146€ | Élevé ❌ |
-| Fnac | **117.77€** | 0.150€ | Élevé ❌ |
+| Fnac | **116.42€** | 0.148€ | Élevé ❌ |
 | La Grande Récré | **119.99€** | 0.152€ | Élevé ❌ |
 | JouéClub | **119.99€** | 0.152€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43267) | **119.99€** | 0.152€ | Élevé ❌ |

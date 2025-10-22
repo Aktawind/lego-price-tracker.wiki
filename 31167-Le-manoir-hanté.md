@@ -15,16 +15,16 @@
 | Carrefour | **64.99€** | 0.088€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-creator-le-manoir-hante-jouet-de-construction-31167-5702017822426) | **64.99€** | 0.088€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-creator-31167-le-manoir-hante/pr-C1844715) | **69.99€** | 0.095€ | Élevé ❌ |
+| Amazon | **69.99€** | 0.095€ | Élevé ❌ |
 | KidInn | **79.99€** | 0.109€ | Élevé ❌ |
-| Amazon | **81.10€** | 0.110€ | Élevé ❌ |
 | Cdiscount | **81.99€** | 0.111€ | Élevé ❌ |
-| Fnac | **84.02€** | 0.114€ | Élevé ❌ |
 | Rue du Commerce | **89.95€** | 0.122€ | Élevé ❌ |
-| La Grande Récré | **89.99€** | 0.122€ | Élevé ❌ |
 | JouéClub | **89.99€** | 0.122€ | Élevé ❌ |
+| Ltoys | **89.99€** | 0.122€ | Élevé ❌ |
+| La Grande Récré | **89.99€** | 0.122€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/31167) | **89.99€** | 0.122€ | Élevé ❌ |
 | LaGrandeRecre | **89.99€** | 0.122€ | Élevé ❌ |
-| Ltoys | **89.99€** | 0.122€ | Élevé ❌ |
+| Fnac | **92.79€** | 0.126€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31167.png' alt='Graphique des prix' width='900'>

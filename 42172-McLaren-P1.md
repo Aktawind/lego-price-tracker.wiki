@@ -14,8 +14,8 @@
 |:---|:---:|:---:|:---:|
 | Amazon | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
 | [Carrefour](https://www.carrefour.fr/p/lego-mclaren-p1-42172-lego-5702017595672) | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
-| Cdiscount | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
 | [Leclerc](https://www.e.leclerc/fp/mclaren-p1-5702017595672) | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
+| Cdiscount | **349.99€** | 0.090€ | Bonne Affaire ✅✅ |
 | Fnac | **370.99€** | 0.095€ | Bonne Affaire ✅✅ |
 | KidInn | **398.99€** | 0.102€ | Prix Juste ✅ |
 | Rue du Commerce | **399.99€** | 0.103€ | Prix Juste ✅ |

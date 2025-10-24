@@ -21,9 +21,9 @@
 | La Grande Récré | **109.99€** | 0.080€ | Prix Juste ✅ |
 | Rue du Commerce | **129.95€** | 0.094€ | Élevé ❌ |
 | Ltoys | **129.99€** | 0.094€ | Élevé ❌ |
-| Fnac | **129.99€** | 0.094€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/75639) | **129.99€** | 0.094€ | Élevé ❌ |
 | LaGrandeRecre | **129.99€** | 0.094€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/75639) | **129.99€** | 0.094€ | Élevé ❌ |
+| Fnac | **130.44€** | 0.095€ | Élevé ❌ |
 | KidInn | **168.99€** | 0.123€ | Élevé ❌ |
 
 ## Évolution des prix

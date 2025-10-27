@@ -16,11 +16,11 @@
 | Amazon | **99.99€** | 0.073€ | Prix Juste ✅ |
 | Cdiscount | **99.99€** | 0.073€ | Prix Juste ✅ |
 | Carrefour | **99.99€** | 0.073€ | Prix Juste ✅ |
-| Leclerc | **107.99€** | 0.078€ | Prix Juste ✅ |
+| Fnac | **99.99€** | 0.073€ | Prix Juste ✅ |
 | Auchan | **107.99€** | 0.078€ | Prix Juste ✅ |
+| Leclerc | **107.99€** | 0.078€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.080€ | Prix Juste ✅ |
 | La Grande Récré | **109.99€** | 0.080€ | Prix Juste ✅ |
-| Fnac | **128.99€** | 0.094€ | Élevé ❌ |
 | Rue du Commerce | **129.95€** | 0.094€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/75639) | **129.99€** | 0.094€ | Élevé ❌ |
 | LaGrandeRecre | **129.99€** | 0.094€ | Élevé ❌ |

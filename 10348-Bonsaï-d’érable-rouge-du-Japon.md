@@ -12,19 +12,19 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Ltoys | **42.00€** | 0.089€ | Élevé ❌ |
 | Amazon | **43.64€** | 0.092€ | Élevé ❌ |
-| Cdiscount | **43.64€** | 0.092€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-botanique-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-5702017814674) | **43.64€** | 0.092€ | Élevé ❌ |
+| Cdiscount | **43.64€** | 0.092€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-lego-5702017814674) | **45.99€** | 0.097€ | Élevé ❌ |
-| Fnac | **48.33€** | 0.102€ | Élevé ❌ |
+| Fnac | **49.70€** | 0.105€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-botanicals-icons-10348-bonsai-d-erable-rouge-du-japon/pr-C1839443) | **49.99€** | 0.105€ | Élevé ❌ |
 | KidInn | **52.99€** | 0.112€ | Élevé ❌ |
-| JouéClub | **54.99€** | 0.116€ | Élevé ❌ |
 | La Grande Récré | **54.99€** | 0.116€ | Élevé ❌ |
+| JouéClub | **54.99€** | 0.116€ | Élevé ❌ |
 | Rue du Commerce | **59.95€** | 0.126€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/10348) | **59.99€** | 0.127€ | Élevé ❌ |
 | LaGrandeRecre | **59.99€** | 0.127€ | Élevé ❌ |
-| Ltoys | **59.99€** | 0.127€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/10348) | **59.99€** | 0.127€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10348.png' alt='Graphique des prix' width='900'>

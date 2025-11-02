@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/31154) | **49.99€** | 0.075€ | Bonne Affaire ✅✅ |
-| Amazon | **56.93€** | 0.085€ | Prix Juste ✅ |
+| Amazon | **59.70€** | 0.090€ | Prix Juste ✅ |
 | Cdiscount | **73.07€** | 0.110€ | Élevé ❌ |
 | KidInn | **76.99€** | 0.115€ | Élevé ❌ |
 

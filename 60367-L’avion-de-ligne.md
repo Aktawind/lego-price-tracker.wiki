@@ -17,8 +17,8 @@
 | Cdiscount | **72.17€** | 0.079€ | Bonne Affaire ✅✅ |
 | [Leclerc](https://www.e.leclerc/fp/l-avion-de-ligne-5702017416274?srsltid=AfmBOorK1WUD-ZnAbLCczVAVBtBljFx-AHHh7iXqiXiScD6CX2JFzn2B) | **72.17€** | 0.079€ | Bonne Affaire ✅✅ |
 | [Auchan](https://www.auchan.fr/lego-lego-city-60367-l-avion-de-ligne-jouet-avec-bus-de-l-aeroport-remorqueur-camion-a-bagages-et-9-minifigurines/pr-C1718310) | **79.99€** | 0.088€ | Prix Juste ✅ |
-| Fnac | **94.00€** | 0.103€ | Élevé ❌ |
 | KidInn | **94.49€** | 0.103€ | Élevé ❌ |
+| Fnac | **97.00€** | 0.106€ | Élevé ❌ |
 | Rue du Commerce | **99.95€** | 0.109€ | Élevé ❌ |
 | La Grande Récré | **99.99€** | 0.110€ | Élevé ❌ |
 | JouéClub | **99.99€** | 0.110€ | Élevé ❌ |

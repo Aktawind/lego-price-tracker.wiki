@@ -19,7 +19,7 @@
 | KidInn | **188.99€** | 0.125€ | Élevé ❌ |
 | JouéClub | **189.99€** | 0.126€ | Élevé ❌ |
 | La Grande Récré | **189.99€** | 0.126€ | Élevé ❌ |
-| Fnac | **198.33€** | 0.131€ | Élevé ❌ |
+| Fnac | **191.05€** | 0.126€ | Élevé ❌ |
 | Rue du Commerce | **199.90€** | 0.132€ | Élevé ❌ |
 | LaGrandeRecre | **199.99€** | 0.132€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/75417) | **199.99€** | 0.132€ | Élevé ❌ |

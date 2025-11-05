@@ -24,7 +24,7 @@
 | La Grande Récré | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72037) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | LaGrandeRecre | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
-| KidInn | **184.00€** | 0.093€ | Prix Juste ✅ |
+| KidInn | **183.99€** | 0.093€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_72037.png' alt='Graphique des prix' width='900'>

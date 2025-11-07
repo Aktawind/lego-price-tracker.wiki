@@ -17,7 +17,7 @@
 | Cdiscount | **17.99€** | 0.103€ | Élevé ❌ |
 | KidInn | **17.99€** | 0.103€ | Élevé ❌ |
 | Leclerc | **17.99€** | 0.103€ | Élevé ❌ |
-| Rue du Commerce | **19.19€** | 0.110€ | Élevé ❌ |
+| Rue du Commerce | **19.68€** | 0.112€ | Élevé ❌ |
 | Carrefour | **19.99€** | 0.114€ | Élevé ❌ |
 | JouéClub | **19.99€** | 0.114€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43260) | **19.99€** | 0.114€ | Élevé ❌ |

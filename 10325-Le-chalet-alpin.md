@@ -15,8 +15,8 @@
 | JouéClub | **99.99€** | 0.066€ | Bonne Affaire ✅✅ |
 | La Grande Récré | **99.99€** | 0.066€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/10325) | **99.99€** | 0.066€ | Bonne Affaire ✅✅ |
-| KidInn | **131.99€** | 0.087€ | Prix Juste ✅ |
 | Cdiscount | **132.95€** | 0.088€ | Prix Juste ✅ |
+| KidInn | **132.99€** | 0.088€ | Prix Juste ✅ |
 | Amazon | **139.95€** | 0.092€ | Élevé ❌ |
 
 ## Évolution des prix

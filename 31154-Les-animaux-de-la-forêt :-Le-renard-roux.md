@@ -14,8 +14,8 @@
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/31154) | **49.99€** | 0.075€ | Bonne Affaire ✅✅ |
 | Amazon | **55.94€** | 0.084€ | Prix Juste ✅ |
-| Cdiscount | **67.16€** | 0.101€ | Élevé ❌ |
-| KidInn | **77.99€** | 0.117€ | Élevé ❌ |
+| Cdiscount | **68.78€** | 0.103€ | Élevé ❌ |
+| KidInn | **76.99€** | 0.115€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31154.png' alt='Graphique des prix' width='900'>

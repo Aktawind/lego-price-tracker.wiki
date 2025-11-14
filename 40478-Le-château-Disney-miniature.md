@@ -13,8 +13,8 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/40478) | **39.99€** | 0.071€ | TRÈS Bonne Affaire 🔥🔥 |
-| KidInn | **49.99€** | 0.088€ | Prix Juste ✅ |
-| Amazon | **54.88€** | 0.097€ | Prix Juste ✅ |
+| KidInn | **54.99€** | 0.097€ | Prix Juste ✅ |
+| Amazon | **56.51€** | 0.100€ | Prix Juste ✅ |
 | Fnac | **59.89€** | 0.106€ | Élevé ❌ |
 | Ltoys | **59.99€** | 0.106€ | Élevé ❌ |
 | Cdiscount | **64.98€** | 0.115€ | Élevé ❌ |

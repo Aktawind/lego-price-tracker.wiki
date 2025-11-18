@@ -7,18 +7,18 @@
 - **Prix juste estimé :** 91.30€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 73.04€
 - **Seuil TRÈS Bonne Affaire :** < 63.91€
-- **Prix le plus bas enregistré :** 69.90€
+- **Prix le plus bas enregistré :** 58.39€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| [Carrefour](https://www.carrefour.fr/p/lego-city-l-avion-de-ligne-60367-lego-5702017416274) | **58.39€** | 0.064€ | TRÈS Bonne Affaire 🔥🔥 |
 | Amazon | **72.17€** | 0.079€ | Bonne Affaire ✅✅ |
-| Cdiscount | **72.17€** | 0.079€ | Bonne Affaire ✅✅ |
 | [Leclerc](https://www.e.leclerc/fp/l-avion-de-ligne-5702017416274?srsltid=AfmBOorK1WUD-ZnAbLCczVAVBtBljFx-AHHh7iXqiXiScD6CX2JFzn2B) | **72.17€** | 0.079€ | Bonne Affaire ✅✅ |
-| [Carrefour](https://www.carrefour.fr/p/lego-city-l-avion-de-ligne-60367-lego-5702017416274) | **74.99€** | 0.082€ | Prix Juste ✅ |
 | [Auchan](https://www.auchan.fr/lego-lego-city-60367-l-avion-de-ligne-jouet-avec-bus-de-l-aeroport-remorqueur-camion-a-bagages-et-9-minifigurines/pr-C1718310) | **79.99€** | 0.088€ | Prix Juste ✅ |
-| KidInn | **94.99€** | 0.104€ | Élevé ❌ |
-| Fnac | **97.95€** | 0.107€ | Élevé ❌ |
+| Cdiscount | **89.54€** | 0.098€ | Prix Juste ✅ |
+| KidInn | **92.99€** | 0.102€ | Élevé ❌ |
+| Fnac | **98.00€** | 0.107€ | Élevé ❌ |
 | Rue du Commerce | **99.95€** | 0.109€ | Élevé ❌ |
 | La Grande Récré | **99.99€** | 0.110€ | Élevé ❌ |
 | JouéClub | **99.99€** | 0.110€ | Élevé ❌ |

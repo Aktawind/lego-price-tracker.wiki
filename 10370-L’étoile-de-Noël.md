@@ -12,10 +12,11 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Ltoys | **49.99€** | 0.082€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10370) | **49.99€** | 0.082€ | Élevé ❌ |
+| Ltoys | **49.99€** | 0.082€ | Élevé ❌ |
+| Fnac | **54.20€** | 0.089€ | Élevé ❌ |
 | Cdiscount | **56.15€** | 0.092€ | Élevé ❌ |
-| KidInn | **79.99€** | 0.132€ | Élevé ❌ |
+| KidInn | **67.49€** | 0.111€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10370.png' alt='Graphique des prix' width='900'>

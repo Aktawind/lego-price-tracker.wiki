@@ -16,7 +16,7 @@
 | Ltoys | **49.99€** | 0.082€ | Élevé ❌ |
 | Fnac | **54.20€** | 0.089€ | Élevé ❌ |
 | Cdiscount | **56.15€** | 0.092€ | Élevé ❌ |
-| KidInn | **67.49€** | 0.111€ | Élevé ❌ |
+| KidInn | **64.49€** | 0.106€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10370.png' alt='Graphique des prix' width='900'>

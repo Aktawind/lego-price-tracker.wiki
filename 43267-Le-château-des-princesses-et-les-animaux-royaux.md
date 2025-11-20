@@ -12,19 +12,19 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **83.99€** | 0.107€ | Élevé ❌ |
+| Cdiscount | **83.99€** | 0.107€ | Élevé ❌ |
 | Fnac | **83.99€** | 0.107€ | Élevé ❌ |
-| Cdiscount | **94.89€** | 0.121€ | Élevé ❌ |
 | [Leclerc](https://www.e.leclerc/fp/lego-disney-princess-le-chateau-des-princesses-et-les-animaux-royaux-43267-5702017814568) | **94.89€** | 0.121€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-le-chateau-des-princesses-et-les-animaux-royaux-43267-lego-5702017814568) | **94.99€** | 0.121€ | Élevé ❌ |
 | Rue du Commerce | **112.84€** | 0.143€ | Élevé ❌ |
-| KidInn | **113.49€** | 0.144€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-disney-43267-la-chateau-des-princesses-et-les-animaux-royaux/pr-C1839464) | **114.99€** | 0.146€ | Élevé ❌ |
-| La Grande Récré | **119.99€** | 0.152€ | Élevé ❌ |
+| Amazon | **119.99€** | 0.152€ | Élevé ❌ |
 | JouéClub | **119.99€** | 0.152€ | Élevé ❌ |
+| Ltoys | **119.99€** | 0.152€ | Élevé ❌ |
+| La Grande Récré | **119.99€** | 0.152€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43267) | **119.99€** | 0.152€ | Élevé ❌ |
 | LaGrandeRecre | **119.99€** | 0.152€ | Élevé ❌ |
-| Ltoys | **119.99€** | 0.152€ | Élevé ❌ |
+| KidInn | **120.49€** | 0.153€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43267.png' alt='Graphique des prix' width='900'>

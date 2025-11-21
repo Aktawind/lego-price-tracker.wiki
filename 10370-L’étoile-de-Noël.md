@@ -15,7 +15,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/10370) | **49.99€** | 0.082€ | Élevé ❌ |
 | Ltoys | **49.99€** | 0.082€ | Élevé ❌ |
 | Fnac | **54.20€** | 0.089€ | Élevé ❌ |
-| Cdiscount | **56.15€** | 0.092€ | Élevé ❌ |
+| Cdiscount | **59.36€** | 0.098€ | Élevé ❌ |
 | KidInn | **64.49€** | 0.106€ | Élevé ❌ |
 
 ## Évolution des prix

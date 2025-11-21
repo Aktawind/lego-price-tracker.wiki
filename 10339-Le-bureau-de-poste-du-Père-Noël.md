@@ -19,7 +19,7 @@
 | La Grande Récré | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/10339) | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | Ltoys | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
-| KidInn | **119.99€** | 0.083€ | Prix Juste ✅ |
+| KidInn | **163.99€** | 0.114€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10339.png' alt='Graphique des prix' width='900'>

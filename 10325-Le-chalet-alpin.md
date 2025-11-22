@@ -18,7 +18,7 @@
 | Fnac | **115.99€** | 0.076€ | Prix Juste ✅ |
 | Cdiscount | **132.95€** | 0.088€ | Prix Juste ✅ |
 | KidInn | **132.99€** | 0.088€ | Prix Juste ✅ |
-| Amazon | **139.95€** | 0.092€ | Élevé ❌ |
+| Amazon | **145.14€** | 0.096€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10325.png' alt='Graphique des prix' width='900'>

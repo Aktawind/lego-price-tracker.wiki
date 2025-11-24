@@ -14,16 +14,16 @@
 |:---|:---:|:---:|:---:|
 | Leclerc | **74.99€** | 0.092€ | Prix Juste ✅ |
 | Carrefour | **79.99€** | 0.099€ | Prix Juste ✅ |
-| Cdiscount | **83.32€** | 0.103€ | Élevé ❌ |
 | Fnac | **88.00€** | 0.109€ | Élevé ❌ |
-| Amazon | **95.88€** | 0.118€ | Élevé ❌ |
+| Amazon | **99.98€** | 0.123€ | Élevé ❌ |
 | La Grande Récré | **99.99€** | 0.123€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/43230) | **99.99€** | 0.123€ | Élevé ❌ |
 | LaGrandeRecre | **99.99€** | 0.123€ | Élevé ❌ |
 | JouéClub | **99.99€** | 0.123€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/43230) | **99.99€** | 0.123€ | Élevé ❌ |
 | Ltoys | **99.99€** | 0.123€ | Élevé ❌ |
+| Cdiscount | **102.99€** | 0.127€ | Élevé ❌ |
 | KidInn | **102.99€** | 0.127€ | Élevé ❌ |
-| [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **104.36€** | 0.129€ | Élevé ❌ |
+| [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **104.21€** | 0.128€ | Élevé ❌ |
 | Rue du Commerce | **109.68€** | 0.135€ | Élevé ❌ |
 
 ## Évolution des prix

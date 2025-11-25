@@ -15,7 +15,7 @@
 | Leclerc | **74.99€** | 0.092€ | Prix Juste ✅ |
 | Carrefour | **79.99€** | 0.099€ | Prix Juste ✅ |
 | Fnac | **88.00€** | 0.109€ | Élevé ❌ |
-| Amazon | **99.98€** | 0.123€ | Élevé ❌ |
+| Amazon | **97.63€** | 0.120€ | Élevé ❌ |
 | La Grande Récré | **99.99€** | 0.123€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43230) | **99.99€** | 0.123€ | Élevé ❌ |
 | LaGrandeRecre | **99.99€** | 0.123€ | Élevé ❌ |
@@ -24,7 +24,7 @@
 | Cdiscount | **102.99€** | 0.127€ | Élevé ❌ |
 | KidInn | **102.99€** | 0.127€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **104.21€** | 0.128€ | Élevé ❌ |
-| Rue du Commerce | **109.68€** | 0.135€ | Élevé ❌ |
+| Rue du Commerce | **108.32€** | 0.134€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43230.png' alt='Graphique des prix' width='900'>

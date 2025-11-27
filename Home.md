@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 26/11/2025 à 05:21
+Mis à jour le : 27/11/2025 à 05:21
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -7,7 +7,7 @@ Mis à jour le : 26/11/2025 à 05:21
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt1a663eb568ea1092/10298.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10298-Vespa-125) | **[Vespa 125](10298-Vespa-125)**<br>*10298* | **71.40€** ✅✅<br>*sur Leclerc* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2069f4aa0d3bb63a/10325.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10325-Le-chalet-alpin) | **[Le chalet alpin](10325-Le-chalet-alpin)**<br>*10325* | **99.99€** ✅✅<br>*sur JouéClub* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3c4e5efcccc53a93/10339_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10339-Le-bureau-de-poste-du-Père-Noël) | **[Le bureau de poste du Père Noël](10339-Le-bureau-de-poste-du-Père-Noël)**<br>*10339* | **99.99€** ✅✅<br>*sur Cdiscount* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/bltd4a3e6e4bf1b680c/10348_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10348-Bonsaï-d’érable-rouge-du-Japon) | **[Bonsaï d’érable rouge du Japon](10348-Bonsaï-d’érable-rouge-du-Japon)**<br>*10348* | **42.00€** <br>*sur Ltoys* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/bltd4a3e6e4bf1b680c/10348_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10348-Bonsaï-d’érable-rouge-du-Japon) | **[Bonsaï d’érable rouge du Japon](10348-Bonsaï-d’érable-rouge-du-Japon)**<br>*10348* | **43.64€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8a933e3230c8710d/10357_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10357-Shelby-Cobra-427-SC) | **[Shelby Cobra 427 SC](10357-Shelby-Cobra-427-SC)**<br>*10357* | **149.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltd098a69c834e3ab1/10361_WEB_PRI_NOBG.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10361-Le-train-de-Noël) | **[Le train de Noël](10361-Le-train-de-Noël)**<br>*10361* | **119.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt5b9064fcb12ba88b/10370_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10370-L’étoile-de-Noël) | **[L’étoile de Noël](10370-L’étoile-de-Noël)**<br>*10370* | **49.99€** <br>*sur Lego* |

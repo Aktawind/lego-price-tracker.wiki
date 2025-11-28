@@ -12,7 +12,6 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **72.17€** | 0.079€ | Bonne Affaire ✅✅ |
 | Cdiscount | **72.17€** | 0.079€ | Bonne Affaire ✅✅ |
 | [Leclerc](https://www.e.leclerc/fp/l-avion-de-ligne-5702017416274?srsltid=AfmBOorK1WUD-ZnAbLCczVAVBtBljFx-AHHh7iXqiXiScD6CX2JFzn2B) | **72.17€** | 0.079€ | Bonne Affaire ✅✅ |
 | [Carrefour](https://www.carrefour.fr/p/lego-city-l-avion-de-ligne-60367-lego-5702017416274) | **74.99€** | 0.082€ | Prix Juste ✅ |
@@ -20,11 +19,12 @@
 | KidInn | **90.99€** | 0.100€ | Prix Juste ✅ |
 | Fnac | **98.00€** | 0.107€ | Élevé ❌ |
 | Rue du Commerce | **99.95€** | 0.109€ | Élevé ❌ |
-| La Grande Récré | **99.99€** | 0.110€ | Élevé ❌ |
 | JouéClub | **99.99€** | 0.110€ | Élevé ❌ |
+| Ltoys | **99.99€** | 0.110€ | Élevé ❌ |
+| La Grande Récré | **99.99€** | 0.110€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/60367) | **99.99€** | 0.110€ | Élevé ❌ |
 | LaGrandeRecre | **99.99€** | 0.110€ | Élevé ❌ |
-| Ltoys | **99.99€** | 0.110€ | Élevé ❌ |
+| Amazon | **100.99€** | 0.111€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_60367.png' alt='Graphique des prix' width='900'>

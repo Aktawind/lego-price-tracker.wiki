@@ -12,14 +12,15 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| La Grande Récré | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
+| [Lego](https://www.lego.com/fr-fr/product/10339) | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | JouéClub | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | Ltoys | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
-| [Lego](https://www.lego.com/fr-fr/product/10339) | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
-| La Grande Récré | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
+| Fnac | **119.99€** | 0.083€ | Prix Juste ✅ |
 | Amazon | **119.99€** | 0.083€ | Prix Juste ✅ |
-| Cdiscount | **121.53€** | 0.084€ | Prix Juste ✅ |
+| Carrefour | **127.09€** | 0.088€ | Prix Juste ✅ |
 | KidInn | **130.99€** | 0.091€ | Élevé ❌ |
-| Fnac | **147.82€** | 0.103€ | Élevé ❌ |
+| Cdiscount | **148.66€** | 0.103€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10339.png' alt='Graphique des prix' width='900'>

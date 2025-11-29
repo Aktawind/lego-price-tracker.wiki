@@ -23,7 +23,7 @@
 | Ltoys | **19.99€** | 0.114€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43260) | **19.99€** | 0.114€ | Élevé ❌ |
 | Rue du Commerce | **19.99€** | 0.114€ | Élevé ❌ |
-| Fnac | **22.53€** | 0.129€ | Élevé ❌ |
+| Fnac | **22.70€** | 0.130€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43260.png' alt='Graphique des prix' width='900'>

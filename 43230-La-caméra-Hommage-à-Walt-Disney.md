@@ -18,13 +18,13 @@
 | JouéClub | **99.99€** | 0.123€ | Élevé ❌ |
 | Ltoys | **99.99€** | 0.123€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43230) | **99.99€** | 0.123€ | Élevé ❌ |
-| Amazon | **100.55€** | 0.124€ | Élevé ❌ |
 | KidInn | **103.99€** | 0.128€ | Élevé ❌ |
-| Fnac | **104.60€** | 0.129€ | Élevé ❌ |
 | Carrefour | **105.81€** | 0.130€ | Élevé ❌ |
+| Fnac | **108.90€** | 0.134€ | Élevé ❌ |
 | Cdiscount | **109.98€** | 0.136€ | Élevé ❌ |
-| [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **111.77€** | 0.138€ | Élevé ❌ |
-| Rue du Commerce | **111.90€** | 0.138€ | Élevé ❌ |
+| [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **110.96€** | 0.137€ | Élevé ❌ |
+| Rue du Commerce | **111.63€** | 0.138€ | Élevé ❌ |
+| Amazon | **114.96€** | 0.142€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43230.png' alt='Graphique des prix' width='900'>

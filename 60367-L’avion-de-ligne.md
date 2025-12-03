@@ -17,14 +17,14 @@
 | [Auchan](https://www.auchan.fr/lego-lego-city-60367-l-avion-de-ligne-jouet-avec-bus-de-l-aeroport-remorqueur-camion-a-bagages-et-9-minifigurines/pr-C1718310) | **79.99€** | 0.088€ | Prix Juste ✅ |
 | [Carrefour](https://www.carrefour.fr/p/lego-city-l-avion-de-ligne-60367-lego-5702017416274) | **85.79€** | 0.094€ | Prix Juste ✅ |
 | KidInn | **90.99€** | 0.100€ | Prix Juste ✅ |
-| Amazon | **98.38€** | 0.108€ | Élevé ❌ |
+| Amazon | **98.59€** | 0.108€ | Élevé ❌ |
 | Rue du Commerce | **99.95€** | 0.109€ | Élevé ❌ |
-| Fnac | **99.99€** | 0.110€ | Élevé ❌ |
-| La Grande Récré | **99.99€** | 0.110€ | Élevé ❌ |
 | JouéClub | **99.99€** | 0.110€ | Élevé ❌ |
+| Ltoys | **99.99€** | 0.110€ | Élevé ❌ |
+| La Grande Récré | **99.99€** | 0.110€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/60367) | **99.99€** | 0.110€ | Élevé ❌ |
 | LaGrandeRecre | **99.99€** | 0.110€ | Élevé ❌ |
-| Ltoys | **99.99€** | 0.110€ | Élevé ❌ |
+| Fnac | **100.81€** | 0.110€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_60367.png' alt='Graphique des prix' width='900'>

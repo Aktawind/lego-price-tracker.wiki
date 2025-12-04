@@ -17,9 +17,9 @@
 | KidInn | **110.99€** | 0.141€ | Élevé ❌ |
 | Rue du Commerce | **111.73€** | 0.142€ | Élevé ❌ |
 | Fnac | **113.67€** | 0.144€ | Élevé ❌ |
-| Amazon | **115.45€** | 0.147€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-disney-43267-la-chateau-des-princesses-et-les-animaux-royaux/pr-C1839464) | **115.45€** | 0.147€ | Élevé ❌ |
-| Cdiscount | **117.48€** | 0.149€ | Élevé ❌ |
+| Cdiscount | **115.45€** | 0.147€ | Élevé ❌ |
+| Amazon | **115.45€** | 0.147€ | Élevé ❌ |
 | La Grande Récré | **119.99€** | 0.152€ | Élevé ❌ |
 | JouéClub | **119.99€** | 0.152€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43267) | **119.99€** | 0.152€ | Élevé ❌ |

@@ -18,9 +18,9 @@
 | Ltoys | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | Carrefour | **130.19€** | 0.090€ | Élevé ❌ |
 | KidInn | **130.99€** | 0.091€ | Élevé ❌ |
-| Fnac | **139.99€** | 0.097€ | Élevé ❌ |
 | Cdiscount | **139.99€** | 0.097€ | Élevé ❌ |
-| Amazon | **140.47€** | 0.098€ | Élevé ❌ |
+| Amazon | **146.07€** | 0.101€ | Élevé ❌ |
+| Fnac | **218.38€** | 0.152€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10339.png' alt='Graphique des prix' width='900'>

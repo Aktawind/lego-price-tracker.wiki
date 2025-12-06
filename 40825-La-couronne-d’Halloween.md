@@ -13,6 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/40825) | **39.99€** | 0.065€ | Bonne Affaire ✅✅ |
+| Ltoys | **49.99€** | 0.081€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_40825.png' alt='Graphique des prix' width='900'>

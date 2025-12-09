@@ -16,8 +16,8 @@
 | Amazon | **42.49€** | 0.064€ | TRÈS Bonne Affaire 🔥🔥 |
 | KidInn | **64.49€** | 0.097€ | Prix Juste ✅ |
 | Carrefour | **75.33€** | 0.113€ | Élevé ❌ |
-| Fnac | **79.19€** | 0.119€ | Élevé ❌ |
 | Cdiscount | **84.44€** | 0.127€ | Élevé ❌ |
+| Fnac | **92.68€** | 0.139€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31154.png' alt='Graphique des prix' width='900'>

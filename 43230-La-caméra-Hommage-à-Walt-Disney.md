@@ -21,7 +21,7 @@
 | Carrefour | **102.29€** | 0.126€ | Élevé ❌ |
 | KidInn | **103.99€** | 0.128€ | Élevé ❌ |
 | Fnac | **114.90€** | 0.142€ | Élevé ❌ |
-| Amazon | **116.34€** | 0.143€ | Élevé ❌ |
+| Amazon | **116.16€** | 0.143€ | Élevé ❌ |
 | Cdiscount | **116.57€** | 0.144€ | Élevé ❌ |
 | Rue du Commerce | **119.99€** | 0.148€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-lego-disney-43230-la-camera-hommage-a-walt-disney-maquette-pour-adultes-avec-mickey-et-minnie-mouse/pr-C1718290) | **121.06€** | 0.149€ | Élevé ❌ |

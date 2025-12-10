@@ -18,13 +18,13 @@
 | KidInn | **90.99€** | 0.100€ | Prix Juste ✅ |
 | [Carrefour](https://www.carrefour.fr/p/lego-city-l-avion-de-ligne-60367-lego-5702017416274) | **93.68€** | 0.103€ | Élevé ❌ |
 | Cdiscount | **95.82€** | 0.105€ | Élevé ❌ |
+| Fnac | **96.19€** | 0.105€ | Élevé ❌ |
 | Rue du Commerce | **99.95€** | 0.109€ | Élevé ❌ |
-| JouéClub | **99.99€** | 0.110€ | Élevé ❌ |
-| Ltoys | **99.99€** | 0.110€ | Élevé ❌ |
 | La Grande Récré | **99.99€** | 0.110€ | Élevé ❌ |
+| JouéClub | **99.99€** | 0.110€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/60367) | **99.99€** | 0.110€ | Élevé ❌ |
 | LaGrandeRecre | **99.99€** | 0.110€ | Élevé ❌ |
-| Fnac | **100.81€** | 0.110€ | Élevé ❌ |
+| Ltoys | **99.99€** | 0.110€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_60367.png' alt='Graphique des prix' width='900'>

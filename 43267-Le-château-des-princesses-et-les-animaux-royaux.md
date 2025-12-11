@@ -16,9 +16,9 @@
 | Amazon | **110.11€** | 0.140€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-le-chateau-des-princesses-et-les-animaux-royaux-43267-lego-5702017814568) | **110.70€** | 0.141€ | Élevé ❌ |
 | Rue du Commerce | **113.09€** | 0.144€ | Élevé ❌ |
-| [Auchan](https://www.auchan.fr/lego-disney-43267-la-chateau-des-princesses-et-les-animaux-royaux/pr-C1839464) | **116.86€** | 0.148€ | Élevé ❌ |
 | Cdiscount | **117.23€** | 0.149€ | Élevé ❌ |
-| Fnac | **118.18€** | 0.150€ | Élevé ❌ |
+| Fnac | **118.47€** | 0.151€ | Élevé ❌ |
+| [Auchan](https://www.auchan.fr/lego-disney-43267-la-chateau-des-princesses-et-les-animaux-royaux/pr-C1839464) | **119.86€** | 0.152€ | Élevé ❌ |
 | JouéClub | **119.99€** | 0.152€ | Élevé ❌ |
 | Ltoys | **119.99€** | 0.152€ | Élevé ❌ |
 | La Grande Récré | **119.99€** | 0.152€ | Élevé ❌ |

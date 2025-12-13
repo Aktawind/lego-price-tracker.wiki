@@ -16,9 +16,9 @@
 | [Lego](https://www.lego.com/fr-fr/product/10325) | **99.99€** | 0.066€ | Bonne Affaire ✅✅ |
 | JouéClub | **99.99€** | 0.066€ | Bonne Affaire ✅✅ |
 | KidInn | **129.99€** | 0.086€ | Prix Juste ✅ |
-| Carrefour | **143.99€** | 0.095€ | Élevé ❌ |
+| Amazon | **136.39€** | 0.090€ | Élevé ❌ |
 | Cdiscount | **149.51€** | 0.099€ | Élevé ❌ |
-| Amazon | **159.90€** | 0.105€ | Élevé ❌ |
+| Carrefour | **152.28€** | 0.100€ | Élevé ❌ |
 | Fnac | **233.98€** | 0.154€ | Élevé ❌ |
 
 ## Évolution des prix

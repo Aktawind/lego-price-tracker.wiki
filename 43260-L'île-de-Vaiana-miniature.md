@@ -23,7 +23,7 @@
 | Ltoys | **19.99€** | 0.114€ | Élevé ❌ |
 | Rue du Commerce | **19.99€** | 0.114€ | Élevé ❌ |
 | Cdiscount | **24.99€** | 0.143€ | Élevé ❌ |
-| Fnac | **30.32€** | 0.173€ | Élevé ❌ |
+| Fnac | **30.42€** | 0.174€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43260.png' alt='Graphique des prix' width='900'>

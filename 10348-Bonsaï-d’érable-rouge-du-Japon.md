@@ -19,12 +19,12 @@
 | KidInn | **57.49€** | 0.121€ | Élevé ❌ |
 | Amazon | **57.59€** | 0.121€ | Élevé ❌ |
 | Cdiscount | **58.36€** | 0.123€ | Élevé ❌ |
-| [Carrefour](https://www.carrefour.fr/p/lego-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-lego-5702017814674) | **59.04€** | 0.125€ | Élevé ❌ |
 | Rue du Commerce | **59.95€** | 0.126€ | Élevé ❌ |
 | Ltoys | **59.99€** | 0.127€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/10348) | **59.99€** | 0.127€ | Élevé ❌ |
 | LaGrandeRecre | **59.99€** | 0.127€ | Élevé ❌ |
-| Fnac | **63.46€** | 0.134€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/10348) | **59.99€** | 0.127€ | Élevé ❌ |
+| Fnac | **63.50€** | 0.134€ | Élevé ❌ |
+| [Carrefour](https://www.carrefour.fr/p/lego-bonsai-d-erable-rouge-du-japon-decoration-vegetale-10348-lego-5702017814674) | **63.98€** | 0.135€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10348.png' alt='Graphique des prix' width='900'>

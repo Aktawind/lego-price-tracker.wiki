@@ -12,10 +12,10 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **149.00€** | 0.098€ | Prix Juste ✅ |
-| Cdiscount | **161.51€** | 0.107€ | Élevé ❌ |
+| Amazon | **161.49€** | 0.107€ | Élevé ❌ |
 | [Auchan](https://www.auchan.fr/lego-star-wars75417-le-marcheur-at-st/pr-C1844702) | **169.99€** | 0.112€ | Élevé ❌ |
 | [Carrefour](https://www.carrefour.fr/p/lego-le-marcheur-at-st-75417-lego-5702017817668) | **176.71€** | 0.117€ | Élevé ❌ |
+| Cdiscount | **177.28€** | 0.117€ | Élevé ❌ |
 | Fnac | **178.60€** | 0.118€ | Élevé ❌ |
 | KidInn | **183.99€** | 0.122€ | Élevé ❌ |
 | JouéClub | **189.99€** | 0.126€ | Élevé ❌ |

@@ -17,7 +17,7 @@
 | JouéClub | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | Ltoys | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | KidInn | **130.99€** | 0.091€ | Élevé ❌ |
-| Amazon | **139.49€** | 0.097€ | Élevé ❌ |
+| Amazon | **139.90€** | 0.097€ | Élevé ❌ |
 | Cdiscount | **139.99€** | 0.097€ | Élevé ❌ |
 | Carrefour | **168.02€** | 0.117€ | Élevé ❌ |
 | Fnac | **218.38€** | 0.152€ | Élevé ❌ |

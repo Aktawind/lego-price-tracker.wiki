@@ -22,7 +22,7 @@
 | JouéClub | **19.99€** | 0.114€ | Élevé ❌ |
 | Ltoys | **19.99€** | 0.114€ | Élevé ❌ |
 | Rue du Commerce | **19.99€** | 0.114€ | Élevé ❌ |
-| Cdiscount | **23.99€** | 0.137€ | Élevé ❌ |
+| Cdiscount | **22.63€** | 0.129€ | Élevé ❌ |
 | Fnac | **25.89€** | 0.148€ | Élevé ❌ |
 
 ## Évolution des prix

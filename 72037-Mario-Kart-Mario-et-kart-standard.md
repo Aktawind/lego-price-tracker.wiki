@@ -23,8 +23,8 @@
 | Ltoys | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | LaGrandeRecre | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72037) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
-| Cdiscount | **174.65€** | 0.089€ | Bonne Affaire ✅✅ |
-| Fnac | **179.89€** | 0.091€ | Prix Juste ✅ |
+| Cdiscount | **174.49€** | 0.088€ | Bonne Affaire ✅✅ |
+| Fnac | **179.94€** | 0.091€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_72037.png' alt='Graphique des prix' width='900'>

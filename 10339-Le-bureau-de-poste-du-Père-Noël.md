@@ -20,7 +20,7 @@
 | Amazon | **139.49€** | 0.097€ | Élevé ❌ |
 | Cdiscount | **139.99€** | 0.097€ | Élevé ❌ |
 | Carrefour | **166.95€** | 0.116€ | Élevé ❌ |
-| Fnac | **184.79€** | 0.128€ | Élevé ❌ |
+| Fnac | **184.92€** | 0.128€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10339.png' alt='Graphique des prix' width='900'>

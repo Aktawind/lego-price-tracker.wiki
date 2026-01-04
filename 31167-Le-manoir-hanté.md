@@ -18,13 +18,13 @@
 | Cdiscount | **81.99€** | 0.111€ | Élevé ❌ |
 | Carrefour | **84.69€** | 0.115€ | Élevé ❌ |
 | KidInn | **85.99€** | 0.117€ | Élevé ❌ |
-| Fnac | **89.83€** | 0.122€ | Élevé ❌ |
-| JouéClub | **89.99€** | 0.122€ | Élevé ❌ |
 | La Grande Récré | **89.99€** | 0.122€ | Élevé ❌ |
-| LaGrandeRecre | **89.99€** | 0.122€ | Élevé ❌ |
+| JouéClub | **89.99€** | 0.122€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/31167) | **89.99€** | 0.122€ | Élevé ❌ |
+| LaGrandeRecre | **89.99€** | 0.122€ | Élevé ❌ |
 | Ltoys | **89.99€** | 0.122€ | Élevé ❌ |
 | Rue du Commerce | **92.38€** | 0.126€ | Élevé ❌ |
+| Fnac | **95.35€** | 0.130€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31167.png' alt='Graphique des prix' width='900'>

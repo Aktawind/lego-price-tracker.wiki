@@ -24,7 +24,7 @@
 | La Grande Récré | **99.99€** | 0.110€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/60367) | **99.99€** | 0.110€ | Élevé ❌ |
 | LaGrandeRecre | **99.99€** | 0.110€ | Élevé ❌ |
-| Cdiscount | **109.84€** | 0.120€ | Élevé ❌ |
+| Cdiscount | **113.99€** | 0.125€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_60367.png' alt='Graphique des prix' width='900'>

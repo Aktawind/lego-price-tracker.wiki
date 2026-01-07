@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/43278) | **49.99€** | 0.163€ | Élevé ❌ |
-| Carrefour | **73.38€** | 0.240€ | Élevé ❌ |
+| Carrefour | **73.34€** | 0.240€ | Élevé ❌ |
 | Fnac | **83.35€** | 0.272€ | Élevé ❌ |
 | Cdiscount | **83.49€** | 0.273€ | Élevé ❌ |
 

@@ -13,8 +13,8 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/10375) | **69.99€** | 0.089€ | Élevé ❌ |
-| Carrefour | **98.24€** | 0.125€ | Élevé ❌ |
-| Cdiscount | **123.16€** | 0.157€ | Élevé ❌ |
+| Carrefour | **98.81€** | 0.126€ | Élevé ❌ |
+| Cdiscount | **123.89€** | 0.158€ | Élevé ❌ |
 | Fnac | **124.78€** | 0.159€ | Élevé ❌ |
 
 ## Évolution des prix

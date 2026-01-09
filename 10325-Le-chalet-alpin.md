@@ -18,7 +18,7 @@
 | KidInn | **129.99€** | 0.086€ | Prix Juste ✅ |
 | Cdiscount | **149.51€** | 0.099€ | Élevé ❌ |
 | Amazon | **150.01€** | 0.099€ | Élevé ❌ |
-| Carrefour | **179.15€** | 0.118€ | Élevé ❌ |
+| Carrefour | **211.72€** | 0.140€ | Élevé ❌ |
 | Fnac | **250.24€** | 0.165€ | Élevé ❌ |
 
 ## Évolution des prix

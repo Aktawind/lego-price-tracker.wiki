@@ -23,8 +23,8 @@
 | Ltoys | **59.99€** | 0.127€ | Élevé ❌ |
 | LaGrandeRecre | **59.99€** | 0.127€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10348) | **59.99€** | 0.127€ | Élevé ❌ |
-| Cdiscount | **63.24€** | 0.133€ | Élevé ❌ |
-| [Auchan](https://www.auchan.fr/lego-botanicals-icons-10348-bonsai-d-erable-rouge-du-japon/pr-C1839443) | **67.93€** | 0.143€ | Élevé ❌ |
+| [Auchan](https://www.auchan.fr/lego-botanicals-icons-10348-bonsai-d-erable-rouge-du-japon/pr-C1839443) | **67.26€** | 0.142€ | Élevé ❌ |
+| Cdiscount | **67.57€** | 0.143€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10348.png' alt='Graphique des prix' width='900'>

@@ -15,7 +15,7 @@
 | Amazon | **128.90€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **142.99€** | 0.073€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **142.99€** | 0.073€ | TRÈS Bonne Affaire 🔥🔥 |
-| Carrefour | **152.98€** | 0.078€ | Bonne Affaire ✅✅ |
+| Carrefour | **152.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | KidInn | **157.49€** | 0.080€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **169.95€** | 0.086€ | Bonne Affaire ✅✅ |
 | La Grande Récré | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |

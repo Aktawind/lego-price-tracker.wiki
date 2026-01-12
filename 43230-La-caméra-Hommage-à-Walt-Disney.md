@@ -18,9 +18,9 @@
 | JouéClub | **99.99€** | 0.123€ | Élevé ❌ |
 | Ltoys | **99.99€** | 0.123€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43230) | **99.99€** | 0.123€ | Élevé ❌ |
+| Carrefour | **102.29€** | 0.126€ | Élevé ❌ |
+| Amazon | **103.74€** | 0.128€ | Élevé ❌ |
 | KidInn | **103.99€** | 0.128€ | Élevé ❌ |
-| Amazon | **109.88€** | 0.135€ | Élevé ❌ |
-| Carrefour | **109.99€** | 0.136€ | Élevé ❌ |
 | Rue du Commerce | **119.99€** | 0.148€ | Élevé ❌ |
 | Cdiscount | **119.99€** | 0.148€ | Élevé ❌ |
 | Fnac | **122.99€** | 0.152€ | Élevé ❌ |

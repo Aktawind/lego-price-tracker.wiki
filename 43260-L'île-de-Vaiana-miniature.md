@@ -22,8 +22,8 @@
 | JouéClub | **19.99€** | 0.114€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43260) | **19.99€** | 0.114€ | Élevé ❌ |
 | Ltoys | **19.99€** | 0.114€ | Élevé ❌ |
+| Fnac | **21.50€** | 0.123€ | Élevé ❌ |
 | Carrefour | **23.79€** | 0.136€ | Élevé ❌ |
-| Fnac | **28.76€** | 0.164€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43260.png' alt='Graphique des prix' width='900'>

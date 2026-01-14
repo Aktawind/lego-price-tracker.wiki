@@ -17,7 +17,7 @@
 | Leclerc | **142.99€** | 0.073€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **152.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | KidInn | **157.49€** | 0.080€ | Bonne Affaire ✅✅ |
-| Fnac | **163.05€** | 0.083€ | Bonne Affaire ✅✅ |
+| Fnac | **161.99€** | 0.082€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **169.95€** | 0.086€ | Bonne Affaire ✅✅ |
 | JouéClub | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | Ltoys | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |

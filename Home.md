@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 14/01/2026 à 05:25
+Mis à jour le : 15/01/2026 à 05:27
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -23,7 +23,7 @@ Mis à jour le : 14/01/2026 à 05:25
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42172-McLaren-P1) | **[McLaren P1](42172-McLaren-P1)**<br>*42172* | **339.99€** ✅✅<br>*sur Leclerc* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta0d2ef903df1c30c/43230.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43230-La-caméra-Hommage-à-Walt-Disney) | **[La caméra Hommage à Walt Disney](43230-La-caméra-Hommage-à-Walt-Disney)**<br>*43230* | **74.99€** <br>*sur Leclerc* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt56c61562d64dc2e4/43257_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43257-Angel) | **[Angel](43257-Angel)**<br>*43257* | **44.90€** 🔥🔥<br>*sur Leclerc* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blte3899e6f083ec338/43260_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43260-L'île-de-Vaiana-miniature) | **[L'île de Vaiana miniature](43260-L'île-de-Vaiana-miniature)**<br>*43260* | **17.99€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blte3899e6f083ec338/43260_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43260-L'île-de-Vaiana-miniature) | **[L'île de Vaiana miniature](43260-L'île-de-Vaiana-miniature)**<br>*43260* | **16.00€** <br>*sur Rue du Commerce* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc5e58398c856ec9b/43267_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43267-Le-château-des-princesses-et-les-animaux-royaux) | **[Le château des princesses et les animaux royaux](43267-Le-château-des-princesses-et-les-animaux-royaux)**<br>*43267* | **94.89€** <br>*sur Leclerc* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9b30046d62bfedb3/43278_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43278-Château-d’Arendelle-et-palais-de-glace-d’Elsa-miniatures) | **[Château d’Arendelle et palais de glace d’Elsa miniatures](43278-Château-d’Arendelle-et-palais-de-glace-d’Elsa-miniatures)**<br>*43278* | **49.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](60367-L’avion-de-ligne) | **[L’avion de ligne](60367-L’avion-de-ligne)**<br>*60367* | **72.17€** ✅✅<br>*sur Leclerc* |

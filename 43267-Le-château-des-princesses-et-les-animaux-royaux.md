@@ -23,7 +23,7 @@
 | Ltoys | **119.99€** | 0.152€ | Élevé ❌ |
 | LaGrandeRecre | **119.99€** | 0.152€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43267) | **119.99€** | 0.152€ | Élevé ❌ |
-| Fnac | **123.47€** | 0.157€ | Élevé ❌ |
+| Fnac | **123.80€** | 0.157€ | Élevé ❌ |
 | KidInn | **146.99€** | 0.187€ | Élevé ❌ |
 
 ## Évolution des prix

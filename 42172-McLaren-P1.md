@@ -14,11 +14,11 @@
 |:---|:---:|:---:|:---:|
 | [Leclerc](https://www.e.leclerc/fp/mclaren-p1-5702017595672) | **339.99€** | 0.087€ | Bonne Affaire ✅✅ |
 | Amazon | **349.99€** | 0.090€ | Bonne Affaire ✅✅ |
+| Fnac | **349.99€** | 0.090€ | Bonne Affaire ✅✅ |
 | Cdiscount | **349.99€** | 0.090€ | Bonne Affaire ✅✅ |
-| [Carrefour](https://www.carrefour.fr/p/lego-mclaren-p1-42172-lego-5702017595672) | **372.23€** | 0.096€ | Bonne Affaire ✅✅ |
+| [Carrefour](https://www.carrefour.fr/p/lego-mclaren-p1-42172-lego-5702017595672) | **379.48€** | 0.097€ | Prix Juste ✅ |
 | Rue du Commerce | **380.23€** | 0.098€ | Prix Juste ✅ |
-| [Auchan](https://www.auchan.fr/lego-technic-42172-mclaren-p1-supercar/pr-C1814023) | **392.90€** | 0.101€ | Prix Juste ✅ |
-| Fnac | **406.04€** | 0.104€ | Prix Juste ✅ |
+| [Auchan](https://www.auchan.fr/lego-technic-42172-mclaren-p1-supercar/pr-C1814023) | **400.67€** | 0.103€ | Prix Juste ✅ |
 | KidInn | **408.99€** | 0.105€ | Prix Juste ✅ |
 | La Grande Récré | **449.99€** | 0.116€ | Prix Juste ✅ |
 | JouéClub | **449.99€** | 0.116€ | Prix Juste ✅ |

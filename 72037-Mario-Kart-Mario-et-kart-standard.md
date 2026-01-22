@@ -18,8 +18,8 @@
 | Carrefour | **136.00€** | 0.069€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **142.99€** | 0.073€ | TRÈS Bonne Affaire 🔥🔥 |
 | KidInn | **158.99€** | 0.081€ | Bonne Affaire ✅✅ |
-| Fnac | **169.82€** | 0.086€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **169.95€** | 0.086€ | Bonne Affaire ✅✅ |
+| Fnac | **169.98€** | 0.086€ | Bonne Affaire ✅✅ |
 | La Grande Récré | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | JouéClub | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72037) | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |

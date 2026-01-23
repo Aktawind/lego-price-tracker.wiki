@@ -16,7 +16,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/10339) | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | JouéClub | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
 | Ltoys | **99.99€** | 0.069€ | Bonne Affaire ✅✅ |
-| KidInn | **130.99€** | 0.091€ | Élevé ❌ |
+| KidInn | **133.99€** | 0.093€ | Élevé ❌ |
 | Amazon | **139.49€** | 0.097€ | Élevé ❌ |
 | Cdiscount | **139.99€** | 0.097€ | Élevé ❌ |
 | Carrefour | **205.69€** | 0.143€ | Élevé ❌ |

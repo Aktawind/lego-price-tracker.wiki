@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 23/01/2026 à 05:28
+Mis à jour le : 24/01/2026 à 05:22
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -14,7 +14,7 @@ Mis à jour le : 23/01/2026 à 05:28
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt27ee0bb344dc3271/10375_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10375-Dragons-Krokmou) | **[Dragons Krokmou](10375-Dragons-Krokmou)**<br>*10375* | **69.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt73662553f9401b9b/31154.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31154-Les-animaux-de-la-forêt :-Le-renard-roux) | **[Les animaux de la forêt : Le renard roux](31154-Les-animaux-de-la-forêt :-Le-renard-roux)**<br>*31154* | **39.99€** 🔥🔥<br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31167-Le-manoir-hanté) | **[Le manoir hanté](31167-Le-manoir-hanté)**<br>*31167* | **64.99€** <br>*sur Carrefour* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt61735fb0922b35cc/31167_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31167-Le-manoir-hanté) | **[Le manoir hanté](31167-Le-manoir-hanté)**<br>*31167* | **69.99€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt9a53be3e8553bce6/40478_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40478-Le-château-Disney-miniature) | **[Le château Disney miniature](40478-Le-château-Disney-miniature)**<br>*40478* | **39.99€** 🔥🔥<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltb7a1123d80cfb95b/40809_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40809-La-maison-en-pain-d’épices-festive) | **[La maison en pain d’épices festive](40809-La-maison-en-pain-d’épices-festive)**<br>*40809* | **39.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc307fd1f5230e03d/40820_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40820-Minifigurine-du-Père-Noël-grand-format) | **[Minifigurine du Père Noël grand format](40820-Minifigurine-du-Père-Noël-grand-format)**<br>*40820* | **59.99€** <br>*sur Lego* |

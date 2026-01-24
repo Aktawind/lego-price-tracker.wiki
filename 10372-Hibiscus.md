@@ -14,8 +14,8 @@
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/10372) | **69.99€** | 0.106€ | Élevé ❌ |
 | Ltoys | **79.99€** | 0.121€ | Élevé ❌ |
-| Carrefour | **90.71€** | 0.137€ | Élevé ❌ |
-| Cdiscount | **106.54€** | 0.161€ | Élevé ❌ |
+| Carrefour | **90.87€** | 0.138€ | Élevé ❌ |
+| Cdiscount | **109.66€** | 0.166€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10372.png' alt='Graphique des prix' width='900'>

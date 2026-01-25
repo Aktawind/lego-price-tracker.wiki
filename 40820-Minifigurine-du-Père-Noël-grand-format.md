@@ -13,6 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/40820) | **59.99€** | 0.079€ | Prix Juste ✅ |
+| Amazon | **135.22€** | 0.178€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_40820.png' alt='Graphique des prix' width='900'>

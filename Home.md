@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 24/01/2026 à 05:22
+Mis à jour le : 25/01/2026 à 05:30
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -20,7 +20,7 @@ Mis à jour le : 24/01/2026 à 05:22
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc307fd1f5230e03d/40820_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40820-Minifigurine-du-Père-Noël-grand-format) | **[Minifigurine du Père Noël grand format](40820-Minifigurine-du-Père-Noël-grand-format)**<br>*40820* | **59.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt43e116a81cdae61f/40825_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40825-La-couronne-d’Halloween) | **[La couronne d’Halloween](40825-La-couronne-d’Halloween)**<br>*40825* | **39.99€** ✅✅<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltae6e1e985a290a75/41843_WEB_PRI_NOBG_2.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](41843-Sapin-de-Noël-à-construire-en-famille) | **[Sapin de Noël à construire en famille](41843-Sapin-de-Noël-à-construire-en-famille)**<br>*41843* | **299.99€** <br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42172-McLaren-P1) | **[McLaren P1](42172-McLaren-P1)**<br>*42172* | **339.99€** ✅✅<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt519dac201a3dd4c1/42172.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](42172-McLaren-P1) | **[McLaren P1](42172-McLaren-P1)**<br>*42172* | **339.98€** ✅✅<br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta0d2ef903df1c30c/43230.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43230-La-caméra-Hommage-à-Walt-Disney) | **[La caméra Hommage à Walt Disney](43230-La-caméra-Hommage-à-Walt-Disney)**<br>*43230* | **74.99€** <br>*sur Leclerc* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt56c61562d64dc2e4/43257_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43257-Angel) | **[Angel](43257-Angel)**<br>*43257* | **44.56€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blte3899e6f083ec338/43260_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43260-L'île-de-Vaiana-miniature) | **[L'île de Vaiana miniature](43260-L'île-de-Vaiana-miniature)**<br>*43260* | **16.00€** <br>*sur Amazon* |

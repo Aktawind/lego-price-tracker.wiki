@@ -15,10 +15,10 @@
 | Amazon | **128.90€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **128.90€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **128.90€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **128.99€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **136.00€** | 0.069€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **142.99€** | 0.073€ | TRÈS Bonne Affaire 🔥🔥 |
 | KidInn | **158.99€** | 0.081€ | Bonne Affaire ✅✅ |
-| Fnac | **168.06€** | 0.085€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **169.95€** | 0.086€ | Bonne Affaire ✅✅ |
 | La Grande Récré | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |
 | JouéClub | **169.99€** | 0.086€ | Bonne Affaire ✅✅ |

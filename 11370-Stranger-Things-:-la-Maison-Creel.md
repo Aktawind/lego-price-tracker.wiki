@@ -1,0 +1,18 @@
+# Stranger Things : la Maison Creel (11370)
+<img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Stranger Things : la Maison Creel' width='400'>
+
+## Analyse du Prix
+- **Collection :** nan
+- **Nombre de pièces :** 2593
+- **Prix juste estimé :** 259.30€ (0.100€/pièce)
+- **Seuil Bonne Affaire :** < 207.44€
+- **Seuil TRÈS Bonne Affaire :** < 181.51€
+- **Prix le plus bas enregistré :** 279.99€
+
+## Prix Actuels par Site
+| Site | Prix Actuel | Prix par Pièce | Analyse |
+|:---|:---:|:---:|:---:|
+| [Lego](https://www.lego.com/fr-fr/product/11370) | **279.99€** | 0.108€ | Élevé ❌ |
+
+## Évolution des prix
+<img src='./images/graph_11370.png' alt='Graphique des prix' width='900'>

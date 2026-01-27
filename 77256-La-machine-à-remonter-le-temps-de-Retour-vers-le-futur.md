@@ -12,11 +12,11 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
-| [Lego](https://www.lego.com/fr-fr/product/77256) | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Ltoys | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
+| [Lego](https://www.lego.com/fr-fr/product/77256) | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Amazon | **29.87€** | 0.084€ | Prix Juste ✅ |
-| Cdiscount | **29.97€** | 0.084€ | Prix Juste ✅ |
+| Carrefour | **38.62€** | 0.108€ | Élevé ❌ |
+| Cdiscount | **39.06€** | 0.109€ | Élevé ❌ |
 | Fnac | **42.79€** | 0.120€ | Élevé ❌ |
 
 ## Évolution des prix

@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Leclerc | **64.99€** | 0.088€ | Prix Juste ✅ |
-| Carrefour | **73.73€** | 0.100€ | Élevé ❌ |
+| Carrefour | **73.40€** | 0.100€ | Prix Juste ✅ |
 | Cdiscount | **78.18€** | 0.106€ | Élevé ❌ |
 | Fnac | **79.99€** | 0.109€ | Élevé ❌ |
 | JouéClub | **79.99€** | 0.109€ | Élevé ❌ |

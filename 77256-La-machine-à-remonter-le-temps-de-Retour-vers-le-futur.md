@@ -14,10 +14,10 @@
 |:---|:---:|:---:|:---:|
 | Ltoys | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/77256) | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
-| Amazon | **29.87€** | 0.084€ | Prix Juste ✅ |
+| Amazon | **29.33€** | 0.082€ | Prix Juste ✅ |
 | Carrefour | **38.57€** | 0.108€ | Élevé ❌ |
-| Cdiscount | **39.06€** | 0.109€ | Élevé ❌ |
-| Fnac | **41.48€** | 0.116€ | Élevé ❌ |
+| Cdiscount | **39.96€** | 0.112€ | Élevé ❌ |
+| Fnac | **40.89€** | 0.115€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_77256.png' alt='Graphique des prix' width='900'>

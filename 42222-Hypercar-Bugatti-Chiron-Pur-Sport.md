@@ -13,8 +13,8 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Fnac | **57.25€** | 0.074€ | Bonne Affaire ✅✅ |
-| Cdiscount | **61.99€** | 0.080€ | Prix Juste ✅ |
 | Amazon | **64.20€** | 0.083€ | Prix Juste ✅ |
+| Cdiscount | **64.20€** | 0.083€ | Prix Juste ✅ |
 | Rue du Commerce | **64.95€** | 0.084€ | Prix Juste ✅ |
 | Carrefour | **64.99€** | 0.084€ | Prix Juste ✅ |
 | JouéClub | **64.99€** | 0.084€ | Prix Juste ✅ |

@@ -14,6 +14,7 @@
 |:---|:---:|:---:|:---:|
 | JouéClub | **32.99€** | 0.119€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/31378) | **34.99€** | 0.126€ | Élevé ❌ |
+| Ltoys | **39.99€** | 0.144€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31378.png' alt='Graphique des prix' width='900'>

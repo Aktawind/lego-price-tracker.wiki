@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Carrefour | **12.00€** | 0.090€ | Prix Juste ✅ |
-| Fnac | **14.56€** | 0.109€ | Élevé ❌ |
+| Fnac | **12.17€** | 0.092€ | Prix Juste ✅ |
 | Rue du Commerce | **14.95€** | 0.112€ | Élevé ❌ |
 | Amazon | **14.99€** | 0.113€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11508) | **14.99€** | 0.113€ | Élevé ❌ |

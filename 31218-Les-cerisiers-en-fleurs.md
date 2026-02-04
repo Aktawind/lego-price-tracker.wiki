@@ -18,7 +18,7 @@
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **123.12€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **136.99€** | 0.072€ | Bonne Affaire ✅✅ |
+| Cdiscount | **142.43€** | 0.075€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix
 <img src='./images/graph_31218.png' alt='Graphique des prix' width='900'>

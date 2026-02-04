@@ -12,7 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Fnac | **22.89€** | 0.047€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **22.95€** | 0.048€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **23.30€** | 0.048€ | TRÈS Bonne Affaire 🔥🔥 |
 | Amazon | **24.99€** | 0.052€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **27.01€** | 0.056€ | TRÈS Bonne Affaire 🔥🔥 |

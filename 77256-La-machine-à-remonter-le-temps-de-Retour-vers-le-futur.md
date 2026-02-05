@@ -17,7 +17,7 @@
 | Ltoys | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Cdiscount | **29.97€** | 0.084€ | Prix Juste ✅ |
 | Amazon | **32.47€** | 0.091€ | Prix Juste ✅ |
-| Fnac | **42.90€** | 0.120€ | Élevé ❌ |
+| Fnac | **33.59€** | 0.094€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_77256.png' alt='Graphique des prix' width='900'>

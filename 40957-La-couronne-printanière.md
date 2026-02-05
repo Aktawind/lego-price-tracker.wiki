@@ -12,6 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| JouéClub | **49.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/40957) | **49.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 
 ## Évolution des prix

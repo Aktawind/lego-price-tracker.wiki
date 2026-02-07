@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **20.94€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **20.94€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
+| Cdiscount | **23.99€** | 0.077€ | Bonne Affaire ✅✅ |
 | JouéClub | **27.99€** | 0.090€ | Prix Juste ✅ |
 | Rue du Commerce | **29.95€** | 0.096€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31384) | **29.99€** | 0.096€ | Prix Juste ✅ |

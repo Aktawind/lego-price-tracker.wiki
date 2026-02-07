@@ -14,11 +14,12 @@
 |:---|:---:|:---:|:---:|
 | Rue du Commerce | **27.95€** | 0.078€ | Bonne Affaire ✅✅ |
 | Amazon | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
-| [Lego](https://www.lego.com/fr-fr/product/77256) | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
+| JouéClub | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Carrefour | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
+| [Lego](https://www.lego.com/fr-fr/product/77256) | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Ltoys | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Cdiscount | **29.97€** | 0.084€ | Prix Juste ✅ |
-| Fnac | **33.15€** | 0.093€ | Prix Juste ✅ |
+| Fnac | **33.59€** | 0.094€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_77256.png' alt='Graphique des prix' width='900'>

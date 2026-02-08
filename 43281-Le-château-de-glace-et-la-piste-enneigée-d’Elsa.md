@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Rue du Commerce | **40.86€** | 0.189€ | Élevé ❌ |
-| Fnac | **42.34€** | 0.196€ | Élevé ❌ |
+| Fnac | **42.36€** | 0.196€ | Élevé ❌ |
 | Leclerc | **42.99€** | 0.199€ | Élevé ❌ |
 | Cdiscount | **42.99€** | 0.199€ | Élevé ❌ |
 | JouéClub | **49.99€** | 0.231€ | Élevé ❌ |

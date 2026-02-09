@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Rue du Commerce | **40.86€** | 0.085€ | Prix Juste ✅ |
-| Fnac | **42.36€** | 0.089€ | Prix Juste ✅ |
+| Fnac | **42.28€** | 0.088€ | Prix Juste ✅ |
 | Cdiscount | **42.99€** | 0.090€ | Prix Juste ✅ |
 | Amazon | **42.99€** | 0.090€ | Prix Juste ✅ |
 | Leclerc | **42.99€** | 0.090€ | Prix Juste ✅ |

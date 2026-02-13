@@ -21,6 +21,7 @@
 | Ltoys | **64.99€** | 0.084€ | Prix Juste ✅ |
 | Carrefour | **64.99€** | 0.084€ | Prix Juste ✅ |
 | Fnac | **67.34€** | 0.087€ | Prix Juste ✅ |
+| Auchan | **69.56€** | 0.090€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42222.png' alt='Graphique des prix' width='900'>

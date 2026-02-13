@@ -16,9 +16,10 @@
 | Carrefour | **73.71€** | 0.100€ | Élevé ❌ |
 | Rue du Commerce | **75.30€** | 0.102€ | Élevé ❌ |
 | Fnac | **79.12€** | 0.108€ | Élevé ❌ |
-| JouéClub | **79.99€** | 0.109€ | Élevé ❌ |
 | Cdiscount | **79.99€** | 0.109€ | Élevé ❌ |
+| JouéClub | **79.99€** | 0.109€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/42688) | **79.99€** | 0.109€ | Élevé ❌ |
+| Auchan | **79.99€** | 0.109€ | Élevé ❌ |
 | Ltoys | **79.99€** | 0.109€ | Élevé ❌ |
 
 ## Évolution des prix

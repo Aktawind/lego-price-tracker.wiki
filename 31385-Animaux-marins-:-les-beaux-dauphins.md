@@ -12,15 +12,15 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Auchan | **41.24€** | 0.076€ | Bonne Affaire ✅✅ |
+| Fnac | **42.27€** | 0.078€ | Bonne Affaire ✅✅ |
 | Amazon | **42.99€** | 0.079€ | Bonne Affaire ✅✅ |
-| Cdiscount | **42.99€** | 0.079€ | Bonne Affaire ✅✅ |
-| Fnac | **42.99€** | 0.079€ | Bonne Affaire ✅✅ |
 | Leclerc | **42.99€** | 0.079€ | Bonne Affaire ✅✅ |
-| Carrefour | **49.99€** | 0.092€ | Prix Juste ✅ |
+| Cdiscount | **42.99€** | 0.079€ | Bonne Affaire ✅✅ |
 | JouéClub | **49.99€** | 0.092€ | Prix Juste ✅ |
+| Carrefour | **49.99€** | 0.092€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31385) | **49.99€** | 0.092€ | Prix Juste ✅ |
 | Ltoys | **49.99€** | 0.092€ | Prix Juste ✅ |
+| Auchan | **63.99€** | 0.118€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31385.png' alt='Graphique des prix' width='900'>

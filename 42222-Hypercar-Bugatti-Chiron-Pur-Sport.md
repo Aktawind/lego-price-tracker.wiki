@@ -20,7 +20,7 @@
 | JouéClub | **64.99€** | 0.084€ | Prix Juste ✅ |
 | Ltoys | **64.99€** | 0.084€ | Prix Juste ✅ |
 | Carrefour | **64.99€** | 0.084€ | Prix Juste ✅ |
-| Fnac | **67.34€** | 0.087€ | Prix Juste ✅ |
+| Fnac | **66.36€** | 0.086€ | Prix Juste ✅ |
 | Auchan | **69.56€** | 0.090€ | Prix Juste ✅ |
 
 ## Évolution des prix

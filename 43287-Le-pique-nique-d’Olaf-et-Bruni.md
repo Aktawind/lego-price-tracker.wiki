@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Rue du Commerce | **40.86€** | 0.085€ | Prix Juste ✅ |
-| Auchan | **41.26€** | 0.086€ | Prix Juste ✅ |
+| Auchan | **41.30€** | 0.086€ | Prix Juste ✅ |
 | Fnac | **42.29€** | 0.088€ | Prix Juste ✅ |
 | Cdiscount | **42.99€** | 0.090€ | Prix Juste ✅ |
 | Leclerc | **42.99€** | 0.090€ | Prix Juste ✅ |

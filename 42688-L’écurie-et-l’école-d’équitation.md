@@ -15,7 +15,7 @@
 | Leclerc | **64.99€** | 0.088€ | Prix Juste ✅ |
 | Carrefour | **73.71€** | 0.100€ | Élevé ❌ |
 | Rue du Commerce | **75.30€** | 0.102€ | Élevé ❌ |
-| Fnac | **79.12€** | 0.108€ | Élevé ❌ |
+| Fnac | **77.97€** | 0.106€ | Élevé ❌ |
 | Cdiscount | **79.99€** | 0.109€ | Élevé ❌ |
 | JouéClub | **79.99€** | 0.109€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/42688) | **79.99€** | 0.109€ | Élevé ❌ |

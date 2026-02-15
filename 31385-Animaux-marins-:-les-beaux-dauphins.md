@@ -12,7 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Fnac | **42.27€** | 0.078€ | Bonne Affaire ✅✅ |
+| Fnac | **42.29€** | 0.078€ | Bonne Affaire ✅✅ |
 | Amazon | **42.99€** | 0.079€ | Bonne Affaire ✅✅ |
 | Leclerc | **42.99€** | 0.079€ | Bonne Affaire ✅✅ |
 | Cdiscount | **42.99€** | 0.079€ | Bonne Affaire ✅✅ |

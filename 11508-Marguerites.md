@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | Carrefour | **9.67€** | 0.073€ | Bonne Affaire ✅✅ |
 | Auchan | **12.00€** | 0.090€ | Prix Juste ✅ |
-| Fnac | **12.34€** | 0.093€ | Prix Juste ✅ |
+| Fnac | **12.15€** | 0.091€ | Prix Juste ✅ |
 | Rue du Commerce | **14.95€** | 0.112€ | Élevé ❌ |
 | Cdiscount | **14.99€** | 0.113€ | Élevé ❌ |
 | JouéClub | **14.99€** | 0.113€ | Élevé ❌ |

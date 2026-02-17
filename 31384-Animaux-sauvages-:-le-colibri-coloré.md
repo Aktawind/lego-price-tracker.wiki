@@ -20,7 +20,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/31384) | **29.99€** | 0.096€ | Prix Juste ✅ |
 | Ltoys | **29.99€** | 0.096€ | Prix Juste ✅ |
 | Carrefour | **29.99€** | 0.096€ | Prix Juste ✅ |
-| Auchan | **30.69€** | 0.098€ | Prix Juste ✅ |
+| Auchan | **30.68€** | 0.098€ | Prix Juste ✅ |
 | Fnac | **34.32€** | 0.110€ | Élevé ❌ |
 
 ## Évolution des prix

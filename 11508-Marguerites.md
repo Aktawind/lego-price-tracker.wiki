@@ -19,8 +19,8 @@
 | Ltoys | **14.99€** | 0.113€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11508) | **14.99€** | 0.113€ | Élevé ❌ |
 | JouéClub | **14.99€** | 0.113€ | Élevé ❌ |
-| Fnac | **16.21€** | 0.122€ | Élevé ❌ |
-| Auchan | **16.28€** | 0.122€ | Élevé ❌ |
+| Fnac | **16.28€** | 0.122€ | Élevé ❌ |
+| Auchan | **16.30€** | 0.123€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_11508.png' alt='Graphique des prix' width='900'>

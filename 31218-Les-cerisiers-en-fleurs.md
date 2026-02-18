@@ -16,10 +16,10 @@
 | Amazon | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
-| Carrefour | **119.35€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
+| Auchan | **113.31€** | 0.060€ | TRÈS Bonne Affaire 🔥🔥 |
+| Carrefour | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
-| Auchan | **125.10€** | 0.066€ | TRÈS Bonne Affaire 🔥🔥 |
 
 ## Évolution des prix
 <img src='./images/graph_31218.png' alt='Graphique des prix' width='900'>

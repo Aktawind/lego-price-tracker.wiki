@@ -7,17 +7,17 @@
 - **Prix juste estimé :** 189.20€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 151.36€
 - **Seuil TRÈS Bonne Affaire :** < 132.44€
-- **Prix le plus bas enregistré :** 108.82€
+- **Prix le plus bas enregistré :** 101.20€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Leclerc | **108.82€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
+| Carrefour | **101.20€** | 0.053€ | TRÈS Bonne Affaire 🔥🔥 |
 | Amazon | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
-| Fnac | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
-| Auchan | **113.31€** | 0.060€ | TRÈS Bonne Affaire 🔥🔥 |
-| Carrefour | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
+| Leclerc | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
+| Auchan | **110.58€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 

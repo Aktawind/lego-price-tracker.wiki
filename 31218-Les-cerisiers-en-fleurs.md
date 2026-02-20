@@ -7,12 +7,12 @@
 - **Prix juste estimé :** 189.20€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 151.36€
 - **Seuil TRÈS Bonne Affaire :** < 132.44€
-- **Prix le plus bas enregistré :** 101.20€
+- **Prix le plus bas enregistré :** 99.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **101.20€** | 0.053€ | TRÈS Bonne Affaire 🔥🔥 |
+| Carrefour | **99.99€** | 0.053€ | TRÈS Bonne Affaire 🔥🔥 |
 | Amazon | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |

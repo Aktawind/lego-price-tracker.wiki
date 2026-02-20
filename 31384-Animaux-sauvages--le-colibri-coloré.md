@@ -15,7 +15,7 @@
 | Amazon | **23.99€** | 0.077€ | Bonne Affaire ✅✅ |
 | Cdiscount | **23.99€** | 0.077€ | Bonne Affaire ✅✅ |
 | Leclerc | **23.99€** | 0.077€ | Bonne Affaire ✅✅ |
-| Carrefour | **26.01€** | 0.083€ | Prix Juste ✅ |
+| Carrefour | **26.04€** | 0.083€ | Prix Juste ✅ |
 | JouéClub | **27.99€** | 0.090€ | Prix Juste ✅ |
 | Rue du Commerce | **29.95€** | 0.096€ | Prix Juste ✅ |
 | Ltoys | **29.99€** | 0.096€ | Prix Juste ✅ |

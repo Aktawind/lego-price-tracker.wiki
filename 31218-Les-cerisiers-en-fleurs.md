@@ -17,7 +17,7 @@
 | Cdiscount | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
-| Auchan | **110.58€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
+| Auchan | **110.60€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 

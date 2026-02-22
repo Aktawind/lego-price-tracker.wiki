@@ -13,9 +13,9 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Auchan | **12.00€** | 0.090€ | Prix Juste ✅ |
+| Carrefour | **12.00€** | 0.090€ | Prix Juste ✅ |
 | Cdiscount | **12.00€** | 0.090€ | Prix Juste ✅ |
-| Carrefour | **13.47€** | 0.101€ | Élevé ❌ |
-| Fnac | **14.16€** | 0.106€ | Élevé ❌ |
+| Fnac | **14.09€** | 0.106€ | Élevé ❌ |
 | Rue du Commerce | **14.95€** | 0.112€ | Élevé ❌ |
 | Amazon | **14.99€** | 0.113€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11508) | **14.99€** | 0.113€ | Élevé ❌ |

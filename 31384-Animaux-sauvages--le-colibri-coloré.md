@@ -20,8 +20,8 @@
 | Rue du Commerce | **29.95€** | 0.096€ | Prix Juste ✅ |
 | Ltoys | **29.99€** | 0.096€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31384) | **29.99€** | 0.096€ | Prix Juste ✅ |
-| Auchan | **30.69€** | 0.098€ | Prix Juste ✅ |
-| Fnac | **34.32€** | 0.110€ | Élevé ❌ |
+| Fnac | **30.02€** | 0.096€ | Prix Juste ✅ |
+| Auchan | **30.14€** | 0.097€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_31384.png' alt='Graphique des prix' width='900'>

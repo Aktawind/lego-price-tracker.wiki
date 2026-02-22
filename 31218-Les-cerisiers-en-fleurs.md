@@ -12,12 +12,12 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **99.99€** | 0.053€ | TRÈS Bonne Affaire 🔥🔥 |
+| Carrefour | **101.20€** | 0.053€ | TRÈS Bonne Affaire 🔥🔥 |
 | Amazon | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
-| Auchan | **110.60€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
+| Auchan | **110.69€** | 0.059€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 

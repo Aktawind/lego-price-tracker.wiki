@@ -7,15 +7,15 @@
 - **Prix juste estimé :** 208.20€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 166.56€
 - **Seuil TRÈS Bonne Affaire :** < 145.74€
-- **Prix le plus bas enregistré :** 219.99€
+- **Prix le plus bas enregistré :** 216.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Fnac | **219.99€** | 0.106€ | Élevé ❌ |
+| Fnac | **216.99€** | 0.104€ | Élevé ❌ |
 | Amazon | **258.78€** | 0.124€ | Élevé ❌ |
+| Auchan | **278.58€** | 0.134€ | Élevé ❌ |
 | Rue du Commerce | **295.13€** | 0.142€ | Élevé ❌ |
-| Auchan | **329.99€** | 0.158€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_21338.png' alt='Graphique des prix' width='900'>

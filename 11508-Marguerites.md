@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | Auchan | **12.00€** | 0.090€ | Prix Juste ✅ |
 | Cdiscount | **12.00€** | 0.090€ | Prix Juste ✅ |
-| Fnac | **12.18€** | 0.092€ | Prix Juste ✅ |
+| Fnac | **12.19€** | 0.092€ | Prix Juste ✅ |
 | Carrefour | **14.03€** | 0.105€ | Élevé ❌ |
 | Rue du Commerce | **14.95€** | 0.112€ | Élevé ❌ |
 | Amazon | **14.99€** | 0.113€ | Élevé ❌ |

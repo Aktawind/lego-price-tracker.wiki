@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 24/02/2026 à 05:59
+Mis à jour le : 25/02/2026 à 06:02
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -11,7 +11,7 @@ Mis à jour le : 24/02/2026 à 05:59
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11370-Stranger-Things--la-Maison-Creel) | **[Stranger Things : la Maison Creel](11370-Stranger-Things--la-Maison-Creel)**<br>*11370* | **279.99€** <br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt0345da5be8baeb2d/11372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11372-Le-jardin-d'automne) | **[Le jardin d'automne](11372-Le-jardin-d'automne)**<br>*11372* | **91.00€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc6a68358c38c3bf9/blt00e69bfd89abdb56-11384_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11384-Le-chiot-Golden-Retriever) | **[Le chiot Golden Retriever](11384-Le-chiot-Golden-Retriever)**<br>*11384* | **139.99€** 🔥🔥<br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt515cd2564f9b2dcf/11508_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11508-Marguerites) | **[Marguerites](11508-Marguerites)**<br>*11508* | **12.00€** <br>*sur Auchan* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt515cd2564f9b2dcf/11508_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11508-Marguerites) | **[Marguerites](11508-Marguerites)**<br>*11508* | **11.99€** <br>*sur Leclerc* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt05c278dbcfaa4871/11509_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11509-Cactus-fleuri) | **[Cactus fleuri](11509-Cactus-fleuri)**<br>*11509* | **17.67€** 🔥🔥<br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **216.99€** <br>*sur Fnac* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt859e843a3f8c5af9/21365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21365-Les-oiseaux-amoureux) | **[Les oiseaux amoureux](21365-Les-oiseaux-amoureux)**<br>*21365* | **49.99€** 🔥🔥<br>*sur Lego* |

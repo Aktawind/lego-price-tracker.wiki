@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/11384) | **139.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **159.21€** | 0.076€ | Bonne Affaire ✅✅ |
-| Fnac | **160.00€** | 0.076€ | Bonne Affaire ✅✅ |
+| Fnac | **167.99€** | 0.080€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix
 <img src='./images/graph_11384.png' alt='Graphique des prix' width='900'>

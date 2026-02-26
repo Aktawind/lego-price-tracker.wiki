@@ -15,7 +15,7 @@
 | Amazon | **19.90€** | 0.070€ | Bonne Affaire ✅✅ |
 | Cdiscount | **19.90€** | 0.070€ | Bonne Affaire ✅✅ |
 | Leclerc | **19.90€** | 0.070€ | Bonne Affaire ✅✅ |
-| Carrefour | **22.22€** | 0.079€ | Bonne Affaire ✅✅ |
+| Carrefour | **21.97€** | 0.078€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31379) | **24.99€** | 0.088€ | Prix Juste ✅ |
 | JouéClub | **24.99€** | 0.088€ | Prix Juste ✅ |
 | Ltoys | **24.99€** | 0.088€ | Prix Juste ✅ |

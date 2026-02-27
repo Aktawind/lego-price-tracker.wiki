@@ -19,8 +19,8 @@
 | [Lego](https://www.lego.com/fr-fr/product/31379) | **24.99€** | 0.088€ | Prix Juste ✅ |
 | JouéClub | **24.99€** | 0.088€ | Prix Juste ✅ |
 | Ltoys | **24.99€** | 0.088€ | Prix Juste ✅ |
-| Fnac | **25.63€** | 0.091€ | Prix Juste ✅ |
-| Auchan | **25.72€** | 0.091€ | Prix Juste ✅ |
+| Fnac | **25.89€** | 0.091€ | Prix Juste ✅ |
+| Auchan | **26.05€** | 0.092€ | Prix Juste ✅ |
 | Rue du Commerce | **28.66€** | 0.101€ | Élevé ❌ |
 
 ## Évolution des prix

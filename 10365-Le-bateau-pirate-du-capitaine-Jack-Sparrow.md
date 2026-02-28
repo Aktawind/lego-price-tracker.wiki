@@ -14,6 +14,7 @@
 |:---|:---:|:---:|:---:|
 | JouéClub | **349.99€** | 0.122€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10365) | **349.99€** | 0.122€ | Élevé ❌ |
+| Ltoys | **349.99€** | 0.122€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10365.png' alt='Graphique des prix' width='900'>

@@ -19,6 +19,7 @@
 | Leclerc | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **110.55€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
+| [Lego](https://www.lego.com/fr-fr/product/31218) | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 
 ## Évolution des prix

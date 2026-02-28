@@ -15,7 +15,7 @@
 | Ltoys | **55.00€** | 0.076€ | Bonne Affaire ✅✅ |
 | Amazon | **59.90€** | 0.083€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/42227) | **64.99€** | 0.090€ | Prix Juste ✅ |
-| Fnac | **72.51€** | 0.100€ | Élevé ❌ |
+| Fnac | **72.87€** | 0.101€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_42227.png' alt='Graphique des prix' width='900'>

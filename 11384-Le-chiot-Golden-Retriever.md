@@ -13,7 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/11384) | **139.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
-| Carrefour | **159.27€** | 0.076€ | Bonne Affaire ✅✅ |
+| Carrefour | **157.83€** | 0.075€ | Bonne Affaire ✅✅ |
 | Fnac | **168.00€** | 0.080€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix

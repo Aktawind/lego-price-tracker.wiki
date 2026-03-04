@@ -17,7 +17,7 @@
 | Leclerc | **23.99€** | 0.077€ | Bonne Affaire ✅✅ |
 | Carrefour | **26.01€** | 0.083€ | Prix Juste ✅ |
 | JouéClub | **27.99€** | 0.090€ | Prix Juste ✅ |
-| Fnac | **29.93€** | 0.096€ | Prix Juste ✅ |
+| Fnac | **29.91€** | 0.096€ | Prix Juste ✅ |
 | Rue du Commerce | **29.95€** | 0.096€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31384) | **29.99€** | 0.096€ | Prix Juste ✅ |
 | Ltoys | **29.99€** | 0.096€ | Prix Juste ✅ |

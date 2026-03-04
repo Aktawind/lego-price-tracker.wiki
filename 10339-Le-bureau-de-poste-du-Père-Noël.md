@@ -12,7 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **149.99€** | 0.104€ | Élevé ❌ |
+| Amazon | **172.99€** | 0.120€ | Élevé ❌ |
 | Fnac | **179.99€** | 0.125€ | Élevé ❌ |
 | Carrefour | **200.95€** | 0.140€ | Élevé ❌ |
 | Auchan | **215.74€** | 0.150€ | Élevé ❌ |

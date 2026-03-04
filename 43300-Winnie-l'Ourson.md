@@ -13,13 +13,13 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **139.90€** | 0.100€ | Prix Juste ✅ |
-| Carrefour | **143.29€** | 0.102€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/43300) | **149.99€** | 0.107€ | Élevé ❌ |
+| Cdiscount | **139.90€** | 0.100€ | Prix Juste ✅ |
+| Carrefour | **142.56€** | 0.102€ | Élevé ❌ |
 | Fnac | **149.99€** | 0.107€ | Élevé ❌ |
 | Ltoys | **149.99€** | 0.107€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/43300) | **149.99€** | 0.107€ | Élevé ❌ |
 | Auchan | **155.99€** | 0.112€ | Élevé ❌ |
 | JouéClub | **159.99€** | 0.114€ | Élevé ❌ |
-| Cdiscount | **9999.00€** | 7.147€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43300.png' alt='Graphique des prix' width='900'>

@@ -14,13 +14,13 @@
 |:---|:---:|:---:|:---:|
 | Carrefour | **101.20€** | 0.053€ | TRÈS Bonne Affaire 🔥🔥 |
 | Amazon | **103.06€** | 0.054€ | TRÈS Bonne Affaire 🔥🔥 |
+| Cdiscount | **103.06€** | 0.054€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **103.99€** | 0.055€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **108.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
-| Auchan | **110.55€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/31218) | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
+| Auchan | **129.28€** | 0.068€ | TRÈS Bonne Affaire 🔥🔥 |
 
 ## Évolution des prix
 <img src='./images/graph_31218.png' alt='Graphique des prix' width='900'>

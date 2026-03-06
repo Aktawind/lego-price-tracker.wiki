@@ -14,8 +14,8 @@
 |:---|:---:|:---:|:---:|
 | Carrefour | **91.00€** | 0.083€ | Prix Juste ✅ |
 | Amazon | **91.22€** | 0.083€ | Prix Juste ✅ |
-| Cdiscount | **97.99€** | 0.089€ | Prix Juste ✅ |
-| Fnac | **97.99€** | 0.089€ | Prix Juste ✅ |
+| Cdiscount | **91.22€** | 0.083€ | Prix Juste ✅ |
+| Fnac | **91.99€** | 0.083€ | Prix Juste ✅ |
 | Leclerc | **97.99€** | 0.089€ | Prix Juste ✅ |
 | Rue du Commerce | **109.95€** | 0.100€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/11372) | **109.99€** | 0.100€ | Prix Juste ✅ |

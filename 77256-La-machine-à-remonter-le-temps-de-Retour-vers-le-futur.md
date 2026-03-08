@@ -20,7 +20,7 @@
 | JouéClub | **27.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Fnac | **28.79€** | 0.081€ | Prix Juste ✅ |
 | Cdiscount | **29.97€** | 0.084€ | Prix Juste ✅ |
-| Amazon | **32.41€** | 0.091€ | Prix Juste ✅ |
+| Amazon | **32.33€** | 0.091€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_77256.png' alt='Graphique des prix' width='900'>

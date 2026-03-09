@@ -12,7 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **87.11€** | 0.079€ | Bonne Affaire ✅✅ |
+| Carrefour | **87.15€** | 0.079€ | Bonne Affaire ✅✅ |
 | Amazon | **91.22€** | 0.083€ | Prix Juste ✅ |
 | Cdiscount | **91.22€** | 0.083€ | Prix Juste ✅ |
 | Fnac | **91.99€** | 0.083€ | Prix Juste ✅ |

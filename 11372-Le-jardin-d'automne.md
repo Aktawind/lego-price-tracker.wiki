@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | Leclerc | **83.29€** | 0.076€ | Bonne Affaire ✅✅ |
 | Amazon | **83.99€** | 0.076€ | Bonne Affaire ✅✅ |
-| Carrefour | **87.12€** | 0.079€ | Bonne Affaire ✅✅ |
+| Carrefour | **87.14€** | 0.079€ | Bonne Affaire ✅✅ |
 | Cdiscount | **91.22€** | 0.083€ | Prix Juste ✅ |
 | Fnac | **91.99€** | 0.083€ | Prix Juste ✅ |
 | Auchan | **97.99€** | 0.089€ | Prix Juste ✅ |

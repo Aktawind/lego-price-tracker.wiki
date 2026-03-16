@@ -13,8 +13,8 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Ltoys | **127.49€** | 0.091€ | Prix Juste ✅ |
-| Carrefour | **137.00€** | 0.098€ | Prix Juste ✅ |
-| Fnac | **139.47€** | 0.100€ | Prix Juste ✅ |
+| Carrefour | **136.90€** | 0.098€ | Prix Juste ✅ |
+| Fnac | **137.60€** | 0.098€ | Prix Juste ✅ |
 | Auchan | **139.99€** | 0.100€ | Élevé ❌ |
 | Cdiscount | **139.99€** | 0.100€ | Élevé ❌ |
 | Leclerc | **139.99€** | 0.100€ | Élevé ❌ |

@@ -12,8 +12,8 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Fnac | **49.33€** | 0.066€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/21365) | **49.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **53.99€** | 0.072€ | Bonne Affaire ✅✅ |
 | Cdiscount | **57.60€** | 0.077€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix

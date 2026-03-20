@@ -14,11 +14,11 @@
 |:---|:---:|:---:|:---:|
 | Ltoys | **127.49€** | 0.091€ | Prix Juste ✅ |
 | Carrefour | **128.70€** | 0.092€ | Prix Juste ✅ |
-| Fnac | **137.60€** | 0.098€ | Prix Juste ✅ |
 | Auchan | **139.99€** | 0.100€ | Élevé ❌ |
-| Cdiscount | **139.99€** | 0.100€ | Élevé ❌ |
-| Leclerc | **139.99€** | 0.100€ | Élevé ❌ |
 | Amazon | **139.99€** | 0.100€ | Élevé ❌ |
+| Fnac | **139.99€** | 0.100€ | Élevé ❌ |
+| Leclerc | **139.99€** | 0.100€ | Élevé ❌ |
+| Cdiscount | **139.99€** | 0.100€ | Élevé ❌ |
 | Rue du Commerce | **149.95€** | 0.107€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43300) | **149.99€** | 0.107€ | Élevé ❌ |
 | JouéClub | **159.99€** | 0.114€ | Élevé ❌ |

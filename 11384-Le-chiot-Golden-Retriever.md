@@ -14,8 +14,8 @@
 |:---|:---:|:---:|:---:|
 | Ltoys | **118.99€** | 0.057€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/11384) | **139.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
-| Carrefour | **146.29€** | 0.070€ | TRÈS Bonne Affaire 🔥🔥 |
-| Fnac | **168.00€** | 0.080€ | Bonne Affaire ✅✅ |
+| Carrefour | **146.33€** | 0.070€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **160.28€** | 0.076€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix
 <img src='./images/graph_11384.png' alt='Graphique des prix' width='900'>

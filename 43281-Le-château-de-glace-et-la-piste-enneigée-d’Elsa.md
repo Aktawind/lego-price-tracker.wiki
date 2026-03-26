@@ -17,7 +17,7 @@
 | Leclerc | **39.99€** | 0.185€ | Élevé ❌ |
 | Auchan | **42.99€** | 0.199€ | Élevé ❌ |
 | Rue du Commerce | **43.11€** | 0.200€ | Élevé ❌ |
-| Cdiscount | **45.86€** | 0.212€ | Élevé ❌ |
+| Cdiscount | **46.81€** | 0.217€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43281) | **49.99€** | 0.231€ | Élevé ❌ |
 | JouéClub | **49.99€** | 0.231€ | Élevé ❌ |
 | Ltoys | **49.99€** | 0.231€ | Élevé ❌ |

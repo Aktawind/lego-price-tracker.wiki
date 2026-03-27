@@ -14,8 +14,8 @@
 |:---|:---:|:---:|:---:|
 | Carrefour | **48.78€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Amazon | **51.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **52.99€** | 0.069€ | TRÈS Bonne Affaire 🔥🔥 |
-| Fnac | **52.99€** | 0.069€ | TRÈS Bonne Affaire 🔥🔥 |
+| Cdiscount | **51.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **51.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **54.99€** | 0.071€ | Bonne Affaire ✅✅ |
 | Leclerc | **54.99€** | 0.071€ | Bonne Affaire ✅✅ |
 | KidInn | **61.99€** | 0.080€ | Prix Juste ✅ |

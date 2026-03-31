@@ -12,7 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **110.49€** | 0.104€ | Élevé ❌ |
+| Carrefour | **117.18€** | 0.111€ | Élevé ❌ |
 | Amazon | **119.90€** | 0.113€ | Élevé ❌ |
 | Auchan | **119.90€** | 0.113€ | Élevé ❌ |
 | Cdiscount | **119.90€** | 0.113€ | Élevé ❌ |

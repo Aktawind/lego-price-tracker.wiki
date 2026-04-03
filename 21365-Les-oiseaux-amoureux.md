@@ -14,9 +14,9 @@
 |:---|:---:|:---:|:---:|
 | Carrefour | **46.04€** | 0.061€ | TRÈS Bonne Affaire 🔥🔥 |
 | Rue du Commerce | **46.91€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
-| Fnac | **49.79€** | 0.066€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **49.74€** | 0.066€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/21365) | **49.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **53.34€** | 0.071€ | Bonne Affaire ✅✅ |
+| Cdiscount | **56.15€** | 0.075€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix
 <img src='./images/graph_21365.png' alt='Graphique des prix' width='900'>

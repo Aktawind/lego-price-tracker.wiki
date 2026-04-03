@@ -12,15 +12,15 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **35.48€** | 0.164€ | Élevé ❌ |
-| Fnac | **39.99€** | 0.185€ | Élevé ❌ |
+| Carrefour | **35.47€** | 0.164€ | Élevé ❌ |
 | Leclerc | **39.99€** | 0.185€ | Élevé ❌ |
 | Auchan | **42.99€** | 0.199€ | Élevé ❌ |
 | Rue du Commerce | **44.16€** | 0.204€ | Élevé ❌ |
 | Cdiscount | **44.85€** | 0.208€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43281) | **49.99€** | 0.231€ | Élevé ❌ |
-| JouéClub | **49.99€** | 0.231€ | Élevé ❌ |
 | Ltoys | **49.99€** | 0.231€ | Élevé ❌ |
+| JouéClub | **49.99€** | 0.231€ | Élevé ❌ |
+| Fnac | **53.39€** | 0.247€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43281.png' alt='Graphique des prix' width='900'>

@@ -13,16 +13,16 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Carrefour | **55.23€** | 0.076€ | Bonne Affaire ✅✅ |
-| Amazon | **59.90€** | 0.083€ | Prix Juste ✅ |
-| Auchan | **59.90€** | 0.083€ | Prix Juste ✅ |
+| Fnac | **57.51€** | 0.080€ | Bonne Affaire ✅✅ |
 | Cdiscount | **59.90€** | 0.083€ | Prix Juste ✅ |
+| Auchan | **59.90€** | 0.083€ | Prix Juste ✅ |
 | Leclerc | **59.90€** | 0.083€ | Prix Juste ✅ |
-| Fnac | **59.99€** | 0.083€ | Prix Juste ✅ |
-| KidInn | **60.99€** | 0.084€ | Prix Juste ✅ |
+| Amazon | **59.99€** | 0.083€ | Prix Juste ✅ |
 | Rue du Commerce | **64.95€** | 0.090€ | Prix Juste ✅ |
 | JouéClub | **64.99€** | 0.090€ | Prix Juste ✅ |
-| [Lego](https://www.lego.com/fr-fr/product/42227) | **64.99€** | 0.090€ | Prix Juste ✅ |
 | Ltoys | **64.99€** | 0.090€ | Prix Juste ✅ |
+| [Lego](https://www.lego.com/fr-fr/product/42227) | **64.99€** | 0.090€ | Prix Juste ✅ |
+| KidInn | **65.99€** | 0.091€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42227.png' alt='Graphique des prix' width='900'>

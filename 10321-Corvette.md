@@ -17,7 +17,7 @@
 | Amazon | **209.00€** | 0.173€ | Élevé ❌ |
 | Rue du Commerce | **236.14€** | 0.195€ | Élevé ❌ |
 | Auchan | **263.99€** | 0.218€ | Élevé ❌ |
-| Cdiscount | **271.97€** | 0.225€ | Élevé ❌ |
+| Cdiscount | **268.85€** | 0.222€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10321.png' alt='Graphique des prix' width='900'>

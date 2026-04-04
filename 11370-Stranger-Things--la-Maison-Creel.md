@@ -13,6 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Cdiscount | **249.99€** | 0.096€ | Prix Juste ✅ |
+| Rue du Commerce | **277.12€** | 0.107€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11370) | **279.99€** | 0.108€ | Élevé ❌ |
 
 ## Évolution des prix

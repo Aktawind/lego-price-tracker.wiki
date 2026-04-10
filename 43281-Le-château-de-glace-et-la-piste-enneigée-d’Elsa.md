@@ -18,9 +18,9 @@
 | Carrefour | **49.99€** | 0.231€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43281) | **49.99€** | 0.231€ | Élevé ❌ |
 | Ltoys | **49.99€** | 0.231€ | Élevé ❌ |
+| Rue du Commerce | **51.59€** | 0.239€ | Élevé ❌ |
 | Fnac | **53.39€** | 0.247€ | Élevé ❌ |
 | Cdiscount | **53.88€** | 0.249€ | Élevé ❌ |
-| Rue du Commerce | **58.94€** | 0.273€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43281.png' alt='Graphique des prix' width='900'>

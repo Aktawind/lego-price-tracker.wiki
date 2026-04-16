@@ -12,17 +12,17 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Carrefour | **16.89€** | 0.060€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **17.07€** | 0.060€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **18.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
-| Fnac | **18.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
+| Amazon | **18.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **19.99€** | 0.071€ | Bonne Affaire ✅✅ |
-| Amazon | **20.99€** | 0.074€ | Bonne Affaire ✅✅ |
-| KidInn | **22.99€** | 0.081€ | Prix Juste ✅ |
-| Cdiscount | **22.99€** | 0.081€ | Prix Juste ✅ |
-| Carrefour | **23.98€** | 0.085€ | Prix Juste ✅ |
+| Cdiscount | **20.59€** | 0.073€ | Bonne Affaire ✅✅ |
+| KidInn | **22.49€** | 0.079€ | Bonne Affaire ✅✅ |
+| Rue du Commerce | **23.19€** | 0.082€ | Prix Juste ✅ |
 | JouéClub | **24.99€** | 0.088€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31379) | **24.99€** | 0.088€ | Prix Juste ✅ |
 | Ltoys | **24.99€** | 0.088€ | Prix Juste ✅ |
-| Rue du Commerce | **34.65€** | 0.122€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31379.png' alt='Graphique des prix' width='900'>

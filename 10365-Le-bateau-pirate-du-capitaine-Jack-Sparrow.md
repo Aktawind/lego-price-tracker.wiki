@@ -13,6 +13,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | JouéClub | **349.99€** | 0.122€ | Élevé ❌ |
+| La Grande Récré | **349.99€** | 0.122€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10365) | **349.99€** | 0.122€ | Élevé ❌ |
 | Ltoys | **349.99€** | 0.122€ | Élevé ❌ |
 

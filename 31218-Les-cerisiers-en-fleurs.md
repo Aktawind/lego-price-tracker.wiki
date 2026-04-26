@@ -22,7 +22,7 @@
 | Fnac | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/31218) | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **129.32€** | 0.068€ | TRÈS Bonne Affaire 🔥🔥 |
+| Cdiscount | **122.57€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 
 ## Évolution des prix
 <img src='./images/graph_31218.png' alt='Graphique des prix' width='900'>

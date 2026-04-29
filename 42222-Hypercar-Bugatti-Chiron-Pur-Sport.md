@@ -18,7 +18,7 @@
 | Fnac | **51.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **54.99€** | 0.071€ | Bonne Affaire ✅✅ |
 | Leclerc | **54.99€** | 0.071€ | Bonne Affaire ✅✅ |
-| KidInn | **62.99€** | 0.082€ | Prix Juste ✅ |
+| KidInn | **62.49€** | 0.081€ | Prix Juste ✅ |
 | Rue du Commerce | **64.95€** | 0.084€ | Prix Juste ✅ |
 | La Grande Récré | **64.99€** | 0.084€ | Prix Juste ✅ |
 | JouéClub | **64.99€** | 0.084€ | Prix Juste ✅ |

@@ -15,7 +15,7 @@
 | Auchan | **42.99€** | 0.199€ | Élevé ❌ |
 | Leclerc | **42.99€** | 0.199€ | Élevé ❌ |
 | Cdiscount | **47.99€** | 0.222€ | Élevé ❌ |
-| Carrefour | **49.95€** | 0.231€ | Élevé ❌ |
+| Carrefour | **49.98€** | 0.231€ | Élevé ❌ |
 | La Grande Récré | **49.99€** | 0.231€ | Élevé ❌ |
 | JouéClub | **49.99€** | 0.231€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/43281) | **49.99€** | 0.231€ | Élevé ❌ |

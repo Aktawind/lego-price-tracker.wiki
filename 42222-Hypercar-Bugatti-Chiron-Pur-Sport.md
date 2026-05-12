@@ -18,7 +18,7 @@
 | Auchan | **54.99€** | 0.071€ | Bonne Affaire ✅✅ |
 | Leclerc | **54.99€** | 0.071€ | Bonne Affaire ✅✅ |
 | KidInn | **59.49€** | 0.077€ | Bonne Affaire ✅✅ |
-| Carrefour | **64.38€** | 0.084€ | Prix Juste ✅ |
+| Carrefour | **64.48€** | 0.084€ | Prix Juste ✅ |
 | Rue du Commerce | **64.95€** | 0.084€ | Prix Juste ✅ |
 | La Grande Récré | **64.99€** | 0.084€ | Prix Juste ✅ |
 | JouéClub | **64.99€** | 0.084€ | Prix Juste ✅ |

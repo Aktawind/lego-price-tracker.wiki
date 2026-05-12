@@ -7,16 +7,16 @@
 - **Prix juste estimé :** 286.20€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 228.96€
 - **Seuil TRÈS Bonne Affaire :** < 200.34€
-- **Prix le plus bas enregistré :** 349.99€
+- **Prix le plus bas enregistré :** 338.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Cdiscount | **338.99€** | 0.118€ | Élevé ❌ |
 | JouéClub | **349.99€** | 0.122€ | Élevé ❌ |
 | La Grande Récré | **349.99€** | 0.122€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10365) | **349.99€** | 0.122€ | Élevé ❌ |
 | Ltoys | **349.99€** | 0.122€ | Élevé ❌ |
-| Cdiscount | **368.33€** | 0.129€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10365.png' alt='Graphique des prix' width='900'>

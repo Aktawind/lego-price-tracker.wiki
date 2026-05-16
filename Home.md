@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 15/05/2026 à 07:53
+Mis à jour le : 16/05/2026 à 07:14
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -10,7 +10,7 @@ Mis à jour le : 15/05/2026 à 07:53
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **65.09€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11370-Stranger-Things--la-Maison-Creel) | **[Stranger Things : la Maison Creel](11370-Stranger-Things--la-Maison-Creel)**<br>*11370* | **269.99€** <br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11376-Ford-Model-T) | **[Ford Model T](11376-Ford-Model-T)**<br>*11376* | **118.53€** <br>*sur Fnac* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **254.99€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **257.98€** <br>*sur Fnac* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt859e843a3f8c5af9/21365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21365-Les-oiseaux-amoureux) | **[Les oiseaux amoureux](21365-Les-oiseaux-amoureux)**<br>*21365* | **49.99€** 🔥🔥<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta7772ebd71af9920/blt7f64bcf9a02deb90-21367_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21367-La-fusée-de-Tintin®) | **[La fusée de Tintin®](21367-La-fusée-de-Tintin®)**<br>*21367* | **159.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3f6cace2ff7687c6/31218_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31218-Les-cerisiers-en-fleurs) | **[Les cerisiers en fleurs](31218-Les-cerisiers-en-fleurs)**<br>*31218* | **97.99€** 🔥🔥<br>*sur Amazon* |

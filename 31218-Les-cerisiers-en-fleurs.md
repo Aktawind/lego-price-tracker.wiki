@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | Amazon | **97.99€** | 0.052€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **97.99€** | 0.052€ | TRÈS Bonne Affaire 🔥🔥 |
-| Carrefour | **117.92€** | 0.062€ | TRÈS Bonne Affaire 🔥🔥 |
+| Carrefour | **107.99€** | 0.057€ | TRÈS Bonne Affaire 🔥🔥 |
 | KidInn | **118.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Rue du Commerce | **119.95€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |

@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 19/05/2026 à 08:25
+Mis à jour le : 20/05/2026 à 08:24
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -8,7 +8,7 @@ Mis à jour le : 19/05/2026 à 08:25
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltcf20096d15e25f4c/10365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10365-Le-bateau-pirate-du-capitaine-Jack-Sparrow) | **[Le bateau pirate du capitaine Jack Sparrow](10365-Le-bateau-pirate-du-capitaine-Jack-Sparrow)**<br>*10365* | **338.99€** <br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt5b9064fcb12ba88b/10370_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10370-L’étoile-de-Noël) | **[L’étoile de Noël](10370-L’étoile-de-Noël)**<br>*10370* | **49.99€** <br>*sur Ltoys* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **65.09€** <br>*sur Carrefour* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11370-Stranger-Things--la-Maison-Creel) | **[Stranger Things : la Maison Creel](11370-Stranger-Things--la-Maison-Creel)**<br>*11370* | **269.99€** <br>*sur Cdiscount* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11370-Stranger-Things--la-Maison-Creel) | **[Stranger Things : la Maison Creel](11370-Stranger-Things--la-Maison-Creel)**<br>*11370* | **239.99€** <br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11376-Ford-Model-T) | **[Ford Model T](11376-Ford-Model-T)**<br>*11376* | **118.53€** <br>*sur Fnac* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **257.98€** <br>*sur Fnac* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt859e843a3f8c5af9/21365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21365-Les-oiseaux-amoureux) | **[Les oiseaux amoureux](21365-Les-oiseaux-amoureux)**<br>*21365* | **49.99€** 🔥🔥<br>*sur Lego* |

@@ -22,8 +22,8 @@
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/31218) | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **121.22€** | 0.064€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **121.33€** | 0.064€ | TRÈS Bonne Affaire 🔥🔥 |
+| Cdiscount | **123.51€** | 0.065€ | TRÈS Bonne Affaire 🔥🔥 |
 
 ## Évolution des prix
 <img src='./images/graph_31218.png' alt='Graphique des prix' width='900'>

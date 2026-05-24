@@ -15,7 +15,7 @@
 | Cdiscount | **239.99€** | 0.093€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/11370) | **279.99€** | 0.108€ | Élevé ❌ |
 | Rue du Commerce | **289.26€** | 0.112€ | Élevé ❌ |
-| KidInn | **355.99€** | 0.137€ | Élevé ❌ |
+| KidInn | **356.49€** | 0.137€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_11370.png' alt='Graphique des prix' width='900'>

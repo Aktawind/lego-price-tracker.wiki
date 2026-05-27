@@ -12,8 +12,8 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Fnac | **159.99€** | 0.125€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/21367) | **159.99€** | 0.125€ | Élevé ❌ |
-| Fnac | **224.90€** | 0.175€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_21367.png' alt='Graphique des prix' width='900'>

@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 29/05/2026 à 08:42
+Mis à jour le : 30/05/2026 à 07:40
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -9,10 +9,10 @@ Mis à jour le : 29/05/2026 à 08:42
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt5b9064fcb12ba88b/10370_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10370-L’étoile-de-Noël) | **[L’étoile de Noël](10370-L’étoile-de-Noël)**<br>*10370* | **49.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **65.09€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11370-Stranger-Things--la-Maison-Creel) | **[Stranger Things : la Maison Creel](11370-Stranger-Things--la-Maison-Creel)**<br>*11370* | **239.99€** <br>*sur Cdiscount* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11376-Ford-Model-T) | **[Ford Model T](11376-Ford-Model-T)**<br>*11376* | **118.53€** <br>*sur Fnac* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **249.97€** <br>*sur Fnac* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11376-Ford-Model-T) | **[Ford Model T](11376-Ford-Model-T)**<br>*11376* | **119.90€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **244.99€** <br>*sur Fnac* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt859e843a3f8c5af9/21365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21365-Les-oiseaux-amoureux) | **[Les oiseaux amoureux](21365-Les-oiseaux-amoureux)**<br>*21365* | **49.99€** 🔥🔥<br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blta7772ebd71af9920/blt7f64bcf9a02deb90-21367_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21367-La-fusée-de-Tintin®) | **[La fusée de Tintin®](21367-La-fusée-de-Tintin®)**<br>*21367* | **149.99€** <br>*sur Cdiscount* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blta7772ebd71af9920/blt7f64bcf9a02deb90-21367_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21367-La-fusée-de-Tintin®) | **[La fusée de Tintin®](21367-La-fusée-de-Tintin®)**<br>*21367* | **159.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3f6cace2ff7687c6/31218_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31218-Les-cerisiers-en-fleurs) | **[Les cerisiers en fleurs](31218-Les-cerisiers-en-fleurs)**<br>*31218* | **95.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt71fe323b45263a78/31378_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31378-Le-télescope-d’exploration-spatiale) | **[Le télescope d’exploration spatiale](31378-Le-télescope-d’exploration-spatiale)**<br>*31378* | **32.99€** <br>*sur JouéClub* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt94ad0e9878a39d0a/31379_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31379-Le-dinosaure-féroce) | **[Le dinosaure féroce](31379-Le-dinosaure-féroce)**<br>*31379* | **18.99€** 🔥🔥<br>*sur Leclerc* |

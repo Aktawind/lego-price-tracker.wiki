@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | Leclerc | **18.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **19.99€** | 0.071€ | Bonne Affaire ✅✅ |
-| KidInn | **20.99€** | 0.074€ | Bonne Affaire ✅✅ |
+| KidInn | **19.99€** | 0.071€ | Bonne Affaire ✅✅ |
 | Cdiscount | **21.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Fnac | **21.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Amazon | **21.99€** | 0.078€ | Bonne Affaire ✅✅ |

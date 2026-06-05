@@ -18,7 +18,7 @@
 | Auchan | **19.99€** | 0.071€ | Bonne Affaire ✅✅ |
 | Fnac | **21.99€** | 0.078€ | Bonne Affaire ✅✅ |
 | Cdiscount | **21.99€** | 0.078€ | Bonne Affaire ✅✅ |
-| Carrefour | **24.04€** | 0.085€ | Prix Juste ✅ |
+| Carrefour | **23.61€** | 0.083€ | Prix Juste ✅ |
 | JouéClub | **24.99€** | 0.088€ | Prix Juste ✅ |
 | La Grande Récré | **24.99€** | 0.088€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31379) | **24.99€** | 0.088€ | Prix Juste ✅ |

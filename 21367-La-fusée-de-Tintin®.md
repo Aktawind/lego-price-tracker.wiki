@@ -12,13 +12,13 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Cdiscount | **151.68€** | 0.118€ | Élevé ❌ |
 | Auchan | **159.99€** | 0.125€ | Élevé ❌ |
+| Fnac | **159.99€** | 0.125€ | Élevé ❌ |
 | JouéClub | **159.99€** | 0.125€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/21367) | **159.99€** | 0.125€ | Élevé ❌ |
 | La Grande Récré | **159.99€** | 0.125€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/21367) | **159.99€** | 0.125€ | Élevé ❌ |
 | Ltoys | **159.99€** | 0.125€ | Élevé ❌ |
-| Cdiscount | **166.68€** | 0.130€ | Élevé ❌ |
-| Fnac | **189.40€** | 0.148€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_21367.png' alt='Graphique des prix' width='900'>

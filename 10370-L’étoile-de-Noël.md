@@ -13,11 +13,11 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | KidInn | **42.49€** | 0.070€ | Prix Juste ✅ |
+| Carrefour | **49.03€** | 0.081€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/10370) | **49.99€** | 0.082€ | Élevé ❌ |
 | Ltoys | **49.99€** | 0.082€ | Élevé ❌ |
-| Carrefour | **53.92€** | 0.089€ | Élevé ❌ |
 | Cdiscount | **57.99€** | 0.095€ | Élevé ❌ |
-| Fnac | **59.85€** | 0.098€ | Élevé ❌ |
+| Fnac | **65.51€** | 0.108€ | Élevé ❌ |
 | Auchan | **79.19€** | 0.130€ | Élevé ❌ |
 
 ## Évolution des prix

@@ -23,7 +23,7 @@
 | Ltoys | **49.99€** | 0.231€ | Élevé ❌ |
 | KidInn | **50.99€** | 0.236€ | Élevé ❌ |
 | Rue du Commerce | **53.96€** | 0.250€ | Élevé ❌ |
-| Fnac | **58.65€** | 0.272€ | Élevé ❌ |
+| Fnac | **58.36€** | 0.270€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_43281.png' alt='Graphique des prix' width='900'>

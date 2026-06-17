@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 16/06/2026 à 10:06
+Mis à jour le : 17/06/2026 à 09:30
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -15,7 +15,7 @@ Mis à jour le : 16/06/2026 à 10:06
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta7772ebd71af9920/blt7f64bcf9a02deb90-21367_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21367-La-fusée-de-Tintin®) | **[La fusée de Tintin®](21367-La-fusée-de-Tintin®)**<br>*21367* | **157.00€** <br>*sur KidInn* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3f6cace2ff7687c6/31218_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31218-Les-cerisiers-en-fleurs) | **[Les cerisiers en fleurs](31218-Les-cerisiers-en-fleurs)**<br>*31218* | **95.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt71fe323b45263a78/31378_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31378-Le-télescope-d’exploration-spatiale) | **[Le télescope d’exploration spatiale](31378-Le-télescope-d’exploration-spatiale)**<br>*31378* | **32.99€** <br>*sur JouéClub* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt94ad0e9878a39d0a/31379_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31379-Le-dinosaure-féroce) | **[Le dinosaure féroce](31379-Le-dinosaure-féroce)**<br>*31379* | **18.99€** 🔥🔥<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt94ad0e9878a39d0a/31379_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31379-Le-dinosaure-féroce) | **[Le dinosaure féroce](31379-Le-dinosaure-féroce)**<br>*31379* | **18.50€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt0a9009b95130ef89/42222_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](42222-Hypercar-Bugatti-Chiron-Pur-Sport) | **[Hypercar Bugatti Chiron Pur Sport](42222-Hypercar-Bugatti-Chiron-Pur-Sport)**<br>*42222* | **51.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8f7d3695517d3132/42227_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](42227-SUV-Jeep®-Wrangler-Rubicon) | **[SUV Jeep® Wrangler Rubicon](42227-SUV-Jeep®-Wrangler-Rubicon)**<br>*42227* | **43.99€** 🔥🔥<br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3c56a41db2717b7b/43281_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](43281-Le-château-de-glace-et-la-piste-enneigée-d’Elsa) | **[Le château de glace et la piste enneigée d’Elsa](43281-Le-château-de-glace-et-la-piste-enneigée-d’Elsa)**<br>*43281* | **39.99€** <br>*sur Amazon* |

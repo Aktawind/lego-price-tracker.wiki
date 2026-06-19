@@ -12,7 +12,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **156.82€** | 0.122€ | Élevé ❌ |
+| Amazon | **149.99€** | 0.117€ | Élevé ❌ |
 | KidInn | **157.00€** | 0.122€ | Élevé ❌ |
 | Carrefour | **157.46€** | 0.123€ | Élevé ❌ |
 | Auchan | **159.99€** | 0.125€ | Élevé ❌ |

@@ -7,18 +7,18 @@
 - **Prix juste estimé :** 106.00€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 84.80€
 - **Seuil TRÈS Bonne Affaire :** < 74.20€
-- **Prix le plus bas enregistré :** 95.99€
+- **Prix le plus bas enregistré :** 94.89€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **103.99€** | 0.098€ | Prix Juste ✅ |
-| Amazon | **109.99€** | 0.104€ | Élevé ❌ |
+| Amazon | **94.89€** | 0.090€ | Prix Juste ✅ |
+| Cdiscount | **109.90€** | 0.104€ | Élevé ❌ |
 | Auchan | **119.90€** | 0.113€ | Élevé ❌ |
-| Cdiscount | **119.90€** | 0.113€ | Élevé ❌ |
 | Leclerc | **119.90€** | 0.113€ | Élevé ❌ |
-| KidInn | **120.99€** | 0.114€ | Élevé ❌ |
+| KidInn | **120.49€** | 0.114€ | Élevé ❌ |
 | Fnac | **124.99€** | 0.118€ | Élevé ❌ |
+| Carrefour | **127.44€** | 0.120€ | Élevé ❌ |
 | Rue du Commerce | **129.95€** | 0.123€ | Élevé ❌ |
 | La Grande Récré | **129.99€** | 0.123€ | Élevé ❌ |
 | JouéClub | **129.99€** | 0.123€ | Élevé ❌ |

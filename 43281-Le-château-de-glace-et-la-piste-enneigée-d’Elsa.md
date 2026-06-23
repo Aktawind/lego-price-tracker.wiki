@@ -13,10 +13,10 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **39.99€** | 0.185€ | Élevé ❌ |
-| Cdiscount | **39.99€** | 0.185€ | Élevé ❌ |
 | Fnac | **39.99€** | 0.185€ | Élevé ❌ |
 | Leclerc | **39.99€** | 0.185€ | Élevé ❌ |
 | Auchan | **42.99€** | 0.199€ | Élevé ❌ |
+| Cdiscount | **43.99€** | 0.204€ | Élevé ❌ |
 | Carrefour | **49.99€** | 0.231€ | Élevé ❌ |
 | La Grande Récré | **49.99€** | 0.231€ | Élevé ❌ |
 | JouéClub | **49.99€** | 0.231€ | Élevé ❌ |

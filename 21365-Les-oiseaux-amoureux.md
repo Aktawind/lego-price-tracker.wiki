@@ -17,7 +17,7 @@
 | Ltoys | **49.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **72.59€** | 0.097€ | Prix Juste ✅ |
 | Rue du Commerce | **79.19€** | 0.106€ | Élevé ❌ |
-| Cdiscount | **101.35€** | 0.135€ | Élevé ❌ |
+| Cdiscount | **108.07€** | 0.144€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_21365.png' alt='Graphique des prix' width='900'>

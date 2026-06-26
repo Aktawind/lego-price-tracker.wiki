@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 25/06/2026 à 08:21
+Mis à jour le : 26/06/2026 à 08:30
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -13,7 +13,7 @@ Mis à jour le : 25/06/2026 à 08:21
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **234.99€** <br>*sur Fnac* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt859e843a3f8c5af9/21365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21365-Les-oiseaux-amoureux) | **[Les oiseaux amoureux](21365-Les-oiseaux-amoureux)**<br>*21365* | **49.99€** 🔥🔥<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta7772ebd71af9920/blt7f64bcf9a02deb90-21367_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21367-La-fusée-de-Tintin®) | **[La fusée de Tintin®](21367-La-fusée-de-Tintin®)**<br>*21367* | **147.22€** <br>*sur Cdiscount* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt3f6cace2ff7687c6/31218_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31218-Les-cerisiers-en-fleurs) | **[Les cerisiers en fleurs](31218-Les-cerisiers-en-fleurs)**<br>*31218* | **72.19€** 🔥🔥<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt3f6cace2ff7687c6/31218_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31218-Les-cerisiers-en-fleurs) | **[Les cerisiers en fleurs](31218-Les-cerisiers-en-fleurs)**<br>*31218* | **75.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt71fe323b45263a78/31378_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31378-Le-télescope-d’exploration-spatiale) | **[Le télescope d’exploration spatiale](31378-Le-télescope-d’exploration-spatiale)**<br>*31378* | **32.99€** <br>*sur JouéClub* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt94ad0e9878a39d0a/31379_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31379-Le-dinosaure-féroce) | **[Le dinosaure féroce](31379-Le-dinosaure-féroce)**<br>*31379* | **17.00€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt0a9009b95130ef89/42222_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](42222-Hypercar-Bugatti-Chiron-Pur-Sport) | **[Hypercar Bugatti Chiron Pur Sport](42222-Hypercar-Bugatti-Chiron-Pur-Sport)**<br>*42222* | **46.89€** 🔥🔥<br>*sur Amazon* |

@@ -12,14 +12,14 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **75.99€** | 0.040€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **85.99€** | 0.045€ | TRÈS Bonne Affaire 🔥🔥 |
+| Amazon | **95.99€** | 0.051€ | TRÈS Bonne Affaire 🔥🔥 |
+| Cdiscount | **95.99€** | 0.051€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **97.99€** | 0.052€ | TRÈS Bonne Affaire 🔥🔥 |
-| Carrefour | **110.05€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
+| Carrefour | **110.43€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | KidInn | **114.99€** | 0.061€ | TRÈS Bonne Affaire 🔥🔥 |
-| Fnac | **118.45€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Rue du Commerce | **119.95€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | La Grande Récré | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/31218) | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |

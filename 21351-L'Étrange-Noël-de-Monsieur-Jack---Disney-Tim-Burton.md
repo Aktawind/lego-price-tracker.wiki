@@ -1,0 +1,21 @@
+# L'Étrange Noël de Monsieur Jack - Disney Tim Burton (21351)
+<img src='https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de L'Étrange Noël de Monsieur Jack - Disney Tim Burton' width='400'>
+
+## Analyse du Prix
+- **Collection :** nan
+- **Nombre de pièces :** 2193
+- **Prix juste estimé :** 219.30€ (0.100€/pièce)
+- **Seuil Bonne Affaire :** < 175.44€
+- **Seuil TRÈS Bonne Affaire :** < 153.51€
+- **Prix le plus bas enregistré :** 199.99€
+
+## Prix Actuels par Site
+| Site | Prix Actuel | Prix par Pièce | Analyse |
+|:---|:---:|:---:|:---:|
+| [Lego](https://www.lego.com/fr-fr/product/21351) | **199.99€** | 0.091€ | Prix Juste ✅ |
+| Carrefour | **230.99€** | 0.105€ | Élevé ❌ |
+| Fnac | **245.99€** | 0.112€ | Élevé ❌ |
+| Cdiscount | **282.15€** | 0.129€ | Élevé ❌ |
+
+## Évolution des prix
+<img src='./images/graph_21351.png' alt='Graphique des prix' width='900'>

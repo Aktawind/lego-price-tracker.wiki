@@ -15,7 +15,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/21351) | **199.99€** | 0.091€ | Prix Juste ✅ |
 | Carrefour | **233.89€** | 0.107€ | Élevé ❌ |
 | Fnac | **245.99€** | 0.112€ | Élevé ❌ |
-| Cdiscount | **279.25€** | 0.127€ | Élevé ❌ |
+| Cdiscount | **289.45€** | 0.132€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_21351.png' alt='Graphique des prix' width='900'>

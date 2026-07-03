@@ -17,7 +17,7 @@
 | KidInn | **69.99€** | 0.087€ | Prix Juste ✅ |
 | Cdiscount | **69.99€** | 0.087€ | Prix Juste ✅ |
 | Leclerc | **69.99€** | 0.087€ | Prix Juste ✅ |
-| Carrefour | **72.41€** | 0.090€ | Prix Juste ✅ |
+| Carrefour | **72.37€** | 0.090€ | Prix Juste ✅ |
 | Auchan | **74.99€** | 0.093€ | Prix Juste ✅ |
 | JouéClub | **79.99€** | 0.099€ | Prix Juste ✅ |
 | La Grande Récré | **79.99€** | 0.099€ | Prix Juste ✅ |

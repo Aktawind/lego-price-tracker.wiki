@@ -7,17 +7,17 @@
 - **Prix juste estimé :** 187.20€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 149.76€
 - **Seuil TRÈS Bonne Affaire :** < 131.04€
-- **Prix le plus bas enregistré :** 159.99€
+- **Prix le plus bas enregistré :** 144.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Cdiscount | **159.99€** | 0.085€ | Prix Juste ✅ |
+| Cdiscount | **144.99€** | 0.077€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/10300) | **199.99€** | 0.107€ | Élevé ❌ |
 | Ltoys | **199.99€** | 0.107€ | Élevé ❌ |
 | Carrefour | **204.70€** | 0.109€ | Élevé ❌ |
 | Fnac | **212.99€** | 0.114€ | Élevé ❌ |
-| KidInn | **234.99€** | 0.126€ | Élevé ❌ |
+| KidInn | **229.99€** | 0.123€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10300.png' alt='Graphique des prix' width='900'>

@@ -7,12 +7,12 @@
 - **Prix juste estimé :** 80.60€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 64.48€
 - **Seuil TRÈS Bonne Affaire :** < 56.42€
-- **Prix le plus bas enregistré :** 69.85€
+- **Prix le plus bas enregistré :** 55.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Fnac | **69.85€** | 0.087€ | Prix Juste ✅ |
+| Fnac | **55.99€** | 0.069€ | TRÈS Bonne Affaire 🔥🔥 |
 | Amazon | **69.99€** | 0.087€ | Prix Juste ✅ |
 | KidInn | **69.99€** | 0.087€ | Prix Juste ✅ |
 | Cdiscount | **69.99€** | 0.087€ | Prix Juste ✅ |

@@ -1,10 +1,10 @@
 # Suivi des Prix LEGO
-Mis à jour le : 15/07/2026 à 07:09
+Mis à jour le : 16/07/2026 à 07:18
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt55fbccadb7d66885/10300.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10300-La-machine-à-remonter-le-temps-de-Retour-vers-le-futur) | **[La machine à remonter le temps de Retour vers le futur](10300-La-machine-à-remonter-le-temps-de-Retour-vers-le-futur)**<br>*10300* | **159.99€** <br>*sur Cdiscount* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt2564f1fe0e59bb78/10321.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10321-Corvette) | **[Corvette](10321-Corvette)**<br>*10321* | **209.00€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt2564f1fe0e59bb78/10321.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10321-Corvette) | **[Corvette](10321-Corvette)**<br>*10321* | **211.97€** <br>*sur Fnac* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3c4e5efcccc53a93/10339_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10339-Le-bureau-de-poste-du-Père-Noël) | **[Le bureau de poste du Père Noël](10339-Le-bureau-de-poste-du-Père-Noël)**<br>*10339* | **139.77€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltcf20096d15e25f4c/10365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10365-Le-bateau-pirate-du-capitaine-Jack-Sparrow) | **[Le bateau pirate du capitaine Jack Sparrow](10365-Le-bateau-pirate-du-capitaine-Jack-Sparrow)**<br>*10365* | **349.99€** <br>*sur JouéClub* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt5b9064fcb12ba88b/10370_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10370-L’étoile-de-Noël) | **[L’étoile de Noël](10370-L’étoile-de-Noël)**<br>*10370* | **42.49€** <br>*sur KidInn* |

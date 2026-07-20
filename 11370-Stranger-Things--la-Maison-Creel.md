@@ -16,7 +16,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/11370) | **279.99€** | 0.108€ | Élevé ❌ |
 | Carrefour | **284.69€** | 0.110€ | Élevé ❌ |
 | Rue du Commerce | **289.26€** | 0.112€ | Élevé ❌ |
-| KidInn | **301.49€** | 0.116€ | Élevé ❌ |
+| KidInn | **300.99€** | 0.116€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_11370.png' alt='Graphique des prix' width='900'>

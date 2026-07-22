@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | Amazon | **43.54€** | 0.056€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **43.54€** | 0.056€ | TRÈS Bonne Affaire 🔥🔥 |
-| Leclerc | **43.54€** | 0.056€ | TRÈS Bonne Affaire 🔥🔥 |
+| Leclerc | **44.42€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **51.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **57.36€** | 0.074€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **64.95€** | 0.084€ | Prix Juste ✅ |

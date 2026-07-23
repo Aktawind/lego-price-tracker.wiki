@@ -17,7 +17,7 @@
 | Ltoys | **49.99€** | 0.082€ | Élevé ❌ |
 | Cdiscount | **66.20€** | 0.109€ | Élevé ❌ |
 | Fnac | **67.90€** | 0.112€ | Élevé ❌ |
-| Carrefour | **70.94€** | 0.117€ | Élevé ❌ |
+| Carrefour | **70.82€** | 0.116€ | Élevé ❌ |
 | Auchan | **79.19€** | 0.130€ | Élevé ❌ |
 
 ## Évolution des prix

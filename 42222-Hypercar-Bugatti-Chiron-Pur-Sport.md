@@ -16,7 +16,7 @@
 | Amazon | **44.42€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **44.42€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **51.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
-| Carrefour | **57.36€** | 0.074€ | Bonne Affaire ✅✅ |
+| Carrefour | **60.29€** | 0.078€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **64.95€** | 0.084€ | Prix Juste ✅ |
 | JouéClub | **64.99€** | 0.084€ | Prix Juste ✅ |
 | La Grande Récré | **64.99€** | 0.084€ | Prix Juste ✅ |

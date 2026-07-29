@@ -18,8 +18,8 @@
 | KidInn | **69.99€** | 0.087€ | Prix Juste ✅ |
 | Carrefour | **74.99€** | 0.093€ | Prix Juste ✅ |
 | Auchan | **74.99€** | 0.093€ | Prix Juste ✅ |
+| Fnac | **79.33€** | 0.098€ | Prix Juste ✅ |
 | JouéClub | **79.99€** | 0.099€ | Prix Juste ✅ |
-| Fnac | **79.99€** | 0.099€ | Prix Juste ✅ |
 | La Grande Récré | **79.99€** | 0.099€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/11505) | **79.99€** | 0.099€ | Prix Juste ✅ |
 | Ltoys | **79.99€** | 0.099€ | Prix Juste ✅ |

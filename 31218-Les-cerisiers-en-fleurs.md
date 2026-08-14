@@ -19,7 +19,7 @@
 | KidInn | **110.99€** | 0.059€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **118.94€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | Rue du Commerce | **119.95€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
-| Fnac | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
+| Fnac | **119.98€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | La Grande Récré | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |
 | [Lego](https://www.lego.com/fr-fr/product/31218) | **119.99€** | 0.063€ | TRÈS Bonne Affaire 🔥🔥 |

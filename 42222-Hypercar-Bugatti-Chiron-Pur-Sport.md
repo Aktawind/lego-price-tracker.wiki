@@ -18,12 +18,12 @@
 | Auchan | **51.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **60.29€** | 0.078€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **64.95€** | 0.084€ | Prix Juste ✅ |
-| Fnac | **64.98€** | 0.084€ | Prix Juste ✅ |
 | JouéClub | **64.99€** | 0.084€ | Prix Juste ✅ |
-| [Lego](https://www.lego.com/fr-fr/product/42222) | **64.99€** | 0.084€ | Prix Juste ✅ |
 | La Grande Récré | **64.99€** | 0.084€ | Prix Juste ✅ |
+| [Lego](https://www.lego.com/fr-fr/product/42222) | **64.99€** | 0.084€ | Prix Juste ✅ |
 | Ltoys | **64.99€** | 0.084€ | Prix Juste ✅ |
 | KidInn | **65.99€** | 0.086€ | Prix Juste ✅ |
+| Fnac | **66.86€** | 0.087€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42222.png' alt='Graphique des prix' width='900'>

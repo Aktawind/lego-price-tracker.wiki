@@ -12,8 +12,8 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Cdiscount | **59.99€** | 0.074€ | Bonne Affaire ✅✅ |
 | Amazon | **63.50€** | 0.079€ | Bonne Affaire ✅✅ |
-| Cdiscount | **63.50€** | 0.079€ | Bonne Affaire ✅✅ |
 | Leclerc | **63.50€** | 0.079€ | Bonne Affaire ✅✅ |
 | KidInn | **69.99€** | 0.087€ | Prix Juste ✅ |
 | Auchan | **74.99€** | 0.093€ | Prix Juste ✅ |

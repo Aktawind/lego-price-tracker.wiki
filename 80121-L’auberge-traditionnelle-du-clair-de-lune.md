@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/80121) | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
 | Ltoys | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
-| Fnac | **165.27€** | 0.108€ | Élevé ❌ |
+| Fnac | **112.78€** | 0.074€ | Bonne Affaire ✅✅ |
 
 ## Évolution des prix
 <img src='./images/graph_80121.png' alt='Graphique des prix' width='900'>

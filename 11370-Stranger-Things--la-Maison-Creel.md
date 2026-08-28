@@ -14,7 +14,7 @@
 |:---|:---:|:---:|:---:|
 | Cdiscount | **204.99€** | 0.079€ | Bonne Affaire ✅✅ |
 | Carrefour | **277.63€** | 0.107€ | Élevé ❌ |
-| KidInn | **278.99€** | 0.108€ | Élevé ❌ |
+| KidInn | **277.99€** | 0.107€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11370) | **279.99€** | 0.108€ | Élevé ❌ |
 | Rue du Commerce | **289.26€** | 0.112€ | Élevé ❌ |
 

@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 28/08/2026 à 17:03
+Mis à jour le : 29/08/2026 à 11:28
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -15,7 +15,7 @@ Mis à jour le : 28/08/2026 à 17:03
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **238.94€** <br>*sur Fnac* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton) | **[L'Étrange Noël de Monsieur Jack - Disney Tim Burton](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton)**<br>*21351* | **199.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3f6cace2ff7687c6/31218_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31218-Les-cerisiers-en-fleurs) | **[Les cerisiers en fleurs](31218-Les-cerisiers-en-fleurs)**<br>*31218* | **95.99€** 🔥🔥<br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt0a9009b95130ef89/42222_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](42222-Hypercar-Bugatti-Chiron-Pur-Sport) | **[Hypercar Bugatti Chiron Pur Sport](42222-Hypercar-Bugatti-Chiron-Pur-Sport)**<br>*42222* | **44.42€** 🔥🔥<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt0a9009b95130ef89/42222_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](42222-Hypercar-Bugatti-Chiron-Pur-Sport) | **[Hypercar Bugatti Chiron Pur Sport](42222-Hypercar-Bugatti-Chiron-Pur-Sport)**<br>*42222* | **43.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltf7b7ce8f03c1660e/bltb54bf9af8b6f95a9-45200_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](45200-Kit-de-science-Mission-lunaire) | **[Kit de science Mission lunaire](45200-Kit-de-science-Mission-lunaire)**<br>*45200* | **49.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blte5a2e0694b4165e5/blt4370f603aae1af0d-45201_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](45201-Kit-de-science-Animaux-de-l’Antarctique) | **[Kit de science Animaux de l’Antarctique](45201-Kit-de-science-Animaux-de-l’Antarctique)**<br>*45201* | **49.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltfc4f59188fa9bf87/blt00132fa0deebd2ee-80121_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](80121-L’auberge-traditionnelle-du-clair-de-lune) | **[L’auberge traditionnelle du clair de lune](80121-L’auberge-traditionnelle-du-clair-de-lune)**<br>*80121* | **109.99€** ✅✅<br>*sur Ltoys* |

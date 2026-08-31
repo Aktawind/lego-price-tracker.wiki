@@ -14,11 +14,11 @@
 |:---|:---:|:---:|:---:|
 | Cdiscount | **159.99€** | 0.085€ | Prix Juste ✅ |
 | Fnac | **199.89€** | 0.107€ | Élevé ❌ |
-| Amazon | **199.99€** | 0.107€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/10300) | **199.99€** | 0.107€ | Élevé ❌ |
 | Ltoys | **199.99€** | 0.107€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/10300) | **199.99€** | 0.107€ | Élevé ❌ |
 | Carrefour | **203.11€** | 0.108€ | Élevé ❌ |
 | KidInn | **229.49€** | 0.123€ | Élevé ❌ |
+| Amazon | **230.52€** | 0.123€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10300.png' alt='Graphique des prix' width='900'>

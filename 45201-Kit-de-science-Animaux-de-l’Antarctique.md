@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blte5a2e0694b4165e5/blt4370f603aae1af0d-45201_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Kit de science Animaux de l’Antarctique' width='400'>
 
 ## Analyse du Prix
-- **Collection :** LEGO®
+- **Collection :** LEGO® Education
 - **Nombre de pièces :** 461
 - **Prix juste estimé :** 46.10€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 36.88€

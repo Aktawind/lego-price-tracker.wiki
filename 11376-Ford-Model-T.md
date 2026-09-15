@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Ford Model T' width='400'>
 
 ## Analyse du Prix
-- **Collection :** LEGO®
+- **Collection :** Icons
 - **Nombre de pièces :** 1060
 - **Prix juste estimé :** 106.00€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 84.80€

@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt2564f1fe0e59bb78/10321.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Corvette' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Non catégorisée
+- **Collection :** Icons
 - **Nombre de pièces :** 1210
 - **Prix juste estimé :** 121.00€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 96.80€
@@ -14,8 +14,8 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **209.99€** | 0.174€ | Élevé ❌ |
+| Fnac | **218.61€** | 0.181€ | Élevé ❌ |
 | Carrefour | **218.93€** | 0.181€ | Élevé ❌ |
-| Fnac | **218.93€** | 0.181€ | Élevé ❌ |
 | Auchan | **263.99€** | 0.218€ | Élevé ❌ |
 | Rue du Commerce | **263.99€** | 0.218€ | Élevé ❌ |
 | Cdiscount | **320.30€** | 0.265€ | Élevé ❌ |

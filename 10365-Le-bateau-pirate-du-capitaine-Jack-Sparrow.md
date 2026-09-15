@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltcf20096d15e25f4c/10365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le bateau pirate du capitaine Jack Sparrow' width='400'>
 
 ## Analyse du Prix
-- **Collection :** LEGO®
+- **Collection :** Icons
 - **Nombre de pièces :** 2862
 - **Prix juste estimé :** 286.20€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 228.96€

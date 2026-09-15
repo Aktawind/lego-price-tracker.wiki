@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Stranger Things : la Maison Creel' width='400'>
 
 ## Analyse du Prix
-- **Collection :** LEGO®
+- **Collection :** Icons
 - **Nombre de pièces :** 2593
 - **Prix juste estimé :** 259.30€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 207.44€

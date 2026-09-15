@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltaf15f7318ac0ba98/blt21fb8295f9caaf81-11383_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le manoir du maire' width='400'>
 
 ## Analyse du Prix
-- **Collection :** LEGO®
+- **Collection :** Icons
 - **Nombre de pièces :** 1420
 - **Prix juste estimé :** 142.00€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 113.60€

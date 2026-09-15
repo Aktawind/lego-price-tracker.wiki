@@ -2,12 +2,13 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltcf20096d15e25f4c/10365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le bateau pirate du capitaine Jack Sparrow' width='400'>
 
 ## Analyse du Prix
-- **Collection :** nan
+- **Collection :** Non catégorisée
 - **Nombre de pièces :** 2862
 - **Prix juste estimé :** 286.20€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 228.96€
 - **Seuil TRÈS Bonne Affaire :** < 200.34€
-- **Prix le plus bas enregistré :** 338.99€
+- **Prix le plus bas des 6 derniers mois :** 338.99€
+- **Prix le plus bas jamais enregistré :** 338.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |

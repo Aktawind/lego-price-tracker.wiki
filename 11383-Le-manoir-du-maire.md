@@ -2,12 +2,13 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltaf15f7318ac0ba98/blt21fb8295f9caaf81-11383_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Le manoir du maire' width='400'>
 
 ## Analyse du Prix
-- **Collection :** nan
+- **Collection :** Non catégorisée
 - **Nombre de pièces :** 1420
 - **Prix juste estimé :** 142.00€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 113.60€
 - **Seuil TRÈS Bonne Affaire :** < 99.40€
-- **Prix le plus bas enregistré :** 94.99€
+- **Prix le plus bas des 6 derniers mois :** 94.99€
+- **Prix le plus bas jamais enregistré :** 94.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |

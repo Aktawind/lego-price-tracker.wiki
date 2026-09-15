@@ -2,12 +2,13 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltdd490f7023a9625c/blt115568a63fa37862-42232_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Megacar Sadair's Spear de Koenigsegg' width='400'>
 
 ## Analyse du Prix
-- **Collection :** nan
+- **Collection :** Non catégorisée
 - **Nombre de pièces :** 4104
 - **Prix juste estimé :** 410.40€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 328.32€
 - **Seuil TRÈS Bonne Affaire :** < 287.28€
-- **Prix le plus bas enregistré :** 358.90€
+- **Prix le plus bas des 6 derniers mois :** 358.90€
+- **Prix le plus bas jamais enregistré :** 358.90€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |

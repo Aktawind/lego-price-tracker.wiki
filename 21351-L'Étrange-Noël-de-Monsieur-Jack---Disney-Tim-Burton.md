@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de L'Étrange Noël de Monsieur Jack - Disney Tim Burton' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Non catégorisée
+- **Collection :** LEGO®
 - **Nombre de pièces :** 2193
 - **Prix juste estimé :** 219.30€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 175.44€

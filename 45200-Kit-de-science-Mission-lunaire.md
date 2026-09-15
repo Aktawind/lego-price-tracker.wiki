@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/bltf7b7ce8f03c1660e/bltb54bf9af8b6f95a9-45200_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Kit de science Mission lunaire' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Non catégorisée
+- **Collection :** LEGO®
 - **Nombre de pièces :** 519
 - **Prix juste estimé :** 51.90€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 41.52€

@@ -2,7 +2,7 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de La maison en A' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Non catégorisée
+- **Collection :** LEGO®
 - **Nombre de pièces :** 2082
 - **Prix juste estimé :** 208.20€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 166.56€
@@ -13,7 +13,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Fnac | **237.93€** | 0.114€ | Élevé ❌ |
+| Fnac | **237.61€** | 0.114€ | Élevé ❌ |
 | Carrefour | **237.93€** | 0.114€ | Élevé ❌ |
 | Amazon | **273.90€** | 0.132€ | Élevé ❌ |
 | Auchan | **279.83€** | 0.134€ | Élevé ❌ |

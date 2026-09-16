@@ -2,20 +2,19 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Ford Model T' width='400'>
 
 ## Analyse du Prix
-- **Collection :** LEGO® Icons
+- **Collection :** nan
 - **Nombre de pièces :** 1060
-- **Prix juste estimé :** 93.60€ (0.088€/pièce)
-- **Seuil Bonne Affaire :** < 74.88€
-- **Seuil TRÈS Bonne Affaire :** < 65.52€
-- **Prix le plus bas des 6 derniers mois :** 94.89€
-- **Prix le plus bas jamais enregistré :** 94.89€
+- **Prix juste estimé :** 106.00€ (0.100€/pièce)
+- **Seuil Bonne Affaire :** < 84.80€
+- **Seuil TRÈS Bonne Affaire :** < 74.20€
+- **Prix le plus bas enregistré :** 94.89€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Amazon | **103.99€** | 0.098€ | Élevé ❌ |
-| Cdiscount | **103.99€** | 0.098€ | Élevé ❌ |
-| Leclerc | **103.99€** | 0.098€ | Élevé ❌ |
+| Amazon | **103.99€** | 0.098€ | Prix Juste ✅ |
+| Cdiscount | **103.99€** | 0.098€ | Prix Juste ✅ |
+| Leclerc | **103.99€** | 0.098€ | Prix Juste ✅ |
 | Carrefour | **115.02€** | 0.109€ | Élevé ❌ |
 | Auchan | **119.90€** | 0.113€ | Élevé ❌ |
 | Fnac | **120.58€** | 0.114€ | Élevé ❌ |

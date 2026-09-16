@@ -2,18 +2,16 @@
 <img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de La maison en A' width='400'>
 
 ## Analyse du Prix
-- **Collection :** Ideas
+- **Collection :** nan
 - **Nombre de pièces :** 2082
-- **Prix juste estimé :** 195.71€ (0.094€/pièce)
-- **Seuil Bonne Affaire :** < 156.57€
-- **Seuil TRÈS Bonne Affaire :** < 137.00€
-- **Prix le plus bas des 6 derniers mois :** 179.99€
-- **Prix le plus bas jamais enregistré :** 179.99€
+- **Prix juste estimé :** 208.20€ (0.100€/pièce)
+- **Seuil Bonne Affaire :** < 166.56€
+- **Seuil TRÈS Bonne Affaire :** < 145.74€
+- **Prix le plus bas enregistré :** 213.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Lego](https://www.lego.com/fr-fr/product/21338) | **179.99€** | 0.086€ | Prix Juste ✅ |
 | Fnac | **237.93€** | 0.114€ | Élevé ❌ |
 | Carrefour | **237.93€** | 0.114€ | Élevé ❌ |
 | Amazon | **273.90€** | 0.132€ | Élevé ❌ |

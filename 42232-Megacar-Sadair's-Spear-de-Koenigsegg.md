@@ -16,7 +16,7 @@
 | Amazon | **358.90€** | 0.087€ | Bonne Affaire ✅✅ |
 | Cdiscount | **358.90€** | 0.087€ | Bonne Affaire ✅✅ |
 | Leclerc | **358.90€** | 0.087€ | Bonne Affaire ✅✅ |
-| Carrefour | **420.91€** | 0.103€ | Prix Juste ✅ |
+| Carrefour | **420.21€** | 0.102€ | Prix Juste ✅ |
 | Fnac | **424.88€** | 0.104€ | Prix Juste ✅ |
 | KidInn | **429.49€** | 0.105€ | Prix Juste ✅ |
 | JouéClub | **449.99€** | 0.110€ | Prix Juste ✅ |

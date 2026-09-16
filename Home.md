@@ -1,11 +1,12 @@
 # Suivi des Prix LEGO
-Mis à jour le : 16/09/2026 à 14:20
+Mis à jour le : 16/09/2026 à 14:38
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt55fbccadb7d66885/10300.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10300-La-machine-à-remonter-le-temps-de-Retour-vers-le-futur) | **[La machine à remonter le temps de Retour vers le futur](10300-La-machine-à-remonter-le-temps-de-Retour-vers-le-futur)**<br>*10300* | **159.99€** <br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2564f1fe0e59bb78/10321.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10321-Corvette) | **[Corvette](10321-Corvette)**<br>*10321* | **149.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3c4e5efcccc53a93/10339_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10339-Le-bureau-de-poste-du-Père-Noël) | **[Le bureau de poste du Père Noël](10339-Le-bureau-de-poste-du-Père-Noël)**<br>*10339* | **99.99€** ✅✅<br>*sur Lego* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt96ddb7450d6d4d3b/10361_WEB_PRI_NOBG.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10361-Le-train-de-Noël) | **[Le train de Noël](10361-Le-train-de-Noël)**<br>*10361* | **119.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltcf20096d15e25f4c/10365_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10365-Le-bateau-pirate-du-capitaine-Jack-Sparrow) | **[Le bateau pirate du capitaine Jack Sparrow](10365-Le-bateau-pirate-du-capitaine-Jack-Sparrow)**<br>*10365* | **349.99€** <br>*sur JouéClub* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt5b9064fcb12ba88b/10370_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10370-L’étoile-de-Noël) | **[L’étoile de Noël](10370-L’étoile-de-Noël)**<br>*10370* | **42.49€** <br>*sur KidInn* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **65.09€** <br>*sur Carrefour* |

@@ -18,8 +18,9 @@
 | Amazon | **209.99€** | 0.174€ | Élevé ❌ |
 | Fnac | **218.91€** | 0.181€ | Élevé ❌ |
 | Carrefour | **218.91€** | 0.181€ | Élevé ❌ |
-| Rue du Commerce | **263.99€** | 0.218€ | Élevé ❌ |
+| Galaxus | **259.00€** | 0.214€ | Élevé ❌ |
 | Auchan | **263.99€** | 0.218€ | Élevé ❌ |
+| Rue du Commerce | **263.99€** | 0.218€ | Élevé ❌ |
 | Cdiscount | **320.30€** | 0.265€ | Élevé ❌ |
 
 ## Évolution des prix

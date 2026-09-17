@@ -16,11 +16,12 @@
 |:---|:---:|:---:|:---:|
 | KidInn | **98.99€** | 0.070€ | Bonne Affaire ✅✅ |
 | Amazon | **99.00€** | 0.070€ | Bonne Affaire ✅✅ |
-| Leclerc | **99.00€** | 0.070€ | Bonne Affaire ✅✅ |
 | Cdiscount | **99.00€** | 0.070€ | Bonne Affaire ✅✅ |
+| Leclerc | **99.00€** | 0.070€ | Bonne Affaire ✅✅ |
+| Galaxus | **102.38€** | 0.072€ | Prix Juste ✅ |
 | Carrefour | **103.69€** | 0.073€ | Prix Juste ✅ |
-| Fnac | **109.99€** | 0.077€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.077€ | Prix Juste ✅ |
+| Fnac | **109.99€** | 0.077€ | Prix Juste ✅ |
 | La Grande Récré | **109.99€** | 0.077€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/11383) | **109.99€** | 0.077€ | Prix Juste ✅ |
 | Ltoys | **109.99€** | 0.077€ | Prix Juste ✅ |

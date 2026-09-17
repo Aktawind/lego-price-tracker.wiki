@@ -16,6 +16,7 @@
 |:---|:---:|:---:|:---:|
 | Amazon | **358.90€** | 0.087€ | Bonne Affaire ✅✅ |
 | Leclerc | **358.90€** | 0.087€ | Bonne Affaire ✅✅ |
+| Galaxus | **373.01€** | 0.091€ | Bonne Affaire ✅✅ |
 | Cdiscount | **379.99€** | 0.093€ | Bonne Affaire ✅✅ |
 | Carrefour | **420.21€** | 0.102€ | Prix Juste ✅ |
 | Fnac | **424.88€** | 0.104€ | Prix Juste ✅ |

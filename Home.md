@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 18/09/2026 à 16:58
+Mis à jour le : 18/09/2026 à 17:51
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -19,3 +19,4 @@ Mis à jour le : 18/09/2026 à 16:58
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltf7b7ce8f03c1660e/bltb54bf9af8b6f95a9-45200_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](45200-Kit-de-science-Mission-lunaire) | **[Kit de science Mission lunaire](45200-Kit-de-science-Mission-lunaire)**<br>*45200* | **49.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blte5a2e0694b4165e5/blt4370f603aae1af0d-45201_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](45201-Kit-de-science-Animaux-de-l’Antarctique) | **[Kit de science Animaux de l’Antarctique](45201-Kit-de-science-Animaux-de-l’Antarctique)**<br>*45201* | **49.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltfc4f59188fa9bf87/blt00132fa0deebd2ee-80121_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](80121-L’auberge-traditionnelle-du-clair-de-lune) | **[L’auberge traditionnelle du clair de lune](80121-L’auberge-traditionnelle-du-clair-de-lune)**<br>*80121* | **109.99€** ✅✅<br>*sur Ltoys* |
+| [<img src='https://m.media-amazon.com/images/I/81sbAaGaS9L.jpg' width='100'>](LUMI-LUNA-Luna-Cottage) | **[Luna Cottage](LUMI-LUNA-Luna-Cottage)**<br>*LUMI-LUNA* | **139.99€** <br>*sur Idealo* |

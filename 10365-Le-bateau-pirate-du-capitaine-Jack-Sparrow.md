@@ -18,8 +18,8 @@
 | Ltoys | **349.99€** | 0.122€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10365) | **349.99€** | 0.122€ | Élevé ❌ |
 | La Grande Récré | **349.99€** | 0.122€ | Élevé ❌ |
-| Galaxus | **359.00€** | 0.125€ | Élevé ❌ |
 | Cdiscount | **383.33€** | 0.134€ | Élevé ❌ |
+| Galaxus | **391.75€** | 0.137€ | Élevé ❌ |
 | KidInn | **429.99€** | 0.150€ | Élevé ❌ |
 
 ## Évolution des prix

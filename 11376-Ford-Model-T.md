@@ -15,10 +15,10 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **103.99€** | 0.098€ | Élevé ❌ |
+| Cdiscount | **103.99€** | 0.098€ | Élevé ❌ |
+| Galaxus | **103.99€** | 0.098€ | Élevé ❌ |
 | Leclerc | **103.99€** | 0.098€ | Élevé ❌ |
-| Galaxus | **108.98€** | 0.103€ | Élevé ❌ |
-| Cdiscount | **109.99€** | 0.104€ | Élevé ❌ |
-| KidInn | **115.49€** | 0.109€ | Élevé ❌ |
+| KidInn | **114.99€** | 0.108€ | Élevé ❌ |
 | Carrefour | **117.23€** | 0.111€ | Élevé ❌ |
 | Auchan | **119.90€** | 0.113€ | Élevé ❌ |
 | Fnac | **129.48€** | 0.122€ | Élevé ❌ |

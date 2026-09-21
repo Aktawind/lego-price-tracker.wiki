@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 20/09/2026 à 09:36
+Mis à jour le : 21/09/2026 à 10:22
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -12,7 +12,7 @@ Mis à jour le : 20/09/2026 à 09:36
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **65.09€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11370-Stranger-Things--la-Maison-Creel) | **[Stranger Things : la Maison Creel](11370-Stranger-Things--la-Maison-Creel)**<br>*11370* | **219.99€** <br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11376-Ford-Model-T) | **[Ford Model T](11376-Ford-Model-T)**<br>*11376* | **103.99€** <br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/bltaf15f7318ac0ba98/blt21fb8295f9caaf81-11383_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11383-Le-manoir-du-maire) | **[Le manoir du maire](11383-Le-manoir-du-maire)**<br>*11383* | **98.00€** ✅✅<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/bltaf15f7318ac0ba98/blt21fb8295f9caaf81-11383_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11383-Le-manoir-du-maire) | **[Le manoir du maire](11383-Le-manoir-du-maire)**<br>*11383* | **94.79€** ✅✅<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **179.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton) | **[L'Étrange Noël de Monsieur Jack - Disney Tim Burton](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton)**<br>*21351* | **199.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltdd490f7023a9625c/blt115568a63fa37862-42232_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](42232-Megacar-Sadair's-Spear-de-Koenigsegg) | **[Megacar Sadair's Spear de Koenigsegg](42232-Megacar-Sadair's-Spear-de-Koenigsegg)**<br>*42232* | **358.90€** ✅✅<br>*sur Amazon* |

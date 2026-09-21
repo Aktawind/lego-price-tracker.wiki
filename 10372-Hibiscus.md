@@ -19,7 +19,7 @@
 | Ltoys | **79.99€** | 0.121€ | Élevé ❌ |
 | KidInn | **82.99€** | 0.126€ | Élevé ❌ |
 | Galaxus | **84.90€** | 0.129€ | Élevé ❌ |
-| Cdiscount | **101.26€** | 0.153€ | Élevé ❌ |
+| Cdiscount | **95.00€** | 0.144€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10372.png' alt='Graphique des prix' width='900'>

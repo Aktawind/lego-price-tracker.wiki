@@ -1,0 +1,31 @@
+# Les fleurs de lune (11504)
+<img src='https://www.lego.com/cdn/cs/set/assets/bltf61cb3273fb972f3/11504_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' alt='Image de Les fleurs de lune' width='400'>
+
+## Analyse du Prix
+- **Collection :** Botanicals
+- **Nombre de pièces :** 474
+- **Prix juste estimé :** 47.40€ (0.100€/pièce)
+- **Seuil Bonne Affaire :** < 37.92€
+- **Seuil TRÈS Bonne Affaire :** < 33.18€
+- **Prix le plus bas des 6 derniers mois :** 41.99€
+- **Prix le plus bas jamais enregistré :** 41.99€
+
+## Prix Actuels par Site
+| Site | Prix Actuel | Prix par Pièce | Analyse |
+|:---|:---:|:---:|:---:|
+| Carrefour | **41.99€** | 0.089€ | Prix Juste ✅ |
+| Amazon | **47.99€** | 0.101€ | Élevé ❌ |
+| Cdiscount | **47.99€** | 0.101€ | Élevé ❌ |
+| Leclerc | **47.99€** | 0.101€ | Élevé ❌ |
+| Auchan | **49.99€** | 0.105€ | Élevé ❌ |
+| Galaxus | **51.17€** | 0.108€ | Élevé ❌ |
+| Rue du Commerce | **54.95€** | 0.116€ | Élevé ❌ |
+| KidInn | **57.99€** | 0.122€ | Élevé ❌ |
+| JouéClub | **59.99€** | 0.127€ | Élevé ❌ |
+| Fnac | **59.99€** | 0.127€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/11504) | **59.99€** | 0.127€ | Élevé ❌ |
+| La Grande Récré | **59.99€** | 0.127€ | Élevé ❌ |
+| Ltoys | **59.99€** | 0.127€ | Élevé ❌ |
+
+## Évolution des prix
+<img src='./images/graph_11504.png' alt='Graphique des prix' width='900'>

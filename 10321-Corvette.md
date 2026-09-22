@@ -7,7 +7,6 @@
 - **Prix juste estimé :** 106.84€ (0.088€/pièce)
 - **Seuil Bonne Affaire :** < 85.47€
 - **Seuil TRÈS Bonne Affaire :** < 74.79€
-- **Seuil d'alerte configuré :** < 120.00€
 - **Prix le plus bas des 6 derniers mois :** 149.99€
 - **Prix le plus bas jamais enregistré :** 149.99€
 

@@ -5,7 +5,6 @@
 - **Marque :** Lumibricks
 - **Collection :** Lumibricks
 - **Nombre de pièces :** 2846
-- **Seuil d'alerte configuré :** < 100.00€
 - **Prix le plus bas des 6 derniers mois :** 139.99€
 - **Prix le plus bas jamais enregistré :** 139.99€
 

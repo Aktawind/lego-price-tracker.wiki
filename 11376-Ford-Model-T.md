@@ -8,18 +8,18 @@
 - **Seuil Bonne Affaire :** < 74.88€
 - **Seuil TRÈS Bonne Affaire :** < 65.52€
 - **Seuil d'alerte configuré :** < 65.00€
-- **Prix le plus bas des 6 derniers mois :** 94.89€
-- **Prix le plus bas jamais enregistré :** 94.89€
+- **Prix le plus bas des 6 derniers mois :** 90.99€
+- **Prix le plus bas jamais enregistré :** 90.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| Carrefour | **90.99€** | 0.086€ | Prix Juste ✅ |
 | Amazon | **103.99€** | 0.098€ | Élevé ❌ |
 | Cdiscount | **103.99€** | 0.098€ | Élevé ❌ |
 | Galaxus | **103.99€** | 0.098€ | Élevé ❌ |
 | Leclerc | **103.99€** | 0.098€ | Élevé ❌ |
 | KidInn | **114.99€** | 0.108€ | Élevé ❌ |
-| Carrefour | **118.13€** | 0.111€ | Élevé ❌ |
 | Auchan | **119.90€** | 0.113€ | Élevé ❌ |
 | Fnac | **124.99€** | 0.118€ | Élevé ❌ |
 | Rue du Commerce | **129.95€** | 0.123€ | Élevé ❌ |

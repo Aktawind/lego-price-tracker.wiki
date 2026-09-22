@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 21/09/2026 à 10:22
+Mis à jour le : 22/09/2026 à 09:37
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -11,7 +11,7 @@ Mis à jour le : 21/09/2026 à 10:22
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt5b9064fcb12ba88b/10370_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10370-L’étoile-de-Noël) | **[L’étoile de Noël](10370-L’étoile-de-Noël)**<br>*10370* | **42.49€** <br>*sur KidInn* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4d1c7d7f1731540a/10372_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1' width='100'>](10372-Hibiscus) | **[Hibiscus](10372-Hibiscus)**<br>*10372* | **65.09€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11370-Stranger-Things--la-Maison-Creel) | **[Stranger Things : la Maison Creel](11370-Stranger-Things--la-Maison-Creel)**<br>*11370* | **219.99€** <br>*sur Cdiscount* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11376-Ford-Model-T) | **[Ford Model T](11376-Ford-Model-T)**<br>*11376* | **103.99€** <br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11376-Ford-Model-T) | **[Ford Model T](11376-Ford-Model-T)**<br>*11376* | **90.99€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltaf15f7318ac0ba98/blt21fb8295f9caaf81-11383_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11383-Le-manoir-du-maire) | **[Le manoir du maire](11383-Le-manoir-du-maire)**<br>*11383* | **94.79€** ✅✅<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **179.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton) | **[L'Étrange Noël de Monsieur Jack - Disney Tim Burton](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton)**<br>*21351* | **199.99€** <br>*sur Lego* |

@@ -17,7 +17,7 @@
 | Amazon | **358.90€** | 0.087€ | Bonne Affaire ✅✅ |
 | Leclerc | **358.90€** | 0.087€ | Bonne Affaire ✅✅ |
 | Galaxus | **363.80€** | 0.089€ | Bonne Affaire ✅✅ |
-| Carrefour | **414.38€** | 0.101€ | Prix Juste ✅ |
+| Carrefour | **419.25€** | 0.102€ | Prix Juste ✅ |
 | Fnac | **431.40€** | 0.105€ | Prix Juste ✅ |
 | Auchan | **439.99€** | 0.107€ | Prix Juste ✅ |
 | KidInn | **441.99€** | 0.108€ | Prix Juste ✅ |

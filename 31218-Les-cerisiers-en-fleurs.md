@@ -17,12 +17,12 @@
 | Cdiscount | **95.99€** | 0.051€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **95.99€** | 0.051€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **97.99€** | 0.052€ | Bonne Affaire ✅✅ |
+| Carrefour | **97.99€** | 0.052€ | Bonne Affaire ✅✅ |
 | Galaxus | **100.98€** | 0.053€ | Bonne Affaire ✅✅ |
-| Carrefour | **108.31€** | 0.057€ | Bonne Affaire ✅✅ |
-| KidInn | **110.99€** | 0.059€ | Prix Juste ✅ |
+| KidInn | **109.99€** | 0.058€ | Bonne Affaire ✅✅ |
+| Fnac | **119.89€** | 0.063€ | Prix Juste ✅ |
 | Rue du Commerce | **119.95€** | 0.063€ | Prix Juste ✅ |
 | JouéClub | **119.99€** | 0.063€ | Prix Juste ✅ |
-| Fnac | **119.99€** | 0.063€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/japanese-cherry-blossom-landscape-31218) | **119.99€** | 0.063€ | Prix Juste ✅ |
 | La Grande Récré | **119.99€** | 0.063€ | Prix Juste ✅ |
 | Ltoys | **119.99€** | 0.063€ | Prix Juste ✅ |

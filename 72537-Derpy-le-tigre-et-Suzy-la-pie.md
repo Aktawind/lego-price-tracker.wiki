@@ -21,9 +21,9 @@
 | Carrefour | **64.81€** | 0.079€ | Bonne Affaire ✅✅ |
 | La Grande Récré | **64.99€** | 0.079€ | Bonne Affaire ✅✅ |
 | JouéClub | **64.99€** | 0.079€ | Bonne Affaire ✅✅ |
-| Ltoys | **69.99€** | 0.085€ | Prix Juste ✅ |
+| Fnac | **67.64€** | 0.082€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72537) | **69.99€** | 0.085€ | Prix Juste ✅ |
-| Fnac | **71.93€** | 0.087€ | Prix Juste ✅ |
+| Ltoys | **69.99€** | 0.085€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_72537.png' alt='Graphique des prix' width='900'>

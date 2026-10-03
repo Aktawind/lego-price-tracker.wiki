@@ -21,7 +21,7 @@
 | Auchan | **62.99€** | 0.076€ | Bonne Affaire ✅✅ |
 | La Grande Récré | **64.99€** | 0.079€ | Bonne Affaire ✅✅ |
 | JouéClub | **64.99€** | 0.079€ | Bonne Affaire ✅✅ |
-| Fnac | **67.83€** | 0.082€ | Prix Juste ✅ |
+| Fnac | **67.63€** | 0.082€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72537) | **69.99€** | 0.085€ | Prix Juste ✅ |
 | Ltoys | **69.99€** | 0.085€ | Prix Juste ✅ |
 

@@ -17,7 +17,7 @@
 | Galaxus | **245.21€** | 0.095€ | Élevé ❌ |
 | KidInn | **277.99€** | 0.107€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11370) | **279.99€** | 0.108€ | Élevé ❌ |
-| Carrefour | **287.15€** | 0.111€ | Élevé ❌ |
+| Carrefour | **287.04€** | 0.111€ | Élevé ❌ |
 | Rue du Commerce | **289.26€** | 0.112€ | Élevé ❌ |
 
 ## Évolution des prix

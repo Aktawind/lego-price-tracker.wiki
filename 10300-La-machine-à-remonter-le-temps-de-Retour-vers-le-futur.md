@@ -17,9 +17,10 @@
 | Galaxus | **172.48€** | 0.092€ | Élevé ❌ |
 | Carrefour | **189.89€** | 0.101€ | Élevé ❌ |
 | Fnac | **199.99€** | 0.107€ | Élevé ❌ |
-| Ltoys | **199.99€** | 0.107€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10300) | **199.99€** | 0.107€ | Élevé ❌ |
-| KidInn | **229.49€** | 0.123€ | Élevé ❌ |
+| Ltoys | **199.99€** | 0.107€ | Élevé ❌ |
+| Auchan | **203.99€** | 0.109€ | Élevé ❌ |
+| KidInn | **205.99€** | 0.110€ | Élevé ❌ |
 | Amazon | **230.52€** | 0.123€ | Élevé ❌ |
 
 ## Évolution des prix

@@ -14,6 +14,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/mini-hogwarts-castle-40975) | **39.99€** | 0.057€ | TRÈS Bonne Affaire 🔥🔥 |
+| Ltoys | **39.99€** | 0.057€ | TRÈS Bonne Affaire 🔥🔥 |
 
 ## Évolution des prix
 <img src='./images/graph_40975.png' alt='Graphique des prix' width='900'>

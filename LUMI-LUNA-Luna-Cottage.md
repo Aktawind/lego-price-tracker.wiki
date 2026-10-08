@@ -11,7 +11,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Idealo](https://www.idealo.fr/cat/6992/jeux-de-construction.html?q=Lumibricks%20Luna%20Cottage&qd=Lumibricks%20Luna%20Cottage) | **118.99€** | - | - |
+| [Idealo](https://www.idealo.fr/cat/6992/jeux-de-construction.html?q=Lumibricks%20Luna%20Cottage&qd=Lumibricks%20Luna%20Cottage) | **139.99€** | - | - |
 
 ## Évolution des prix
 <img src='./images/graph_LUMI-LUNA.png' alt='Graphique des prix' width='900'>

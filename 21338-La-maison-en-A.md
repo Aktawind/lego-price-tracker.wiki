@@ -17,7 +17,7 @@
 | Fnac | **249.99€** | 0.120€ | Élevé ❌ |
 | Carrefour | **267.21€** | 0.128€ | Élevé ❌ |
 | Amazon | **273.90€** | 0.132€ | Élevé ❌ |
-| Auchan | **299.99€** | 0.144€ | Élevé ❌ |
+| Auchan | **298.50€** | 0.143€ | Élevé ❌ |
 | Rue du Commerce | **299.99€** | 0.144€ | Élevé ❌ |
 
 ## Évolution des prix

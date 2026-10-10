@@ -13,7 +13,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Cdiscount | **139.99€** | 0.075€ | Prix Juste ✅ |
+| Cdiscount | **164.99€** | 0.088€ | Prix Juste ✅ |
 | Galaxus | **172.48€** | 0.092€ | Élevé ❌ |
 | Carrefour | **189.89€** | 0.101€ | Élevé ❌ |
 | Fnac | **199.99€** | 0.107€ | Élevé ❌ |

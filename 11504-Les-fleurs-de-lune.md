@@ -21,8 +21,8 @@
 | Galaxus | **52.98€** | 0.112€ | Élevé ❌ |
 | Rue du Commerce | **54.95€** | 0.116€ | Élevé ❌ |
 | KidInn | **57.99€** | 0.122€ | Élevé ❌ |
-| Fnac | **59.98€** | 0.127€ | Élevé ❌ |
 | JouéClub | **59.99€** | 0.127€ | Élevé ❌ |
+| Fnac | **59.99€** | 0.127€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11504) | **59.99€** | 0.127€ | Élevé ❌ |
 | La Grande Récré | **59.99€** | 0.127€ | Élevé ❌ |
 | Ltoys | **59.99€** | 0.127€ | Élevé ❌ |

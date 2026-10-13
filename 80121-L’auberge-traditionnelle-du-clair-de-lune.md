@@ -13,9 +13,10 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Ltoys | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/80121) | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
+| Ltoys | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
 | Cdiscount | **116.99€** | 0.076€ | Bonne Affaire ✅✅ |
+| Galaxus | **119.00€** | 0.078€ | Bonne Affaire ✅✅ |
 | Fnac | **131.99€** | 0.086€ | Prix Juste ✅ |
 
 ## Évolution des prix

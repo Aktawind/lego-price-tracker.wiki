@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 12/10/2026 à 12:41
+Mis à jour le : 13/10/2026 à 12:25
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -27,6 +27,6 @@ Mis à jour le : 12/10/2026 à 12:41
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blte5a2e0694b4165e5/blt4370f603aae1af0d-45201_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](45201-Kit-de-science-Animaux-de-l’Antarctique) | **[Kit de science Animaux de l’Antarctique](45201-Kit-de-science-Animaux-de-l’Antarctique)**<br>*45201* | **49.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt278340680c8d7955/72151_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](72151-Évoli) | **[Évoli](72151-Évoli)**<br>*72151* | **35.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt16c358a9df2aaaf6/blt69dcc92d7cf6a33f-72537_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](72537-Derpy-le-tigre-et-Suzy-la-pie) | **[Derpy le tigre et Suzy la pie](72537-Derpy-le-tigre-et-Suzy-la-pie)**<br>*72537* | **54.90€** 🔥🔥<br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/bltfc4f59188fa9bf87/blt00132fa0deebd2ee-80121_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](80121-L’auberge-traditionnelle-du-clair-de-lune) | **[L’auberge traditionnelle du clair de lune](80121-L’auberge-traditionnelle-du-clair-de-lune)**<br>*80121* | **109.99€** ✅✅<br>*sur Ltoys* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/bltfc4f59188fa9bf87/blt00132fa0deebd2ee-80121_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](80121-L’auberge-traditionnelle-du-clair-de-lune) | **[L’auberge traditionnelle du clair de lune](80121-L’auberge-traditionnelle-du-clair-de-lune)**<br>*80121* | **109.99€** ✅✅<br>*sur Lego* |
 | [<img src='https://m.media-amazon.com/images/I/81sbAaGaS9L.jpg' width='100'>](LUMI-LUNA-Luna-Cottage) | **[Luna Cottage](LUMI-LUNA-Luna-Cottage)**<br>*LUMI-LUNA* | **139.99€** <br>*sur Idealo* |
 | [<img src='https://www.lumibricks.com/cdn/shop/files/steampunk_memory_magic_shop_11013_1.png' width='100'>](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk) | **[Boutique de magie mémoire steampunk](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk)**<br>*LUMI-MAGIC-SHOP* | **111.82€** <br>*sur Idealo* |

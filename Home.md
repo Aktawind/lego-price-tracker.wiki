@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 13/10/2026 à 12:25
+Mis à jour le : 14/10/2026 à 09:57
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -15,7 +15,7 @@ Mis à jour le : 13/10/2026 à 12:25
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt0f00b955755f6344/blt9b1cd88cf5ab5032-11376_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11376-Ford-Model-T) | **[Ford Model T](11376-Ford-Model-T)**<br>*11376* | **103.99€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt769181b9ea6d6f25/blt3b2030f0dc24971b-11382_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11382-Le-télescope-spatial-Hubble) | **[Le télescope spatial Hubble](11382-Le-télescope-spatial-Hubble)**<br>*11382* | **104.98€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltaf15f7318ac0ba98/blt21fb8295f9caaf81-11383_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11383-Le-manoir-du-maire) | **[Le manoir du maire](11383-Le-manoir-du-maire)**<br>*11383* | **89.99€** ✅✅<br>*sur Amazon* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt176ae0660c213ee8/11502_bouquet_1200x962.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11502-Le-bouquet-de-tournesols) | **[Le bouquet de tournesols](11502-Le-bouquet-de-tournesols)**<br>*11502* | **41.99€** 🔥🔥<br>*sur Amazon* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt176ae0660c213ee8/11502_bouquet_1200x962.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11502-Le-bouquet-de-tournesols) | **[Le bouquet de tournesols](11502-Le-bouquet-de-tournesols)**<br>*11502* | **40.79€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltf61cb3273fb972f3/11504_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11504-Les-fleurs-de-lune) | **[Les fleurs de lune](11504-Les-fleurs-de-lune)**<br>*11504* | **47.99€** <br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt7aca1821d28943ee/blt154e6c0d4002bf4f-11513_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11513-La-composition-florale-sombre) | **[La composition florale sombre](11513-La-composition-florale-sombre)**<br>*11513* | **59.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **179.99€** <br>*sur Lego* |

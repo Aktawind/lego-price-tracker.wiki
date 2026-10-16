@@ -16,7 +16,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/10321) | **149.99€** | 0.124€ | Élevé ❌ |
 | Carrefour | **216.96€** | 0.179€ | Élevé ❌ |
 | Fnac | **216.96€** | 0.179€ | Élevé ❌ |
-| Amazon | **219.99€** | 0.182€ | Élevé ❌ |
+| Amazon | **225.39€** | 0.186€ | Élevé ❌ |
 | Auchan | **252.99€** | 0.209€ | Élevé ❌ |
 | Rue du Commerce | **263.99€** | 0.218€ | Élevé ❌ |
 | Galaxus | **289.00€** | 0.239€ | Élevé ❌ |

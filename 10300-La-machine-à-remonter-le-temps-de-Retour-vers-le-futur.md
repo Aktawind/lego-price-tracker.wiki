@@ -20,7 +20,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/10300) | **199.99€** | 0.107€ | Élevé ❌ |
 | Ltoys | **199.99€** | 0.107€ | Élevé ❌ |
 | Auchan | **203.99€** | 0.109€ | Élevé ❌ |
-| KidInn | **205.99€** | 0.110€ | Élevé ❌ |
+| KidInn | **229.49€** | 0.123€ | Élevé ❌ |
 | Amazon | **230.52€** | 0.123€ | Élevé ❌ |
 
 ## Évolution des prix

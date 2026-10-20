@@ -14,7 +14,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Amazon | **44.99€** | 0.055€ | TRÈS Bonne Affaire 🔥🔥 |
-| Cdiscount | **46.99€** | 0.057€ | TRÈS Bonne Affaire 🔥🔥 |
+| Cdiscount | **44.99€** | 0.055€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **47.84€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **47.99€** | 0.058€ | TRÈS Bonne Affaire 🔥🔥 |
 | La Grande Récré | **49.99€** | 0.061€ | TRÈS Bonne Affaire 🔥🔥 |

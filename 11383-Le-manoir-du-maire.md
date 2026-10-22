@@ -7,21 +7,21 @@
 - **Prix juste estimé :** 125.39€ (0.088€/pièce)
 - **Seuil Bonne Affaire :** < 100.31€
 - **Seuil TRÈS Bonne Affaire :** < 87.77€
-- **Prix le plus bas des 6 derniers mois :** 89.99€
-- **Prix le plus bas jamais enregistré :** 89.99€
+- **Prix le plus bas des 6 derniers mois :** 88.99€
+- **Prix le plus bas jamais enregistré :** 88.99€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| KidInn | **88.99€** | 0.063€ | Bonne Affaire ✅✅ |
 | Amazon | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
-| Auchan | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
 | Cdiscount | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
+| Auchan | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
 | Galaxus | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
 | Leclerc | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
-| KidInn | **90.99€** | 0.064€ | Bonne Affaire ✅✅ |
-| Carrefour | **99.71€** | 0.070€ | Bonne Affaire ✅✅ |
+| Carrefour | **93.12€** | 0.066€ | Bonne Affaire ✅✅ |
+| Fnac | **104.80€** | 0.074€ | Prix Juste ✅ |
 | Rue du Commerce | **104.95€** | 0.074€ | Prix Juste ✅ |
-| Fnac | **108.09€** | 0.076€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.077€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/11383) | **109.99€** | 0.077€ | Prix Juste ✅ |
 | La Grande Récré | **109.99€** | 0.077€ | Prix Juste ✅ |

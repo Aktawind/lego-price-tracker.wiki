@@ -14,8 +14,8 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/10361) | **119.99€** | 0.126€ | Élevé ❌ |
+| Carrefour | **162.88€** | 0.170€ | Élevé ❌ |
 | Galaxus | **169.00€** | 0.177€ | Élevé ❌ |
-| Carrefour | **172.29€** | 0.180€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10361.png' alt='Graphique des prix' width='900'>

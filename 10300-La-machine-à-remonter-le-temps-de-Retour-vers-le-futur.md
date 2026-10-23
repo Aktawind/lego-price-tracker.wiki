@@ -14,7 +14,7 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Cdiscount | **159.99€** | 0.085€ | Prix Juste ✅ |
-| Galaxus | **173.56€** | 0.093€ | Élevé ❌ |
+| Galaxus | **174.76€** | 0.093€ | Élevé ❌ |
 | Carrefour | **189.89€** | 0.101€ | Élevé ❌ |
 | Fnac | **199.99€** | 0.107€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10300) | **199.99€** | 0.107€ | Élevé ❌ |

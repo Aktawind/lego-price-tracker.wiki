@@ -17,7 +17,7 @@
 | Ltoys | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
 | Cdiscount | **116.99€** | 0.076€ | Bonne Affaire ✅✅ |
 | Galaxus | **119.00€** | 0.078€ | Bonne Affaire ✅✅ |
-| Fnac | **140.66€** | 0.092€ | Prix Juste ✅ |
+| Fnac | **140.59€** | 0.092€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_80121.png' alt='Graphique des prix' width='900'>

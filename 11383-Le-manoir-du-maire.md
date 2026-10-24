@@ -18,9 +18,9 @@
 | Cdiscount | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
 | Auchan | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
 | Leclerc | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
-| Carrefour | **92.81€** | 0.065€ | Bonne Affaire ✅✅ |
 | Galaxus | **94.80€** | 0.067€ | Bonne Affaire ✅✅ |
-| Fnac | **104.33€** | 0.073€ | Prix Juste ✅ |
+| Carrefour | **99.99€** | 0.070€ | Bonne Affaire ✅✅ |
+| Fnac | **100.86€** | 0.071€ | Prix Juste ✅ |
 | Rue du Commerce | **104.95€** | 0.074€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.077€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/11383) | **109.99€** | 0.077€ | Prix Juste ✅ |

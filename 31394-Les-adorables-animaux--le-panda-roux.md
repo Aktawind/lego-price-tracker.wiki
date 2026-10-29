@@ -13,7 +13,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Carrefour | **11.49€** | 0.039€ | TRÈS Bonne Affaire 🔥🔥 |
+| Carrefour | **22.99€** | 0.077€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/31394) | **29.99€** | 0.101€ | Élevé ❌ |
 | Ltoys | **34.99€** | 0.118€ | Élevé ❌ |
 | Galaxus | **80.90€** | 0.272€ | Élevé ❌ |

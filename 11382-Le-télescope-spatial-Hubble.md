@@ -19,7 +19,7 @@
 | Leclerc | **104.98€** | 0.084€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.088€ | Prix Juste ✅ |
 | Carrefour | **109.99€** | 0.088€ | Prix Juste ✅ |
-| Fnac | **119.65€** | 0.096€ | Élevé ❌ |
+| Fnac | **118.72€** | 0.095€ | Élevé ❌ |
 | Rue du Commerce | **122.95€** | 0.098€ | Élevé ❌ |
 | KidInn | **123.99€** | 0.099€ | Élevé ❌ |
 | Auchan | **129.99€** | 0.104€ | Élevé ❌ |

@@ -20,9 +20,9 @@
 | Leclerc | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
 | Carrefour | **99.99€** | 0.070€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **104.95€** | 0.074€ | Prix Juste ✅ |
+| Fnac | **105.51€** | 0.074€ | Prix Juste ✅ |
 | KidInn | **107.99€** | 0.076€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.077€ | Prix Juste ✅ |
-| Fnac | **109.99€** | 0.077€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/11383) | **109.99€** | 0.077€ | Prix Juste ✅ |
 | La Grande Récré | **109.99€** | 0.077€ | Prix Juste ✅ |
 | Ltoys | **109.99€** | 0.077€ | Prix Juste ✅ |

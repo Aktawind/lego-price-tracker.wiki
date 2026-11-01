@@ -22,7 +22,7 @@
 | JouéClub | **54.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | Fnac | **60.98€** | 0.074€ | Bonne Affaire ✅✅ |
 | KidInn | **60.99€** | 0.074€ | Bonne Affaire ✅✅ |
-| Galaxus | **62.74€** | 0.076€ | Bonne Affaire ✅✅ |
+| Galaxus | **62.94€** | 0.076€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72537) | **69.99€** | 0.085€ | Prix Juste ✅ |
 | Ltoys | **69.99€** | 0.085€ | Prix Juste ✅ |
 

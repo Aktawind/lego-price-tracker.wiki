@@ -15,7 +15,7 @@
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/mini-hogwarts-castle-40975) | **39.99€** | 0.057€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **39.99€** | 0.057€ | TRÈS Bonne Affaire 🔥🔥 |
-| Galaxus | **97.90€** | 0.140€ | Élevé ❌ |
+| Galaxus | **119.00€** | 0.170€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_40975.png' alt='Graphique des prix' width='900'>

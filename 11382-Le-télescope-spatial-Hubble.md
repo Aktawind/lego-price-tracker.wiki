@@ -20,7 +20,7 @@
 | Carrefour | **109.99€** | 0.088€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.088€ | Prix Juste ✅ |
 | Auchan | **109.99€** | 0.088€ | Prix Juste ✅ |
-| Fnac | **121.41€** | 0.097€ | Élevé ❌ |
+| Fnac | **119.56€** | 0.095€ | Élevé ❌ |
 | Rue du Commerce | **122.95€** | 0.098€ | Élevé ❌ |
 | KidInn | **123.99€** | 0.099€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11382) | **129.99€** | 0.104€ | Élevé ❌ |

@@ -20,9 +20,9 @@
 | La Grande Récré | **49.99€** | 0.061€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **54.90€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
 | JouéClub | **54.99€** | 0.067€ | TRÈS Bonne Affaire 🔥🔥 |
+| KidInn | **60.49€** | 0.073€ | Bonne Affaire ✅✅ |
 | Fnac | **60.98€** | 0.074€ | Bonne Affaire ✅✅ |
-| KidInn | **60.99€** | 0.074€ | Bonne Affaire ✅✅ |
-| Galaxus | **62.94€** | 0.076€ | Bonne Affaire ✅✅ |
+| Galaxus | **62.63€** | 0.076€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72537) | **69.99€** | 0.085€ | Prix Juste ✅ |
 | Ltoys | **69.99€** | 0.085€ | Prix Juste ✅ |
 

@@ -1,9 +1,9 @@
 # Suivi des Prix LEGO
-Mis à jour le : 02/11/2026 à 13:05
+Mis à jour le : 03/11/2026 à 12:36
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blt55fbccadb7d66885/10300.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10300-La-machine-à-remonter-le-temps-de-Retour-vers-le-futur) | **[La machine à remonter le temps de Retour vers le futur](10300-La-machine-à-remonter-le-temps-de-Retour-vers-le-futur)**<br>*10300* | **159.99€** <br>*sur Cdiscount* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blt55fbccadb7d66885/10300.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10300-La-machine-à-remonter-le-temps-de-Retour-vers-le-futur) | **[La machine à remonter le temps de Retour vers le futur](10300-La-machine-à-remonter-le-temps-de-Retour-vers-le-futur)**<br>*10300* | **154.99€** <br>*sur Cdiscount* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltc4a6c2103a34f22e/10313_alt2.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10313-Bouquet-de-fleurs-sauvages) | **[Bouquet de fleurs sauvages](10313-Bouquet-de-fleurs-sauvages)**<br>*10313* | **59.99€** 🔥🔥<br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2564f1fe0e59bb78/10321.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10321-Corvette) | **[Corvette](10321-Corvette)**<br>*10321* | **149.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt3c4e5efcccc53a93/10339_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](10339-Le-bureau-de-poste-du-Père-Noël) | **[Le bureau de poste du Père Noël](10339-Le-bureau-de-poste-du-Père-Noël)**<br>*10339* | **99.99€** ✅✅<br>*sur Lego* |
@@ -29,4 +29,4 @@ Mis à jour le : 02/11/2026 à 13:05
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt16c358a9df2aaaf6/blt69dcc92d7cf6a33f-72537_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](72537-Derpy-le-tigre-et-Suzy-la-pie) | **[Derpy le tigre et Suzy la pie](72537-Derpy-le-tigre-et-Suzy-la-pie)**<br>*72537* | **44.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltfc4f59188fa9bf87/blt00132fa0deebd2ee-80121_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](80121-L’auberge-traditionnelle-du-clair-de-lune) | **[L’auberge traditionnelle du clair de lune](80121-L’auberge-traditionnelle-du-clair-de-lune)**<br>*80121* | **109.99€** ✅✅<br>*sur Ltoys* |
 | [<img src='https://m.media-amazon.com/images/I/81sbAaGaS9L.jpg' width='100'>](LUMI-LUNA-Luna-Cottage) | **[Luna Cottage](LUMI-LUNA-Luna-Cottage)**<br>*LUMI-LUNA* | **139.99€** <br>*sur Idealo* |
-| [<img src='https://www.lumibricks.com/cdn/shop/files/steampunk_memory_magic_shop_11013_1.png' width='100'>](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk) | **[Boutique de magie mémoire steampunk](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk)**<br>*LUMI-MAGIC-SHOP* | **112.64€** <br>*sur Idealo* |
+| [<img src='https://www.lumibricks.com/cdn/shop/files/steampunk_memory_magic_shop_11013_1.png' width='100'>](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk) | **[Boutique de magie mémoire steampunk](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk)**<br>*LUMI-MAGIC-SHOP* | **104.90€** <br>*sur Idealo* |

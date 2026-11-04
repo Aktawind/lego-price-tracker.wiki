@@ -20,6 +20,7 @@
 | Cdiscount | **383.33€** | 0.134€ | Élevé ❌ |
 | Galaxus | **389.00€** | 0.136€ | Élevé ❌ |
 | KidInn | **429.99€** | 0.150€ | Élevé ❌ |
+| Auchan | **505.99€** | 0.177€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10365.png' alt='Graphique des prix' width='900'>

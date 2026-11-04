@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 03/11/2026 à 12:36
+Mis à jour le : 04/11/2026 à 12:47
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -29,4 +29,4 @@ Mis à jour le : 03/11/2026 à 12:36
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt16c358a9df2aaaf6/blt69dcc92d7cf6a33f-72537_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](72537-Derpy-le-tigre-et-Suzy-la-pie) | **[Derpy le tigre et Suzy la pie](72537-Derpy-le-tigre-et-Suzy-la-pie)**<br>*72537* | **44.99€** 🔥🔥<br>*sur Amazon* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltfc4f59188fa9bf87/blt00132fa0deebd2ee-80121_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](80121-L’auberge-traditionnelle-du-clair-de-lune) | **[L’auberge traditionnelle du clair de lune](80121-L’auberge-traditionnelle-du-clair-de-lune)**<br>*80121* | **109.99€** ✅✅<br>*sur Ltoys* |
 | [<img src='https://m.media-amazon.com/images/I/81sbAaGaS9L.jpg' width='100'>](LUMI-LUNA-Luna-Cottage) | **[Luna Cottage](LUMI-LUNA-Luna-Cottage)**<br>*LUMI-LUNA* | **139.99€** <br>*sur Idealo* |
-| [<img src='https://www.lumibricks.com/cdn/shop/files/steampunk_memory_magic_shop_11013_1.png' width='100'>](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk) | **[Boutique de magie mémoire steampunk](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk)**<br>*LUMI-MAGIC-SHOP* | **104.90€** <br>*sur Idealo* |
+| [<img src='https://www.lumibricks.com/cdn/shop/files/steampunk_memory_magic_shop_11013_1.png' width='100'>](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk) | **[Boutique de magie mémoire steampunk](LUMI-MAGIC-SHOP-Boutique-de-magie-mémoire-steampunk)**<br>*LUMI-MAGIC-SHOP* | **102.90€** <br>*sur Idealo* |

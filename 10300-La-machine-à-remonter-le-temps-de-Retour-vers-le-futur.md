@@ -13,15 +13,15 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Cdiscount | **144.99€** | 0.077€ | Prix Juste ✅ |
+| Cdiscount | **154.99€** | 0.083€ | Prix Juste ✅ |
 | Galaxus | **175.48€** | 0.094€ | Élevé ❌ |
 | Carrefour | **186.99€** | 0.100€ | Élevé ❌ |
 | Fnac | **191.99€** | 0.103€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/10300) | **199.99€** | 0.107€ | Élevé ❌ |
 | Ltoys | **199.99€** | 0.107€ | Élevé ❌ |
 | Auchan | **203.99€** | 0.109€ | Élevé ❌ |
-| KidInn | **229.49€** | 0.123€ | Élevé ❌ |
 | Amazon | **230.52€** | 0.123€ | Élevé ❌ |
+| KidInn | **232.00€** | 0.124€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10300.png' alt='Graphique des prix' width='900'>

@@ -22,7 +22,7 @@
 | Galaxus | **361.70€** | 0.088€ | Bonne Affaire ✅✅ |
 | KidInn | **408.99€** | 0.100€ | Prix Juste ✅ |
 | Rue du Commerce | **419.95€** | 0.102€ | Prix Juste ✅ |
-| Fnac | **422.67€** | 0.103€ | Prix Juste ✅ |
+| Fnac | **439.71€** | 0.107€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/42232) | **449.99€** | 0.110€ | Prix Juste ✅ |
 | Ltoys | **449.99€** | 0.110€ | Prix Juste ✅ |
 

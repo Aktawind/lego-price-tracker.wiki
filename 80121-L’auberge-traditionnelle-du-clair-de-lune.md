@@ -7,18 +7,18 @@
 - **Prix juste estimé :** 153.00€ (0.100€/pièce)
 - **Seuil Bonne Affaire :** < 122.40€
 - **Seuil TRÈS Bonne Affaire :** < 107.10€
-- **Prix le plus bas des 6 derniers mois :** 109.99€
-- **Prix le plus bas jamais enregistré :** 109.99€
+- **Prix le plus bas des 6 derniers mois :** 108.08€
+- **Prix le plus bas jamais enregistré :** 108.08€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| Ltoys | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
+| Auchan | **108.08€** | 0.071€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/80121) | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
+| Ltoys | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
 | Fnac | **112.78€** | 0.074€ | Bonne Affaire ✅✅ |
 | Galaxus | **119.00€** | 0.078€ | Bonne Affaire ✅✅ |
 | Cdiscount | **131.99€** | 0.086€ | Prix Juste ✅ |
-| Auchan | **139.14€** | 0.091€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_80121.png' alt='Graphique des prix' width='900'>

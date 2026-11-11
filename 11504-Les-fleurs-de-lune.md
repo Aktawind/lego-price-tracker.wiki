@@ -19,9 +19,9 @@
 | Cdiscount | **44.99€** | 0.095€ | Prix Juste ✅ |
 | Leclerc | **44.99€** | 0.095€ | Prix Juste ✅ |
 | Auchan | **49.99€** | 0.105€ | Élevé ❌ |
-| Galaxus | **50.18€** | 0.106€ | Élevé ❌ |
+| Galaxus | **50.21€** | 0.106€ | Élevé ❌ |
 | Rue du Commerce | **54.95€** | 0.116€ | Élevé ❌ |
-| KidInn | **58.99€** | 0.124€ | Élevé ❌ |
+| KidInn | **59.99€** | 0.127€ | Élevé ❌ |
 | JouéClub | **59.99€** | 0.127€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11504) | **59.99€** | 0.127€ | Élevé ❌ |
 | La Grande Récré | **59.99€** | 0.127€ | Élevé ❌ |

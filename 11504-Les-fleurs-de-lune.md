@@ -15,9 +15,9 @@
 |:---|:---:|:---:|:---:|
 | Carrefour | **40.00€** | 0.084€ | Prix Juste ✅ |
 | Amazon | **41.99€** | 0.089€ | Prix Juste ✅ |
+| Cdiscount | **41.99€** | 0.089€ | Prix Juste ✅ |
 | Fnac | **41.99€** | 0.089€ | Prix Juste ✅ |
-| Cdiscount | **44.99€** | 0.095€ | Prix Juste ✅ |
-| Leclerc | **44.99€** | 0.095€ | Prix Juste ✅ |
+| Leclerc | **41.99€** | 0.089€ | Prix Juste ✅ |
 | Auchan | **49.99€** | 0.105€ | Élevé ❌ |
 | Galaxus | **50.21€** | 0.106€ | Élevé ❌ |
 | Rue du Commerce | **54.95€** | 0.116€ | Élevé ❌ |

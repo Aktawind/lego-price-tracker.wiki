@@ -11,7 +11,7 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Idealo](https://www.idealo.fr/prix/212303935/lumibricks-boutique-de-magie-memoire-steampunk-jouets-de-construction-l11013.html) | **104.90€** | - | - |
+| [Idealo](https://www.idealo.fr/prix/212303935/lumibricks-boutique-de-magie-memoire-steampunk-jouets-de-construction-l11013.html) | **101.90€** | - | - |
 
 ## Évolution des prix
 <img src='./images/graph_LUMI-MAGIC-SHOP.png' alt='Graphique des prix' width='900'>

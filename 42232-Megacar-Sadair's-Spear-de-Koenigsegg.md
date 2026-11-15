@@ -20,9 +20,9 @@
 | Carrefour | **349.99€** | 0.085€ | Bonne Affaire ✅✅ |
 | JouéClub | **359.99€** | 0.088€ | Bonne Affaire ✅✅ |
 | Galaxus | **361.70€** | 0.088€ | Bonne Affaire ✅✅ |
-| Auchan | **412.02€** | 0.100€ | Prix Juste ✅ |
 | KidInn | **418.99€** | 0.102€ | Prix Juste ✅ |
 | Rue du Commerce | **419.95€** | 0.102€ | Prix Juste ✅ |
+| Auchan | **425.30€** | 0.104€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/42232) | **449.99€** | 0.110€ | Prix Juste ✅ |
 | Ltoys | **449.99€** | 0.110€ | Prix Juste ✅ |
 

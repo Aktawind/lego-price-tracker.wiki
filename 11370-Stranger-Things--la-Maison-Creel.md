@@ -15,7 +15,7 @@
 |:---|:---:|:---:|:---:|
 | Cdiscount | **219.99€** | 0.085€ | Prix Juste ✅ |
 | Galaxus | **244.94€** | 0.094€ | Élevé ❌ |
-| Carrefour | **269.19€** | 0.104€ | Élevé ❌ |
+| Carrefour | **255.86€** | 0.099€ | Élevé ❌ |
 | KidInn | **277.99€** | 0.107€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11370) | **279.99€** | 0.108€ | Élevé ❌ |
 | Rue du Commerce | **289.26€** | 0.112€ | Élevé ❌ |

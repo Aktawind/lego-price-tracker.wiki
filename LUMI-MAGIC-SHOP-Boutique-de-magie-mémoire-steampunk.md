@@ -5,13 +5,13 @@
 - **Marque :** Lumibricks
 - **Collection :** Lumibricks
 - **Nombre de pièces :** 2056
-- **Prix le plus bas des 6 derniers mois :** 101.90€
-- **Prix le plus bas jamais enregistré :** 101.90€
+- **Prix le plus bas des 6 derniers mois :** 100.90€
+- **Prix le plus bas jamais enregistré :** 100.90€
 
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
-| [Idealo](https://www.idealo.fr/prix/212303935/lumibricks-boutique-de-magie-memoire-steampunk-jouets-de-construction-l11013.html) | **101.90€** | - | - |
+| [Idealo](https://www.idealo.fr/prix/212303935/lumibricks-boutique-de-magie-memoire-steampunk-jouets-de-construction-l11013.html) | **100.90€** | - | - |
 
 ## Évolution des prix
 <img src='./images/graph_LUMI-MAGIC-SHOP.png' alt='Graphique des prix' width='900'>

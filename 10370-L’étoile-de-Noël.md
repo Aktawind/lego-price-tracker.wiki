@@ -19,7 +19,7 @@
 | Galaxus | **62.09€** | 0.102€ | Élevé ❌ |
 | Cdiscount | **64.25€** | 0.106€ | Élevé ❌ |
 | Fnac | **67.89€** | 0.112€ | Élevé ❌ |
-| Carrefour | **68.32€** | 0.112€ | Élevé ❌ |
+| Carrefour | **68.69€** | 0.113€ | Élevé ❌ |
 | Auchan | **82.99€** | 0.136€ | Élevé ❌ |
 
 ## Évolution des prix

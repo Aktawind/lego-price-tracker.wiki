@@ -16,12 +16,12 @@
 | Amazon | **314.99€** | 0.077€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **314.99€** | 0.077€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **321.19€** | 0.078€ | TRÈS Bonne Affaire 🔥🔥 |
-| Galaxus | **338.61€** | 0.083€ | TRÈS Bonne Affaire 🔥🔥 |
+| Galaxus | **338.51€** | 0.082€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **349.99€** | 0.085€ | Bonne Affaire ✅✅ |
 | Auchan | **349.99€** | 0.085€ | Bonne Affaire ✅✅ |
 | JouéClub | **359.99€** | 0.088€ | Bonne Affaire ✅✅ |
-| Fnac | **392.92€** | 0.096€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **399.95€** | 0.097€ | Prix Juste ✅ |
+| Fnac | **408.73€** | 0.100€ | Prix Juste ✅ |
 | KidInn | **418.99€** | 0.102€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/42232) | **449.99€** | 0.110€ | Prix Juste ✅ |
 | Ltoys | **449.99€** | 0.110€ | Prix Juste ✅ |

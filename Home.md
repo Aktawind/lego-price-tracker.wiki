@@ -1,5 +1,5 @@
 # Suivi des Prix LEGO
-Mis à jour le : 21/11/2026 à 13:15
+Mis à jour le : 22/11/2026 à 13:04
 
 | Image | Set | Meilleur Prix Actuel |
 |:---:|:---|:---|
@@ -19,7 +19,7 @@ Mis à jour le : 21/11/2026 à 13:15
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltf61cb3273fb972f3/11504_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11504-Les-fleurs-de-lune) | **[Les fleurs de lune](11504-Les-fleurs-de-lune)**<br>*11504* | **40.00€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt7aca1821d28943ee/blt154e6c0d4002bf4f-11513_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](11513-La-composition-florale-sombre) | **[La composition florale sombre](11513-La-composition-florale-sombre)**<br>*11513* | **59.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt2b163a472ef2e61f/21338.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21338-La-maison-en-A) | **[La maison en A](21338-La-maison-en-A)**<br>*21338* | **179.99€** <br>*sur Lego* |
-| [<img src='https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton) | **[L'Étrange Noël de Monsieur Jack - Disney Tim Burton](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton)**<br>*21351* | **159.99€** ✅✅<br>*sur Lego* |
+| [<img src='https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton) | **[L'Étrange Noël de Monsieur Jack - Disney Tim Burton](21351-L'Étrange-Noël-de-Monsieur-Jack---Disney-Tim-Burton)**<br>*21351* | **199.99€** <br>*sur Lego* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt181c7cac31a8d971/blt663effde4ab2ca0d-31394_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](31394-Les-adorables-animaux--le-panda-roux) | **[Les adorables animaux : le panda roux](31394-Les-adorables-animaux--le-panda-roux)**<br>*31394* | **22.99€** <br>*sur Carrefour* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/blt4f7fe6a2e7dfc08b/blt4f8bf42325dcbdfa-40975_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](40975-Château-de-Poudlard-miniature) | **[Château de Poudlard miniature](40975-Château-de-Poudlard-miniature)**<br>*40975* | **39.99€** 🔥🔥<br>*sur Ltoys* |
 | [<img src='https://www.lego.com/cdn/cs/set/assets/bltdd490f7023a9625c/blt115568a63fa37862-42232_Prod.png?format=webply&fit=bounds&quality=75&width=528&height=528&dpr=1' width='100'>](42232-Megacar-Sadair's-Spear-de-Koenigsegg) | **[Megacar Sadair's Spear de Koenigsegg](42232-Megacar-Sadair's-Spear-de-Koenigsegg)**<br>*42232* | **314.99€** 🔥🔥<br>*sur Amazon* |

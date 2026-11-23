@@ -14,9 +14,9 @@
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
 | Carrefour | **40.00€** | 0.084€ | Prix Juste ✅ |
-| Amazon | **41.99€** | 0.089€ | Prix Juste ✅ |
+| Amazon | **40.22€** | 0.085€ | Prix Juste ✅ |
+| Leclerc | **40.22€** | 0.085€ | Prix Juste ✅ |
 | Cdiscount | **41.99€** | 0.089€ | Prix Juste ✅ |
-| Leclerc | **41.99€** | 0.089€ | Prix Juste ✅ |
 | Galaxus | **49.52€** | 0.104€ | Élevé ❌ |
 | Auchan | **49.99€** | 0.105€ | Élevé ❌ |
 | Fnac | **54.49€** | 0.115€ | Élevé ❌ |

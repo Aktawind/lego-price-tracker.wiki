@@ -16,7 +16,7 @@
 | Amazon | **314.99€** | 0.077€ | TRÈS Bonne Affaire 🔥🔥 |
 | Cdiscount | **314.99€** | 0.077€ | TRÈS Bonne Affaire 🔥🔥 |
 | Leclerc | **321.19€** | 0.078€ | TRÈS Bonne Affaire 🔥🔥 |
-| Galaxus | **338.51€** | 0.082€ | TRÈS Bonne Affaire 🔥🔥 |
+| Galaxus | **338.41€** | 0.082€ | TRÈS Bonne Affaire 🔥🔥 |
 | Carrefour | **349.99€** | 0.085€ | Bonne Affaire ✅✅ |
 | Auchan | **349.99€** | 0.085€ | Bonne Affaire ✅✅ |
 | JouéClub | **359.99€** | 0.088€ | Bonne Affaire ✅✅ |

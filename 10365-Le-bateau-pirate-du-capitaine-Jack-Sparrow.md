@@ -13,12 +13,13 @@
 ## Prix Actuels par Site
 | Site | Prix Actuel | Prix par Pièce | Analyse |
 |:---|:---:|:---:|:---:|
+| La Grande Récré | **349.99€** | 0.122€ | Élevé ❌ |
+| [Lego](https://www.lego.com/fr-fr/product/10365) | **349.99€** | 0.122€ | Élevé ❌ |
 | JouéClub | **349.99€** | 0.122€ | Élevé ❌ |
 | Ltoys | **349.99€** | 0.122€ | Élevé ❌ |
-| [Lego](https://www.lego.com/fr-fr/product/10365) | **349.99€** | 0.122€ | Élevé ❌ |
-| La Grande Récré | **349.99€** | 0.122€ | Élevé ❌ |
 | Galaxus | **379.00€** | 0.132€ | Élevé ❌ |
 | Cdiscount | **383.33€** | 0.134€ | Élevé ❌ |
+| Amazon | **404.88€** | 0.141€ | Élevé ❌ |
 | KidInn | **429.99€** | 0.150€ | Élevé ❌ |
 | Auchan | **710.99€** | 0.248€ | Élevé ❌ |
 

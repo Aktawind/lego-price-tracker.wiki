@@ -18,7 +18,7 @@
 | Galaxus | **119.00€** | 0.078€ | Bonne Affaire ✅✅ |
 | Cdiscount | **131.99€** | 0.086€ | Prix Juste ✅ |
 | Auchan | **139.14€** | 0.091€ | Prix Juste ✅ |
-| Fnac | **145.19€** | 0.095€ | Prix Juste ✅ |
+| Fnac | **158.39€** | 0.104€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_80121.png' alt='Graphique des prix' width='900'>

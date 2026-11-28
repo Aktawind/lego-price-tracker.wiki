@@ -17,7 +17,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/80121) | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
 | Galaxus | **119.00€** | 0.078€ | Bonne Affaire ✅✅ |
 | Cdiscount | **131.99€** | 0.086€ | Prix Juste ✅ |
-| Auchan | **139.14€** | 0.091€ | Prix Juste ✅ |
+| Auchan | **151.79€** | 0.099€ | Prix Juste ✅ |
 | Fnac | **158.39€** | 0.104€ | Élevé ❌ |
 
 ## Évolution des prix

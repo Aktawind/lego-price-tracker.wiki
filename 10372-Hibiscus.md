@@ -19,7 +19,7 @@
 | Cdiscount | **79.97€** | 0.121€ | Élevé ❌ |
 | Ltoys | **79.99€** | 0.121€ | Élevé ❌ |
 | KidInn | **86.99€** | 0.132€ | Élevé ❌ |
-| Auchan | **87.91€** | 0.133€ | Élevé ❌ |
+| Auchan | **88.49€** | 0.134€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10372.png' alt='Graphique des prix' width='900'>

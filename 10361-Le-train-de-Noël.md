@@ -17,7 +17,7 @@
 | Carrefour | **184.79€** | 0.193€ | Élevé ❌ |
 | Cdiscount | **191.59€** | 0.200€ | Élevé ❌ |
 | Auchan | **193.19€** | 0.202€ | Élevé ❌ |
-| Galaxus | **209.00€** | 0.219€ | Élevé ❌ |
+| Galaxus | **219.00€** | 0.229€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10361.png' alt='Graphique des prix' width='900'>

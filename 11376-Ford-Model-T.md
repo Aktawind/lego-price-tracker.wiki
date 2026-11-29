@@ -20,9 +20,9 @@
 | [Lego](https://www.lego.com/fr-fr/product/11376) | **103.99€** | 0.098€ | Élevé ❌ |
 | Auchan | **109.99€** | 0.104€ | Élevé ❌ |
 | Rue du Commerce | **114.95€** | 0.108€ | Élevé ❌ |
-| Carrefour | **119.68€** | 0.113€ | Élevé ❌ |
+| Carrefour | **117.04€** | 0.110€ | Élevé ❌ |
+| Fnac | **117.44€** | 0.111€ | Élevé ❌ |
 | KidInn | **121.49€** | 0.115€ | Élevé ❌ |
-| Fnac | **124.55€** | 0.117€ | Élevé ❌ |
 | JouéClub | **129.99€** | 0.123€ | Élevé ❌ |
 | La Grande Récré | **129.99€** | 0.123€ | Élevé ❌ |
 | Ltoys | **129.99€** | 0.123€ | Élevé ❌ |

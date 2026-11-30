@@ -19,9 +19,9 @@
 | Galaxus | **103.47€** | 0.098€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11376) | **103.99€** | 0.098€ | Élevé ❌ |
 | Auchan | **109.99€** | 0.104€ | Élevé ❌ |
+| Carrefour | **111.26€** | 0.105€ | Élevé ❌ |
 | Rue du Commerce | **114.95€** | 0.108€ | Élevé ❌ |
-| Carrefour | **117.04€** | 0.110€ | Élevé ❌ |
-| Fnac | **117.44€** | 0.111€ | Élevé ❌ |
+| Fnac | **117.45€** | 0.111€ | Élevé ❌ |
 | KidInn | **121.49€** | 0.115€ | Élevé ❌ |
 | JouéClub | **129.99€** | 0.123€ | Élevé ❌ |
 | La Grande Récré | **129.99€** | 0.123€ | Élevé ❌ |

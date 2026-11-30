@@ -20,7 +20,7 @@
 | [Lego](https://www.lego.com/fr-fr/product/11504) | **47.99€** | 0.101€ | Élevé ❌ |
 | Galaxus | **48.72€** | 0.103€ | Élevé ❌ |
 | Auchan | **49.99€** | 0.105€ | Élevé ❌ |
-| Fnac | **51.97€** | 0.110€ | Élevé ❌ |
+| Fnac | **54.49€** | 0.115€ | Élevé ❌ |
 | Rue du Commerce | **54.95€** | 0.116€ | Élevé ❌ |
 | JouéClub | **59.99€** | 0.127€ | Élevé ❌ |
 | KidInn | **59.99€** | 0.127€ | Élevé ❌ |

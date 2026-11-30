@@ -21,7 +21,7 @@
 | Galaxus | **57.70€** | 0.070€ | TRÈS Bonne Affaire 🔥🔥 |
 | Ltoys | **58.09€** | 0.070€ | Bonne Affaire ✅✅ |
 | Cdiscount | **59.99€** | 0.073€ | Bonne Affaire ✅✅ |
-| Fnac | **62.98€** | 0.076€ | Bonne Affaire ✅✅ |
+| Fnac | **62.99€** | 0.076€ | Bonne Affaire ✅✅ |
 | KidInn | **62.99€** | 0.076€ | Bonne Affaire ✅✅ |
 | Carrefour | **67.88€** | 0.082€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/72537) | **69.99€** | 0.085€ | Prix Juste ✅ |

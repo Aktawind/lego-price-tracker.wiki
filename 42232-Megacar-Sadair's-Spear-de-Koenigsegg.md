@@ -22,7 +22,7 @@
 | Rue du Commerce | **399.95€** | 0.097€ | Prix Juste ✅ |
 | Carrefour | **423.39€** | 0.103€ | Prix Juste ✅ |
 | KidInn | **436.04€** | 0.106€ | Prix Juste ✅ |
-| Fnac | **443.59€** | 0.108€ | Prix Juste ✅ |
+| Fnac | **446.68€** | 0.109€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/42232) | **449.99€** | 0.110€ | Prix Juste ✅ |
 | Ltoys | **449.99€** | 0.110€ | Prix Juste ✅ |
 

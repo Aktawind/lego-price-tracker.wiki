@@ -7,7 +7,7 @@
 - **Prix juste estimé :** 49.67€ (0.082€/pièce)
 - **Seuil Bonne Affaire :** < 39.74€
 - **Seuil TRÈS Bonne Affaire :** < 34.77€
-- **Prix le plus bas des 6 derniers mois :** 42.49€
+- **Prix le plus bas des 6 derniers mois :** 49.03€
 - **Prix le plus bas jamais enregistré :** 42.49€
 
 ## Prix Actuels par Site
@@ -18,7 +18,7 @@
 | Ltoys | **49.99€** | 0.082€ | Élevé ❌ |
 | Cdiscount | **59.36€** | 0.098€ | Élevé ❌ |
 | Galaxus | **62.09€** | 0.102€ | Élevé ❌ |
-| Carrefour | **66.88€** | 0.110€ | Élevé ❌ |
+| Carrefour | **66.58€** | 0.110€ | Élevé ❌ |
 | Fnac | **67.89€** | 0.112€ | Élevé ❌ |
 | Auchan | **82.99€** | 0.136€ | Élevé ❌ |
 

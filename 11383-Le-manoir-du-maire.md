@@ -18,8 +18,8 @@
 | Leclerc | **78.51€** | 0.055€ | TRÈS Bonne Affaire 🔥🔥 |
 | Galaxus | **84.16€** | 0.059€ | TRÈS Bonne Affaire 🔥🔥 |
 | Auchan | **89.99€** | 0.063€ | Bonne Affaire ✅✅ |
-| Carrefour | **96.65€** | 0.068€ | Bonne Affaire ✅✅ |
 | Rue du Commerce | **97.95€** | 0.069€ | Bonne Affaire ✅✅ |
+| Carrefour | **101.46€** | 0.071€ | Prix Juste ✅ |
 | KidInn | **102.99€** | 0.073€ | Prix Juste ✅ |
 | Fnac | **103.82€** | 0.073€ | Prix Juste ✅ |
 | JouéClub | **109.99€** | 0.077€ | Prix Juste ✅ |

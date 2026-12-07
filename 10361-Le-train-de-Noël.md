@@ -16,8 +16,8 @@
 | [Lego](https://www.lego.com/fr-fr/product/10361) | **119.99€** | 0.126€ | Élevé ❌ |
 | Galaxus | **179.00€** | 0.187€ | Élevé ❌ |
 | Carrefour | **184.79€** | 0.193€ | Élevé ❌ |
-| Auchan | **185.64€** | 0.194€ | Élevé ❌ |
 | Cdiscount | **191.59€** | 0.200€ | Élevé ❌ |
+| Auchan | **193.19€** | 0.202€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_10361.png' alt='Graphique des prix' width='900'>

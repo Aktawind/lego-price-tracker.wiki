@@ -23,8 +23,8 @@
 | Fnac | **449.99€** | 0.110€ | Prix Juste ✅ |
 | [Lego](https://www.lego.com/fr-fr/product/42232) | **449.99€** | 0.110€ | Prix Juste ✅ |
 | Ltoys | **449.99€** | 0.110€ | Prix Juste ✅ |
-| Auchan | **456.66€** | 0.111€ | Prix Juste ✅ |
 | KidInn | **458.99€** | 0.112€ | Prix Juste ✅ |
+| Auchan | **460.14€** | 0.112€ | Prix Juste ✅ |
 
 ## Évolution des prix
 <img src='./images/graph_42232.png' alt='Graphique des prix' width='900'>

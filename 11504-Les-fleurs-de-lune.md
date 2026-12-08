@@ -17,9 +17,9 @@
 | Leclerc | **40.22€** | 0.085€ | Prix Juste ✅ |
 | Cdiscount | **43.31€** | 0.091€ | Prix Juste ✅ |
 | Auchan | **49.99€** | 0.105€ | Élevé ❌ |
-| Galaxus | **51.04€** | 0.108€ | Élevé ❌ |
+| Galaxus | **51.00€** | 0.108€ | Élevé ❌ |
+| Carrefour | **52.43€** | 0.111€ | Élevé ❌ |
 | Rue du Commerce | **54.95€** | 0.116€ | Élevé ❌ |
-| Carrefour | **56.04€** | 0.118€ | Élevé ❌ |
 | Fnac | **58.33€** | 0.123€ | Élevé ❌ |
 | KidInn | **59.99€** | 0.127€ | Élevé ❌ |
 | JouéClub | **59.99€** | 0.127€ | Élevé ❌ |

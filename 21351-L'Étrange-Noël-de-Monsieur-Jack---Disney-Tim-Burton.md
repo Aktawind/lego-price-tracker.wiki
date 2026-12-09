@@ -20,7 +20,7 @@
 | Amazon | **245.00€** | 0.112€ | Élevé ❌ |
 | Ltoys | **250.00€** | 0.114€ | Élevé ❌ |
 | Auchan | **289.79€** | 0.132€ | Élevé ❌ |
-| Cdiscount | **292.39€** | 0.133€ | Élevé ❌ |
+| Cdiscount | **302.59€** | 0.138€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_21351.png' alt='Graphique des prix' width='900'>

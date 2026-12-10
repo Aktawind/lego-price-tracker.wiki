@@ -17,10 +17,10 @@
 | [Lego](https://www.lego.com/fr-fr/product/10365) | **349.99€** | 0.122€ | Élevé ❌ |
 | JouéClub | **349.99€** | 0.122€ | Élevé ❌ |
 | Ltoys | **349.99€** | 0.122€ | Élevé ❌ |
+| Cdiscount | **363.35€** | 0.127€ | Élevé ❌ |
+| KidInn | **403.99€** | 0.141€ | Élevé ❌ |
 | Amazon | **404.88€** | 0.141€ | Élevé ❌ |
 | Galaxus | **419.00€** | 0.146€ | Élevé ❌ |
-| KidInn | **497.99€** | 0.174€ | Élevé ❌ |
-| Cdiscount | **505.07€** | 0.176€ | Élevé ❌ |
 | Auchan | **710.99€** | 0.248€ | Élevé ❌ |
 
 ## Évolution des prix

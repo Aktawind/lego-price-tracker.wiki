@@ -18,9 +18,9 @@
 | Fnac | **243.99€** | 0.111€ | Élevé ❌ |
 | Ltoys | **250.00€** | 0.114€ | Élevé ❌ |
 | Amazon | **255.00€** | 0.116€ | Élevé ❌ |
-| Carrefour | **272.95€** | 0.124€ | Élevé ❌ |
-| Auchan | **286.65€** | 0.131€ | Élevé ❌ |
-| Cdiscount | **302.59€** | 0.138€ | Élevé ❌ |
+| Carrefour | **281.89€** | 0.129€ | Élevé ❌ |
+| Auchan | **284.82€** | 0.130€ | Élevé ❌ |
+| Cdiscount | **317.59€** | 0.145€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_21351.png' alt='Graphique des prix' width='900'>

@@ -19,8 +19,8 @@
 | Ltoys | **250.00€** | 0.114€ | Élevé ❌ |
 | Amazon | **261.75€** | 0.119€ | Élevé ❌ |
 | Carrefour | **275.48€** | 0.126€ | Élevé ❌ |
-| Galaxus | **316.89€** | 0.145€ | Élevé ❌ |
 | Cdiscount | **317.59€** | 0.145€ | Élevé ❌ |
+| Galaxus | **317.63€** | 0.145€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_21351.png' alt='Graphique des prix' width='900'>

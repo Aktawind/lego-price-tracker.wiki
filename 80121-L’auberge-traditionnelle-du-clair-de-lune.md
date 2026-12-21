@@ -16,9 +16,9 @@
 | Auchan | **108.08€** | 0.071€ | Bonne Affaire ✅✅ |
 | [Lego](https://www.lego.com/fr-fr/product/80121) | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
 | Ltoys | **109.99€** | 0.072€ | Bonne Affaire ✅✅ |
-| Fnac | **112.78€** | 0.074€ | Bonne Affaire ✅✅ |
 | Galaxus | **119.00€** | 0.078€ | Bonne Affaire ✅✅ |
 | Cdiscount | **121.99€** | 0.080€ | Bonne Affaire ✅✅ |
+| Fnac | **171.58€** | 0.112€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_80121.png' alt='Graphique des prix' width='900'>

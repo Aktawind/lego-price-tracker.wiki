@@ -17,8 +17,8 @@
 | [Lego](https://www.lego.com/fr-fr/product/31394) | **29.99€** | 0.101€ | Élevé ❌ |
 | Ltoys | **34.99€** | 0.118€ | Élevé ❌ |
 | Auchan | **45.99€** | 0.155€ | Élevé ❌ |
-| Galaxus | **46.90€** | 0.158€ | Élevé ❌ |
 | Cdiscount | **47.99€** | 0.162€ | Élevé ❌ |
+| Galaxus | **49.90€** | 0.168€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31394.png' alt='Graphique des prix' width='900'>

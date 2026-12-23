@@ -20,7 +20,7 @@
 | Galaxus | **391.75€** | 0.137€ | Élevé ❌ |
 | KidInn | **403.99€** | 0.141€ | Élevé ❌ |
 | Amazon | **404.88€** | 0.141€ | Élevé ❌ |
-| Cdiscount | **504.87€** | 0.176€ | Élevé ❌ |
+| Cdiscount | **539.10€** | 0.188€ | Élevé ❌ |
 | Auchan | **710.99€** | 0.248€ | Élevé ❌ |
 
 ## Évolution des prix

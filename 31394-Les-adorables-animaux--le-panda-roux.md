@@ -18,7 +18,7 @@
 | Ltoys | **34.99€** | 0.118€ | Élevé ❌ |
 | Auchan | **45.99€** | 0.155€ | Élevé ❌ |
 | Cdiscount | **47.99€** | 0.162€ | Élevé ❌ |
-| Galaxus | **49.90€** | 0.168€ | Élevé ❌ |
+| Galaxus | **52.90€** | 0.178€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_31394.png' alt='Graphique des prix' width='900'>

@@ -15,8 +15,8 @@
 |:---|:---:|:---:|:---:|
 | [Lego](https://www.lego.com/fr-fr/product/11513) | **59.99€** | 0.107€ | Élevé ❌ |
 | Ltoys | **64.99€** | 0.116€ | Élevé ❌ |
-| Galaxus | **68.90€** | 0.123€ | Élevé ❌ |
 | Cdiscount | **71.24€** | 0.127€ | Élevé ❌ |
+| Galaxus | **72.90€** | 0.130€ | Élevé ❌ |
 | KidInn | **74.99€** | 0.133€ | Élevé ❌ |
 
 ## Évolution des prix

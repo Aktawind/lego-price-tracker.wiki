@@ -20,8 +20,8 @@
 | Leclerc | **99.99€** | 0.094€ | Élevé ❌ |
 | Auchan | **109.99€** | 0.104€ | Élevé ❌ |
 | Rue du Commerce | **114.95€** | 0.108€ | Élevé ❌ |
-| Fnac | **118.91€** | 0.112€ | Élevé ❌ |
 | KidInn | **121.49€** | 0.115€ | Élevé ❌ |
+| Fnac | **123.00€** | 0.116€ | Élevé ❌ |
 | JouéClub | **129.99€** | 0.123€ | Élevé ❌ |
 | [Lego](https://www.lego.com/fr-fr/product/11376) | **129.99€** | 0.123€ | Élevé ❌ |
 | La Grande Récré | **129.99€** | 0.123€ | Élevé ❌ |

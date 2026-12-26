@@ -20,7 +20,7 @@
 | Ltoys | **279.99€** | 0.108€ | Élevé ❌ |
 | Rue du Commerce | **289.26€** | 0.112€ | Élevé ❌ |
 | Carrefour | **290.60€** | 0.112€ | Élevé ❌ |
-| Auchan | **375.00€** | 0.145€ | Élevé ❌ |
+| Auchan | **319.81€** | 0.123€ | Élevé ❌ |
 
 ## Évolution des prix
 <img src='./images/graph_11370.png' alt='Graphique des prix' width='900'>
